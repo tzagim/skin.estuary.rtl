@@ -41,7 +41,7 @@
 		<control type="group">
 			<visible>Integer.IsEqual(Container.NumItems,0)</visible>
 			<control type="textbox">
-				<left>500</left>
+				<right>500</right>
 				<top>90</top>
 				<width>900</width>
 				<bottom>0</bottom>

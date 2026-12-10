@@ -18,12 +18,12 @@
 					<param name="width" value="840" />
 				</include>
 				<control type="fixedlist" id="11">
-					<left>0</left>
+					<right>0</right>
 					<top>list_top_offset</top>
 					<width>1900</width>
 					<bottom>list_bottom</bottom>
-					<onleft>60</onleft>
 					<onright>60</onright>
+					<onleft>60</onleft>
 					<onup>11</onup>
 					<ondown>11</ondown>
 					<pagecontrol>60</pagecontrol>
@@ -32,7 +32,7 @@
 					<focusposition>4</focusposition>
 					<itemlayout height="90" width="1900">
 						<control type="label">
-							<left>20</left>
+							<right>20</right>
 							<width>150</width>
 							<bottom>0</bottom>
 							<aligny>center</aligny>
@@ -40,17 +40,17 @@
 							<label>$INFO[ListItem.StartTime]</label>
 						</control>
 						<control type="label">
-							<left>150</left>
+							<right>150</right>
 							<width>610</width>
 							<bottom>0</bottom>
-							<align>right</align>
+							<align>left</align>
 							<aligny>center</aligny>
 							<label>$VAR[PVRListItemSubLabel]</label>
 						</control>
 					</itemlayout>
 					<focusedlayout height="90" width="1900">
 						<control type="image">
-							<left>0</left>
+							<right>0</right>
 							<width>780</width>
 							<bottom>0</bottom>
 							<texture colordiffuse="button_focus">lists/focus.png</texture>
@@ -58,17 +58,17 @@
 							<animation effect="fade" start="100" end="0" time="0">UnFocus</animation>
 						</control>
 						<control type="label">
-							<left>20</left>
+							<right>20</right>
 							<width>150</width>
 							<bottom>0</bottom>
 							<aligny>center</aligny>
 							<label>$INFO[ListItem.StartTime]</label>
 						</control>
 						<control type="label">
-							<left>150</left>
+							<right>150</right>
 							<width>610</width>
 							<bottom>0</bottom>
-							<align>right</align>
+							<align>left</align>
 							<aligny>center</aligny>
 							<label>$VAR[PVRListItemSubLabelFocused]</label>
 							<scroll>true</scroll>
@@ -77,22 +77,22 @@
 							<visible>!String.IsEmpty(ListItem.Plot) + Control.HasFocus(11)</visible>
 							<animation effect="fade" start="0" end="100" time="200">Focus</animation>
 							<control type="image">
-								<left>772</left>
+								<right>772</right>
 								<top>-100</top>
 								<width>1210</width>
 								<height>350</height>
 								<texture border="40">buttons/dialogbutton-nofo.png</texture>
 							</control>
 							<control type="image">
-								<left>805</left>
+								<right>805</right>
 								<top>-65</top>
 								<width>320</width>
 								<height>280</height>
 								<aspectratio align="center" aligny="center">keep</aspectratio>
-								<texture fallback="DefaultTVShows.png" >$INFO[Listitem.Icon]</texture>
+								<texture fallback="DefaultTVShows.png">$INFO[Listitem.Icon]</texture>
 							</control>
 							<control type="textbox">
-								<left>1135</left>
+								<right>1135</right>
 								<top>-70</top>
 								<width>760</width>
 								<height>290</height>
@@ -103,18 +103,18 @@
 					</focusedlayout>
 				</control>
 				<control type="scrollbar" id="60">
-					<left>768</left>
+					<right>768</right>
 					<top>list_top_offset</top>
 					<width>12</width>
 					<bottom>list_bottom</bottom>
-					<onleft>11</onleft>
 					<onright>11</onright>
+					<onleft>11</onleft>
 					<texturesliderbackground />
 					<animation effect="zoom" start="100,100" end="50,100" center="780,0" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(60)">conditional</animation>
 				</control>
 			</control>
 			<control type="image">
-				<left>0</left>
+				<right>0</right>
 				<bottom>0</bottom>
 				<width>100%</width>
 				<height>115</height>
@@ -123,7 +123,7 @@
 			<control type="group">
 				<include>Animation_TopSlide</include>
 				<control type="image">
-					<left>0</left>
+					<right>0</right>
 					<width>780</width>
 					<height>110</height>
 					<texture>frame/InfoBar.png</texture>
@@ -137,6 +137,7 @@
 					<aligny>center</aligny>
 					<label>$VAR[BreadcrumbsPVRChannelGuideVar]$INFO[Container(11).ListItem.StartDate, / ]</label>
 					<shadowcolor>black</shadowcolor>
+					<right>0</right>
 				</control>
 			</control>
 		</control>

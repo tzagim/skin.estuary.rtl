@@ -75,6 +75,7 @@
 					<label>$LOCALIZE[20177]</label>
 					<angle>270</angle>
 				</control>
+				<align>left</align>
 			</control>
 			<control type="grouplist" id="4000">
 				<left>30</left>
@@ -107,6 +108,7 @@
 						<onup>22</onup>
 						<ondown>16</ondown>
 					</control>
+					<align>left</align>
 				</control>
 				<control type="grouplist">
 					<description>4 - 6 buttons</description>
@@ -131,6 +133,7 @@
 						<onup>13</onup>
 						<ondown>19</ondown>
 					</control>
+					<align>left</align>
 				</control>
 				<control type="grouplist">
 					<description>7 - 9 buttons</description>
@@ -157,6 +160,7 @@
 						<onup>16</onup>
 						<ondown>22</ondown>
 					</control>
+					<align>left</align>
 				</control>
 				<control type="grouplist">
 					<height>110</height>
@@ -179,6 +183,7 @@
 						<radioheight>36</radioheight>
 						<onup>17</onup>
 						<ondown>11</ondown>
+						<align>left</align>
 					</control>
 					<control type="button" id="10">
 						<description>0 button</description>
@@ -202,8 +207,11 @@
 						<radioheight>36</radioheight>
 						<onup>19</onup>
 						<ondown>13</ondown>
+						<align>left</align>
 					</control>
+					<align>left</align>
 				</control>
+				<align>left</align>
 			</control>
 		</control>
 	</controls>

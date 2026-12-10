@@ -3,7 +3,7 @@
 	<controls>
 		<include condition="Skin.HasSetting(touchmode)">TouchBackSlideshowButton</include>
 		<control type="image">
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<centertop>50%</centertop>
 			<width>256</width>
 			<height>256</height>

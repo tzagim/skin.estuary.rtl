@@ -4,7 +4,7 @@
 	<controls>
 		<control type="group">
 			<visible>!Window.IsActive(startup) + !Window.IsActive(GameVolume)</visible>
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<width>112</width>
 			<top>0</top>
 			<animation effect="fade" start="100" end="0" time="200" delay="1000" condition="Player.Muted">Conditional</animation>
@@ -15,7 +15,7 @@
 				<info>Player.Volume</info>
 			</control>
 			<control type="image">
-				<left>12</left>
+				<right>12</right>
 				<top>5</top>
 				<width>88</width>
 				<height>88</height>
@@ -23,7 +23,7 @@
 				<visible>Window.IsActive(fullscreenvideo) | Window.IsActive(FullscreenGame) | Window.IsActive(slideshow)</visible>
 			</control>
 			<control type="image">
-				<left>22</left>
+				<right>22</right>
 				<top>15</top>
 				<width>68</width>
 				<height>68</height>
@@ -31,7 +31,7 @@
 				<animation effect="fade" start="100" end="0" delay="300" time="500" tween="sine" condition="Player.Muted">Conditional</animation>
 			</control>
 			<control type="image">
-				<left>22</left>
+				<right>22</right>
 				<top>15</top>
 				<width>68</width>
 				<height>68</height>
@@ -39,7 +39,7 @@
 				<animation effect="fade" start="100" end="0" delay="300" time="500" tween="sine" condition="Player.Muted">Conditional</animation>
 			</control>
 			<control type="image">
-				<left>36</left>
+				<right>36</right>
 				<top>29</top>
 				<width>40</width>
 				<height>40</height>

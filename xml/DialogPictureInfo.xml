@@ -8,20 +8,20 @@
 		<control type="group">
 			<centertop>50%</centertop>
 			<height>1080</height>
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<width>1920</width>
 			<control type="group">
 				<visible>!Window.IsActive(Slideshow)</visible>
 				<include>OpenClose_Left</include>
 				<top>160</top>
 				<control type="image">
-					<left>70</left>
+					<right>70</right>
 					<width>1280</width>
 					<height>820</height>
 					<texture border="21">dialogs/dialog-bg.png</texture>
 				</control>
 				<control type="image">
-					<left>120</left>
+					<right>120</right>
 					<top>50</top>
 					<width>1180</width>
 					<height>720</height>
@@ -36,7 +36,7 @@
 				<top>160</top>
 				<control type="image">
 					<description>background image</description>
-					<right>70</right>
+					<left>70</left>
 					<width>510</width>
 					<height>820</height>
 					<texture border="22">dialogs/dialog-bg.png</texture>
@@ -49,30 +49,30 @@
 				</include>
 				<control type="group" id="9000">
 					<control type="scrollbar" id="60">
-						<left>1840</left>
+						<right>1840</right>
 						<top>20</top>
 						<width>12</width>
 						<height>780</height>
 						<orientation>vertical</orientation>
 					</control>
 					<control type="list" id="5">
-						<right>70</right>
+						<left>70</left>
 						<top>30</top>
 						<width>480</width>
 						<height>750</height>
 						<orientation>vertical</orientation>
-						<onleft>Dialog.Close(all,true)</onleft>
-						<onleft>Action(left)</onleft>
-						<onleft>info</onleft>
 						<onright>Dialog.Close(all,true)</onright>
-						<onright>Action(right)</onright>
+						<onright>Action(left)</onright>
 						<onright>info</onright>
+						<onleft>Dialog.Close(all,true)</onleft>
+						<onleft>Action(right)</onleft>
+						<onleft>info</onleft>
 						<onup>5</onup>
 						<ondown>5</ondown>
 						<pagecontrol>60</pagecontrol>
 						<focusedlayout height="50">
 							<control type="label">
-								<left>10</left>
+								<right>10</right>
 								<height>50</height>
 								<width>430</width>
 								<aligny>center</aligny>
@@ -82,10 +82,10 @@
 								<shadowcolor>text_shadow</shadowcolor>
 							</control>
 							<control type="label">
-								<left>10</left>
+								<right>10</right>
 								<height>50</height>
 								<width>430</width>
-								<align>right</align>
+								<align>left</align>
 								<font>font12</font>
 								<aligny>center</aligny>
 								<label>$INFO[ListItem.Label2]</label>
@@ -94,7 +94,7 @@
 						</focusedlayout>
 						<itemlayout height="50">
 							<control type="label">
-								<left>10</left>
+								<right>10</right>
 								<height>50</height>
 								<width>430</width>
 								<aligny>center</aligny>
@@ -104,10 +104,10 @@
 								<shadowcolor>text_shadow</shadowcolor>
 							</control>
 							<control type="label">
-								<left>10</left>
+								<right>10</right>
 								<height>50</height>
 								<width>430</width>
-								<align>right</align>
+								<align>left</align>
 								<font>font12</font>
 								<aligny>center</aligny>
 								<label>$INFO[ListItem.Label2]</label>

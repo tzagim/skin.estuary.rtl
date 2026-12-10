@@ -4,7 +4,7 @@
 	<include>Animation_DialogPopupOpenClose</include>
 	<controls>
 		<control type="group">
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<width>600</width>
 			<centertop>50%</centertop>
 			<height>700</height>

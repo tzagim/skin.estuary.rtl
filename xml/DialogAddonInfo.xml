@@ -8,12 +8,12 @@
 		<control type="group">
 			<centertop>50%</centertop>
 			<height>1080</height>
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<width>1920</width>
 			<control type="group">
 				<include>OpenClose_Right</include>
 				<control type="button" id="5000">
-					<left>605</left>
+					<right>605</right>
 					<top>400</top>
 					<width>755</width>
 					<height>435</height>
@@ -25,9 +25,10 @@
 					<onclick>SetProperty(TextViewer_Text,$ESCINFO[ListItem.AddonNews],home)</onclick>
 					<onclick>ActivateWindow(1102)</onclick>
 					<enable>!String.IsEmpty(ListItem.AddonNews)</enable>
+					<align>right</align>
 				</control>
 				<control type="textbox">
-					<left>650</left>
+					<right>650</right>
 					<top>430</top>
 					<width>665</width>
 					<height>375</height>
@@ -35,7 +36,7 @@
 					<autoscroll delay="5000" repeat="7500" time="5000">true</autoscroll>
 				</control>
 				<control type="group">
-					<left>606</left>
+					<right>606</right>
 					<top>160</top>
 					<visible>Integer.IsEqual(Container(50).NumItems,0)</visible>
 					<control type="image">
@@ -45,9 +46,10 @@
 						<aspectratio>scale</aspectratio>
 						<bordertexture border="21" infill="false">overlays/shadow.png</bordertexture>
 						<bordersize>20</bordersize>
+						<right>0</right>
 					</control>
 					<control type="image">
-						<left>405</left>
+						<right>405</right>
 						<width>425</width>
 						<height>260</height>
 						<texture background="true">DefaultNoPreview.png</texture>
@@ -56,7 +58,7 @@
 						<bordersize>20</bordersize>
 					</control>
 					<control type="image">
-						<left>810</left>
+						<right>810</right>
 						<width>425</width>
 						<height>260</height>
 						<texture background="true">DefaultNoPreview.png</texture>
@@ -66,7 +68,7 @@
 					</control>
 				</control>
 				<control type="panel" id="50">
-					<left>618</left>
+					<right>618</right>
 					<top>160</top>
 					<width>1215</width>
 					<height>273</height>
@@ -130,7 +132,7 @@
 				</include>
 				<control type="group">
 					<control type="image">
-						<left>1370</left>
+						<right>1370</right>
 						<top>420</top>
 						<width>450</width>
 						<height>396</height>
@@ -138,17 +140,17 @@
 						<texture colordiffuse="AAFFFFFF">colors/black.png</texture>
 					</control>
 					<control type="group">
-						<left>1340</left>
+						<right>1340</right>
 						<top>430</top>
 						<control type="list">
-							<left>42</left>
+							<right>42</right>
 							<top>0</top>
 							<width>446</width>
 							<height>385</height>
-							<pagecontrol/>
+							<pagecontrol />
 							<itemlayout height="75">
 								<control type="label">
-									<left>10</left>
+									<right>10</right>
 									<top>0</top>
 									<width>410</width>
 									<height>30</height>
@@ -156,7 +158,7 @@
 									<label>$INFO[ListItem.Label,[COLOR button_focus],[/COLOR]]</label>
 								</control>
 								<control type="label">
-									<left>10</left>
+									<right>10</right>
 									<top>30</top>
 									<width>380</width>
 									<height>30</height>
@@ -164,7 +166,7 @@
 									<label>$INFO[ListItem.Label2]</label>
 								</control>
 								<control type="image">
-									<right>25</right>
+									<left>25</left>
 									<top>35</top>
 									<width>32</width>
 									<height>32</height>
@@ -173,7 +175,7 @@
 							</itemlayout>
 							<focusedlayout height="75">
 								<control type="label">
-									<left>10</left>
+									<right>10</right>
 									<top>0</top>
 									<width>410</width>
 									<height>30</height>
@@ -182,7 +184,7 @@
 									<scroll>false</scroll>
 								</control>
 								<control type="label">
-									<left>10</left>
+									<right>10</right>
 									<top>30</top>
 									<width>380</width>
 									<height>30</height>
@@ -191,7 +193,7 @@
 									<scroll>false</scroll>
 								</control>
 								<control type="image">
-									<right>25</right>
+									<left>25</left>
 									<top>35</top>
 									<width>32</width>
 									<height>32</height>
@@ -230,45 +232,33 @@
 					</control>
 				</control>
 				<control type="grouplist" id="9000">
-					<left>90</left>
+					<right>90</right>
 					<top>840</top>
 					<width>1740</width>
 					<height>300</height>
-					<onleft>9000</onleft>
 					<onright>9000</onright>
+					<onleft>9000</onleft>
 					<onup>5000</onup>
 					<ondown>9000</ondown>
 					<align>center</align>
 					<itemgap>-18</itemgap>
 					<orientation>horizontal</orientation>
-					<include content="InfoDialogButton">
-						<param name="id" value="12" />
-						<param name="icon" value="icons/infodialogs/launch.png" />
-						<param name="label" value="$LOCALIZE[518]" />
+					<include content="InfoDialogToggleButton">
+						<param name="id" value="6" />
+						<param name="icon_on" value="icons/infodialogs/uninstall.png" />
+						<param name="icon_off" value="icons/infodialogs/install.png" />
+						<param name="selected" value="ListItem.Property(addon.isinstalled) | !Window.IsActive(addonbrowser)" />
+						<param name="label" value="" />
 					</include>
 					<include content="InfoDialogButton">
-						<param name="id" value="9" />
-						<param name="icon" value="icons/infodialogs/configure.png" />
-						<param name="label" value="$LOCALIZE[24020]" />
+						<param name="id" value="14" />
+						<param name="icon" value="icons/infodialogs/update.png" />
+						<param name="label" value="$LOCALIZE[24069]" />
 					</include>
-					<control type="radiobutton" id="13">
-						<width>264</width>
-						<height>140</height>
-						<align>center</align>
-						<aligny>top</aligny>
-						<textoffsetx>35</textoffsetx>
-						<textoffsety>76</textoffsety>
-						<radioposx>81</radioposx>
-						<radioposy>17</radioposy>
-						<radiowidth>100</radiowidth>
-						<font>font12</font>
-						<hitrect x="21" y="21" w="245" h="100" />
-						<visible>Control.IsEnabled(13)</visible>
-					</control>
 					<include content="InfoDialogButton">
-						<param name="id" value="10" />
-						<param name="icon" value="icons/infodialogs/info.png" />
-						<param name="label" value="$LOCALIZE[39024]" />
+						<param name="id" value="8" />
+						<param name="icon" value="icons/infodialogs/install.png" />
+						<param name="label" value="$LOCALIZE[24138]" />
 					</include>
 					<include content="InfoDialogToggleButton">
 						<param name="id" value="7" />
@@ -278,30 +268,42 @@
 						<param name="label" value="" />
 					</include>
 					<include content="InfoDialogButton">
-						<param name="id" value="8" />
-						<param name="icon" value="icons/infodialogs/install.png" />
-						<param name="label" value="$LOCALIZE[24138]" />
+						<param name="id" value="10" />
+						<param name="icon" value="icons/infodialogs/info.png" />
+						<param name="label" value="$LOCALIZE[39024]" />
+					</include>
+					<control type="radiobutton" id="13">
+						<width>264</width>
+						<height>140</height>
+						<align>center</align>
+						<aligny>top</aligny>
+						<textoffsetx>35</textoffsetx>
+						<textoffsety>76</textoffsety>
+						<radioposx>83</radioposx>
+						<radioposy>17</radioposy>
+						<radiowidth>100</radiowidth>
+						<font>font12</font>
+						<hitrect x="-2" y="21" w="245" h="100" />
+						<visible>Control.IsEnabled(13)</visible>
+					</control>
+					<include content="InfoDialogButton">
+						<param name="id" value="9" />
+						<param name="icon" value="icons/infodialogs/configure.png" />
+						<param name="label" value="$LOCALIZE[24020]" />
 					</include>
 					<include content="InfoDialogButton">
-						<param name="id" value="14" />
-						<param name="icon" value="icons/infodialogs/update.png" />
-						<param name="label" value="$LOCALIZE[24069]" />
-					</include>
-					<include content="InfoDialogToggleButton">
-						<param name="id" value="6" />
-						<param name="icon_on" value="icons/infodialogs/uninstall.png" />
-						<param name="icon_off" value="icons/infodialogs/install.png" />
-						<param name="selected" value="ListItem.Property(addon.isinstalled) | !Window.IsActive(addonbrowser)" />
-						<param name="label" value="" />
+						<param name="id" value="12" />
+						<param name="icon" value="icons/infodialogs/launch.png" />
+						<param name="label" value="$LOCALIZE[518]" />
 					</include>
 				</control>
 			</control>
 			<control type="group">
 				<include>OpenClose_Left</include>
 				<top>158</top>
-				<left>80</left>
+				<right>80</right>
 				<control type="image">
-					<left>-6</left>
+					<right>-6</right>
 					<top>4</top>
 					<width>540</width>
 					<height>540</height>
@@ -311,7 +313,7 @@
 					<bordersize>20</bordersize>
 				</control>
 				<control type="image">
-					<left>14</left>
+					<right>14</right>
 					<top>24</top>
 					<width>500</width>
 					<height>500</height>
@@ -322,14 +324,14 @@
 				<control type="group">
 					<visible>String.IsEqual(ListItem.AddonLifecycleType,$LOCALIZE[24170]) | String.IsEqual(ListItem.AddonLifecycleType,$LOCALIZE[24171])</visible>
 					<control type="image">
-						<left>14</left>
+						<right>14</right>
 						<top>24</top>
 						<width>500</width>
 						<height>500</height>
 						<texture colordiffuse="AAFFFFFF">colors/black.png</texture>
 					</control>
 					<control type="textbox">
-						<left>25</left>
+						<right>25</right>
 						<top>24</top>
 						<width>478</width>
 						<height>500</height>
@@ -341,7 +343,7 @@
 				</control>
 			</control>
 			<control type="textbox">
-				<left>150</left>
+				<right>150</right>
 				<top>980</top>
 				<width>1620</width>
 				<height>82</height>

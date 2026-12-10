@@ -11,12 +11,12 @@
 			<control type="group">
 				<include>OpenClose_Left</include>
 				<control type="fixedlist" id="50">
-					<left>0</left>
+					<right>0</right>
 					<top>list_top_offset</top>
-					<right>918</right>
+					<left>918</left>
 					<bottom>list_bottom_offset</bottom>
-					<onleft>9000</onleft>
-					<onright>73</onright>
+					<onright>9000</onright>
+					<onleft>73</onleft>
 					<onup>50</onup>
 					<ondown>50</ondown>
 					<movement>4</movement>
@@ -36,22 +36,22 @@
 				<depth>DepthContentPanel</depth>
 				<include>OpenClose_Right</include>
 				<width>870</width>
-				<right>0</right>
+				<left>0</left>
 				<include content="ContentPanel">
 					<param name="left" value="-72" />
 					<param name="width" value="970" />
 					<param name="top" value="-20" />
-					<param name="flipx" value="true" />
+					<param name="flipx" value="false" />
 				</include>
 				<control type="scrollbar" id="73">
-					<left>-50</left>
+					<right>-50</right>
 					<top>list_top_offset</top>
 					<width>12</width>
 					<bottom>list_bottom_offset</bottom>
-					<onleft>50</onleft>
 					<onright>50</onright>
+					<onleft>50</onleft>
 					<orientation>vertical</orientation>
-					<animation effect="zoom" start="100,100" end="50,100" center="-50,0" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(73)">conditional</animation>
+					<animation effect="zoom" start="100,100" end="50,100" center="920,0" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(73)">conditional</animation>
 				</control>
 				<control type="group">
 					<include content="PVRInfoPanel">
@@ -62,7 +62,7 @@
 					<control type="group">
 						<bottom>list_bottom_offset</bottom>
 						<height>60</height>
-						<include content="PVRBackendDiskspace"/>
+						<include content="PVRBackendDiskspace" />
 					</control>
 				</control>
 			</control>

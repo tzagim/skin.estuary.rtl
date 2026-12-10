@@ -5,7 +5,7 @@
 		<include>DefaultBackground</include>
 		<control type="mover" id="8">
 			<description>top left mover</description>
-			<left>0</left>
+			<right>0</right>
 			<top>0</top>
 			<width>128</width>
 			<height>128</height>
@@ -20,7 +20,7 @@
 		</control>
 		<control type="mover" id="9">
 			<description>right bottom mover</description>
-			<left>700</left>
+			<right>700</right>
 			<top>500</top>
 			<width>128</width>
 			<height>128</height>
@@ -35,7 +35,7 @@
 		</control>
 		<control type="resize" id="11">
 			<description>pixel aspect ratio</description>
-			<left>0</left>
+			<right>0</right>
 			<top>390</top>
 			<width>500</width>
 			<height>500</height>
@@ -48,7 +48,7 @@
 		</control>
 		<control type="mover" id="10">
 			<description>subtitle position mover</description>
-			<left>200</left>
+			<right>200</right>
 			<top>500</top>
 			<width>380</width>
 			<height>90</height>
@@ -62,7 +62,7 @@
 		</control>
 		<control type="mover" id="12">
 			<description>reset calibration</description>
-			<left>0</left>
+			<right>0</right>
 			<top>900</top>
 			<width>100</width>
 			<height>100</height>
@@ -71,7 +71,7 @@
 		</control>
 		<control type="label">
 			<description>window title</description>
-			<left>0</left>
+			<right>0</right>
 			<top>10</top>
 			<width>100%</width>
 			<align>center</align>
@@ -81,7 +81,7 @@
 		</control>
 		<control type="label" id="2">
 			<description>resolution info</description>
-			<left>0</left>
+			<right>0</right>
 			<top>60</top>
 			<width>100%</width>
 			<align>center</align>
@@ -91,7 +91,7 @@
 		</control>
 		<control type="label" id="3">
 			<description>control description and help</description>
-			<left>0</left>
+			<right>0</right>
 			<top>110</top>
 			<width>100%</width>
 			<align>center</align>
@@ -101,7 +101,7 @@
 		</control>
 		<control type="label" id="4">
 			<description>calibration value</description>
-			<left>0</left>
+			<right>0</right>
 			<top>210</top>
 			<width>100%</width>
 			<align>center</align>

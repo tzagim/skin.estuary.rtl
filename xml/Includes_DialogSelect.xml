@@ -3,7 +3,7 @@
 	<include name="DefaultDialogSelectLayout">
 		<control type="group">
 			<centertop>50%</centertop>
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<height>750</height>
 			<width>1220</width>
 			<include content="DialogBackgroundCommons">
@@ -13,21 +13,21 @@
 				<param name="header_id" value="1" />
 			</include>
 			<control type="image">
-				<left>0</left>
+				<right>0</right>
 				<top>80</top>
 				<width>930</width>
 				<bottom>2</bottom>
 				<texture border="40">buttons/dialogbutton-nofo.png</texture>
 			</control>
 			<control type="list" id="3">
-				<left>20</left>
+				<right>20</right>
 				<top>100</top>
 				<width>890</width>
 				<bottom>20</bottom>
 				<onup>3</onup>
 				<ondown>3</ondown>
-				<onleft>9001</onleft>
-				<onright>61</onright>
+				<onright>9001</onright>
+				<onleft>61</onleft>
 				<pagecontrol>61</pagecontrol>
 				<scrolltime>200</scrolltime>
 				<include content="DefaultSimpleListLayout">
@@ -36,19 +36,19 @@
 				</include>
 			</control>
 			<control type="list" id="6">
-				<left>20</left>
+				<right>20</right>
 				<top>100</top>
 				<width>890</width>
 				<bottom>20</bottom>
 				<onup>6</onup>
 				<ondown>6</ondown>
-				<onleft>9001</onleft>
-				<onright>61</onright>
+				<onright>9001</onright>
+				<onleft>61</onleft>
 				<pagecontrol>61</pagecontrol>
 				<scrolltime>200</scrolltime>
 				<itemlayout height="125" width="890">
 					<control type="image">
-						<left>12</left>
+						<right>12</right>
 						<top>7</top>
 						<width>110</width>
 						<height>110</height>
@@ -57,7 +57,7 @@
 						<visible>!ListItem.Property(PVR.IsRecordingTimer) + !ListItem.Property(PVR.IsRemindingTimer)</visible>
 					</control>
 					<control type="image">
-						<left>27</left>
+						<right>27</right>
 						<top>22</top>
 						<width>80</width>
 						<height>80</height>
@@ -67,7 +67,7 @@
 						<visible>ListItem.Property(PVR.IsRecordingTimer)</visible>
 					</control>
 					<control type="image">
-						<left>27</left>
+						<right>27</right>
 						<top>22</top>
 						<width>80</width>
 						<height>80</height>
@@ -78,7 +78,7 @@
 					</control>
 					<control type="gamecontroller">
 						<description>The animated controller image for game controllers in the select dialog</description>
-						<left>12</left>
+						<right>12</right>
 						<top>7</top>
 						<width>110</width>
 						<height>110</height>
@@ -88,18 +88,18 @@
 						<visible>String.StartsWith(ListItem.FilenameAndPath,peripherals://)</visible>
 					</control>
 					<control type="label">
-						<left>135</left>
+						<right>135</right>
 						<top>0</top>
-						<right>20</right>
+						<left>20</left>
 						<height>60</height>
 						<font>font14</font>
 						<aligny>center</aligny>
 						<label>$INFO[ListItem.Label]</label>
 					</control>
 					<control type="textbox">
-						<left>135</left>
+						<right>135</right>
 						<top>50</top>
-						<right>20</right>
+						<left>20</left>
 						<height>67</height>
 						<font>font12</font>
 						<textcolor>grey</textcolor>
@@ -108,15 +108,15 @@
 				</itemlayout>
 				<focusedlayout height="125" width="890">
 					<control type="image">
-						<left>0</left>
-						<top>0</top>
 						<right>0</right>
+						<top>0</top>
+						<left>0</left>
 						<bottom>0</bottom>
 						<texture colordiffuse="button_focus">lists/focus.png</texture>
 						<animation effect="fade" start="100" end="50" time="0">UnFocus</animation>
 					</control>
 					<control type="image">
-						<left>12</left>
+						<right>12</right>
 						<top>7</top>
 						<width>110</width>
 						<height>110</height>
@@ -125,7 +125,7 @@
 						<visible>!ListItem.Property(PVR.IsRecordingTimer) + !ListItem.Property(PVR.IsRemindingTimer)</visible>
 					</control>
 					<control type="image">
-						<left>27</left>
+						<right>27</right>
 						<top>22</top>
 						<width>80</width>
 						<height>80</height>
@@ -135,7 +135,7 @@
 						<visible>ListItem.Property(PVR.IsRecordingTimer)</visible>
 					</control>
 					<control type="image">
-						<left>27</left>
+						<right>27</right>
 						<top>22</top>
 						<width>80</width>
 						<height>80</height>
@@ -145,7 +145,7 @@
 						<visible>ListItem.Property(PVR.IsRemindingTimer)</visible>
 					</control>
 					<control type="gamecontroller">
-						<left>12</left>
+						<right>12</right>
 						<top>7</top>
 						<width>110</width>
 						<height>110</height>
@@ -155,9 +155,9 @@
 						<visible>String.StartsWith(ListItem.FilenameAndPath,peripherals://)</visible>
 					</control>
 					<control type="label">
-						<left>135</left>
+						<right>135</right>
 						<top>0</top>
-						<right>20</right>
+						<left>20</left>
 						<height>60</height>
 						<aligny>center</aligny>
 						<scroll>true</scroll>
@@ -165,9 +165,9 @@
 						<label>$INFO[ListItem.Label]</label>
 					</control>
 					<control type="textbox">
-						<left>135</left>
+						<right>135</right>
 						<top>50</top>
-						<right>20</right>
+						<left>20</left>
 						<height>67</height>
 						<font>font12</font>
 						<label>$INFO[ListItem.Label2]</label>
@@ -175,31 +175,31 @@
 				</focusedlayout>
 			</control>
 			<control type="scrollbar" id="61">
-				<left>910</left>
+				<right>910</right>
 				<top>100</top>
 				<width>12</width>
 				<bottom>20</bottom>
-				<onleft condition="Control.IsVisible(3)">3</onleft>
-				<onleft condition="Control.IsVisible(6)">6</onleft>
-				<onright>9001</onright>
+				<onright condition="Control.IsVisible(3)">3</onright>
+				<onright condition="Control.IsVisible(6)">6</onright>
+				<onleft>9001</onleft>
 				<orientation>vertical</orientation>
 			</control>
 			<control type="label">
-				<left>925</left>
+				<right>925</right>
 				<bottom>10</bottom>
 				<width>275</width>
 				<height>35</height>
 				<font>font12</font>
-				<align>right</align>
+				<align>left</align>
 				<textcolor>grey</textcolor>
 				<label>$VAR[SelectLabel]</label>
 			</control>
 			<control type="grouplist" id="9001">
-				<left>920</left>
+				<right>920</right>
 				<top>80</top>
-				<onleft>61</onleft>
+				<onright>61</onright>
 				<itemgap>dialogbuttons_itemgap</itemgap>
-				<onright>3</onright>
+				<onleft>3</onleft>
 				<include content="DefaultDialogButton">
 					<param name="id" value="5" />
 					<param name="label" value="" />
@@ -212,6 +212,7 @@
 					<param name="id" value="7" />
 					<param name="label" value="$LOCALIZE[222]" />
 				</include>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 		</control>
 	</include>
@@ -224,7 +225,7 @@
 	-->
 		<control type="group">
 			<centertop>50%</centertop>
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<height>870</height>
 			<width>1270</width>
 			<include content="DialogBackgroundCommons">
@@ -234,21 +235,21 @@
 				<param name="header_id" value="1" />
 			</include>
 			<control type="image">
-				<left>0</left>
+				<right>0</right>
 				<top>80</top>
 				<width>970</width>
 				<bottom>2</bottom>
 				<texture border="40">buttons/dialogbutton-nofo.png</texture>
 			</control>
 			<control type="list" id="3">
-				<left>20</left>
+				<right>20</right>
 				<top>100</top>
 				<width>930</width>
 				<bottom>20</bottom>
 				<onup>3</onup>
 				<ondown>3</ondown>
-				<onleft>9001</onleft>
-				<onright>61</onright>
+				<onright>9001</onright>
+				<onleft>61</onleft>
 				<pagecontrol>61</pagecontrol>
 				<scrolltime>200</scrolltime>
 				<include content="DefaultSimpleListLayout">
@@ -257,14 +258,14 @@
 				</include>
 			</control>
 			<control type="fixedlist" id="6">
-				<left>20</left>
+				<right>20</right>
 				<top>100</top>
 				<width>930</width>
 				<bottom>20</bottom>
 				<onup>6</onup>
 				<ondown>6</ondown>
-				<onleft>9001</onleft>
-				<onright>61</onright>
+				<onright>9001</onright>
+				<onleft>61</onleft>
 				<pagecontrol>61</pagecontrol>
 				<focusposition>4</focusposition>
 				<startmovement>4</startmovement>
@@ -273,7 +274,7 @@
 				<scrolltime>200</scrolltime>
 				<itemlayout height="75" width="930">
 					<control type="image">
-						<left>10</left>
+						<right>10</right>
 						<top>5</top>
 						<width>30</width>
 						<height>30</height>
@@ -283,17 +284,17 @@
 						<visible>ListItem.IsSelected</visible>
 					</control>
 					<control type="label">
-						<left>50</left>
-						<top>5</top>
 						<right>50</right>
+						<top>5</top>
+						<left>50</left>
 						<height>30</height>
 						<aligny>center</aligny>
 						<label>$MAP[DefaultCodecMap, ListItem.Property(stream.codec)]$MAP[DefaultHdrMap, ListItem.Property(stream.hdrtype), | ]$INFO[ListItem.Property(stream.resolution), | ]$VAR[StreamBitrateVar, | , kbps]$INFO[ListItem.Property(stream.fps), | , fps]$VAR[VideoStreamDialogItemLabelVar, - [LIGHT],[/LIGHT]]</label>
 					</control>
 					<control type="label">
-						<left>50</left>
-						<top>45</top>
 						<right>50</right>
+						<top>45</top>
+						<left>50</left>
 						<height>20</height>
 						<font>font10</font>
 						<aligny>center</aligny>
@@ -301,27 +302,27 @@
 						<textcolor>grey</textcolor>
 					</control>
 					<control type="image">
-						<right>10</right>
+						<left>10</left>
 						<top>5</top>
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<align>right</align>
+						<align>left</align>
 						<texture>icons/menumarks/star.png</texture>
 						<visible>ListItem.Property(stream.isdefault)</visible>
 					</control>
 				</itemlayout>
 				<focusedlayout height="75" width="930">
 					<control type="image">
-						<left>0</left>
-						<top>0</top>
 						<right>0</right>
+						<top>0</top>
+						<left>0</left>
 						<bottom>0</bottom>
 						<texture colordiffuse="button_focus">lists/focus.png</texture>
 						<animation effect="fade" start="100" end="50" time="0">UnFocus</animation>
 					</control>
 					<control type="image">
-						<left>10</left>
+						<right>10</right>
 						<top>5</top>
 						<width>30</width>
 						<height>30</height>
@@ -331,18 +332,18 @@
 						<visible>ListItem.IsSelected</visible>
 					</control>
 					<control type="label">
-						<left>50</left>
-						<top>5</top>
 						<right>50</right>
+						<top>5</top>
+						<left>50</left>
 						<height>30</height>
 						<aligny>center</aligny>
 						<scroll>true</scroll>
 						<label>$MAP[DefaultCodecMap, ListItem.Property(stream.codec)]$MAP[DefaultHdrMap, ListItem.Property(stream.hdrtype), | ]$INFO[ListItem.Property(stream.resolution), | ]$VAR[StreamBitrateVar, | , kbps]$INFO[ListItem.Property(stream.fps), | , fps]$VAR[VideoStreamDialogItemLabelVar, - [LIGHT],[/LIGHT]]</label>
 					</control>
 					<control type="label">
-						<left>50</left>
-						<top>45</top>
 						<right>50</right>
+						<top>45</top>
+						<left>50</left>
 						<height>20</height>
 						<font>font10</font>
 						<aligny>center</aligny>
@@ -350,12 +351,12 @@
 						<label>$INFO[ListItem.Property(stream.description),, ]$INFO[ListItem.Property(stream.language),(,)]</label>
 					</control>
 					<control type="image">
-						<right>10</right>
+						<left>10</left>
 						<top>5</top>
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<align>right</align>
+						<align>left</align>
 						<aligny>center</aligny>
 						<texture>icons/menumarks/star.png</texture>
 						<visible>ListItem.Property(stream.isdefault)</visible>
@@ -363,31 +364,31 @@
 				</focusedlayout>
 			</control>
 			<control type="scrollbar" id="61">
-				<left>950</left>
+				<right>950</right>
 				<top>100</top>
 				<width>12</width>
 				<bottom>20</bottom>
-				<onleft condition="Control.IsVisible(3)">3</onleft>
-				<onleft condition="Control.IsVisible(6)">6</onleft>
-				<onright>9001</onright>
+				<onright condition="Control.IsVisible(3)">3</onright>
+				<onright condition="Control.IsVisible(6)">6</onright>
+				<onleft>9001</onleft>
 				<orientation>vertical</orientation>
 			</control>
 			<control type="label">
-				<left>975</left>
+				<right>975</right>
 				<bottom>10</bottom>
 				<width>275</width>
 				<height>35</height>
 				<font>font12</font>
-				<align>right</align>
+				<align>left</align>
 				<textcolor>grey</textcolor>
 				<label>$VAR[SelectLabel]</label>
 			</control>
 			<control type="grouplist" id="9001">
-				<left>970</left>
+				<right>970</right>
 				<top>80</top>
-				<onleft>61</onleft>
+				<onright>61</onright>
 				<itemgap>dialogbuttons_itemgap</itemgap>
-				<onright>3</onright>
+				<onleft>3</onleft>
 				<include content="DefaultDialogButton">
 					<param name="id" value="5" />
 					<param name="label" value="" />
@@ -400,6 +401,7 @@
 					<param name="id" value="7" />
 					<param name="label" value="$LOCALIZE[222]" />
 				</include>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 		</control>
 	</include>
@@ -411,7 +413,7 @@
 	-->
 		<control type="group">
 			<centertop>50%</centertop>
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<height>870</height>
 			<width>1270</width>
 			<include content="DialogBackgroundCommons">
@@ -421,21 +423,21 @@
 				<param name="header_id" value="1" />
 			</include>
 			<control type="image">
-				<left>0</left>
+				<right>0</right>
 				<top>80</top>
 				<width>970</width>
 				<bottom>2</bottom>
 				<texture border="40">buttons/dialogbutton-nofo.png</texture>
 			</control>
 			<control type="list" id="3">
-				<left>20</left>
+				<right>20</right>
 				<top>100</top>
 				<width>930</width>
 				<bottom>20</bottom>
 				<onup>3</onup>
 				<ondown>3</ondown>
-				<onleft>9001</onleft>
-				<onright>61</onright>
+				<onright>9001</onright>
+				<onleft>61</onleft>
 				<pagecontrol>61</pagecontrol>
 				<scrolltime>200</scrolltime>
 				<include content="DefaultSimpleListLayout">
@@ -444,14 +446,14 @@
 				</include>
 			</control>
 			<control type="fixedlist" id="6">
-				<left>20</left>
+				<right>20</right>
 				<top>100</top>
 				<width>930</width>
 				<bottom>20</bottom>
 				<onup>6</onup>
 				<ondown>6</ondown>
-				<onleft>9001</onleft>
-				<onright>61</onright>
+				<onright>9001</onright>
+				<onleft>61</onleft>
 				<pagecontrol>61</pagecontrol>
 				<focusposition>4</focusposition>
 				<startmovement>4</startmovement>
@@ -460,7 +462,7 @@
 				<scrolltime>200</scrolltime>
 				<itemlayout height="75" width="930">
 					<control type="image">
-						<left>10</left>
+						<right>10</right>
 						<top>5</top>
 						<width>30</width>
 						<height>30</height>
@@ -470,17 +472,17 @@
 						<visible>ListItem.IsSelected</visible>
 					</control>
 					<control type="label">
-						<left>50</left>
-						<top>5</top>
 						<right>50</right>
+						<top>5</top>
+						<left>50</left>
 						<height>30</height>
 						<aligny>center</aligny>
 						<label>$INFO[ListItem.Label]$VAR[VideoStreamDialogItemLabelVar, - [LIGHT],[/LIGHT]]</label>
 					</control>
 					<control type="label">
-						<left>50</left>
-						<top>45</top>
 						<right>50</right>
+						<top>45</top>
+						<left>50</left>
 						<height>20</height>
 						<font>font10</font>
 						<aligny>center</aligny>
@@ -488,27 +490,27 @@
 						<textcolor>grey</textcolor>
 					</control>
 					<control type="image">
-						<right>10</right>
+						<left>10</left>
 						<top>5</top>
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<align>right</align>
+						<align>left</align>
 						<texture>icons/menumarks/star.png</texture>
 						<visible>ListItem.Property(stream.isdefault)</visible>
 					</control>
 				</itemlayout>
 				<focusedlayout height="75" width="930">
 					<control type="image">
-						<left>0</left>
-						<top>0</top>
 						<right>0</right>
+						<top>0</top>
+						<left>0</left>
 						<bottom>0</bottom>
 						<texture colordiffuse="button_focus">lists/focus.png</texture>
 						<animation effect="fade" start="100" end="50" time="0">UnFocus</animation>
 					</control>
 					<control type="image">
-						<left>10</left>
+						<right>10</right>
 						<top>5</top>
 						<width>30</width>
 						<height>30</height>
@@ -518,18 +520,18 @@
 						<visible>ListItem.IsSelected</visible>
 					</control>
 					<control type="label">
-						<left>50</left>
-						<top>5</top>
 						<right>50</right>
+						<top>5</top>
+						<left>50</left>
 						<height>30</height>
 						<aligny>center</aligny>
 						<scroll>true</scroll>
 						<label>$INFO[ListItem.Label]$VAR[VideoStreamDialogItemLabelVar, - [LIGHT],[/LIGHT]]</label>
 					</control>
 					<control type="label">
-						<left>50</left>
-						<top>45</top>
 						<right>50</right>
+						<top>45</top>
+						<left>50</left>
 						<height>20</height>
 						<font>font10</font>
 						<aligny>center</aligny>
@@ -537,43 +539,43 @@
 						<label>$MAP[DefaultAltAudioMap, ListItem.Property(stream.codec)]$INFO[ListItem.Property(stream.channels), ]$INFO[ListItem.Property(stream.description), | ]</label>
 					</control>
 					<control type="image">
-						<right>10</right>
+						<left>10</left>
 						<top>5</top>
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<align>right</align>
+						<align>left</align>
 						<texture>icons/menumarks/star.png</texture>
 						<visible>ListItem.Property(stream.isdefault)</visible>
 					</control>
 				</focusedlayout>
 			</control>
 			<control type="scrollbar" id="61">
-				<left>950</left>
+				<right>950</right>
 				<top>100</top>
 				<width>12</width>
 				<bottom>20</bottom>
-				<onleft condition="Control.IsVisible(3)">3</onleft>
-				<onleft condition="Control.IsVisible(6)">6</onleft>
-				<onright>9001</onright>
+				<onright condition="Control.IsVisible(3)">3</onright>
+				<onright condition="Control.IsVisible(6)">6</onright>
+				<onleft>9001</onleft>
 				<orientation>vertical</orientation>
 			</control>
 			<control type="label">
-				<left>975</left>
+				<right>975</right>
 				<bottom>10</bottom>
 				<width>275</width>
 				<height>35</height>
 				<font>font12</font>
-				<align>right</align>
+				<align>left</align>
 				<textcolor>grey</textcolor>
 				<label>$VAR[SelectLabel]</label>
 			</control>
 			<control type="grouplist" id="9001">
-				<left>970</left>
+				<right>970</right>
 				<top>80</top>
-				<onleft>61</onleft>
+				<onright>61</onright>
 				<itemgap>dialogbuttons_itemgap</itemgap>
-				<onright>3</onright>
+				<onleft>3</onleft>
 				<include content="DefaultDialogButton">
 					<param name="id" value="5" />
 					<param name="label" value="" />
@@ -586,6 +588,7 @@
 					<param name="id" value="7" />
 					<param name="label" value="$LOCALIZE[222]" />
 				</include>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 		</control>
 	</include>
@@ -597,7 +600,7 @@
 	-->
 		<control type="group">
 			<centertop>50%</centertop>
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<height>870</height>
 			<width>1220</width>
 			<include content="DialogBackgroundCommons">
@@ -607,21 +610,21 @@
 				<param name="header_id" value="1" />
 			</include>
 			<control type="image">
-				<left>0</left>
+				<right>0</right>
 				<top>80</top>
 				<width>920</width>
 				<bottom>2</bottom>
 				<texture border="40">buttons/dialogbutton-nofo.png</texture>
 			</control>
 			<control type="list" id="3">
-				<left>20</left>
+				<right>20</right>
 				<top>100</top>
 				<width>880</width>
 				<bottom>20</bottom>
 				<onup>3</onup>
 				<ondown>3</ondown>
-				<onleft>9001</onleft>
-				<onright>61</onright>
+				<onright>9001</onright>
+				<onleft>61</onleft>
 				<pagecontrol>61</pagecontrol>
 				<scrolltime>200</scrolltime>
 				<include content="DefaultSimpleListLayout">
@@ -630,14 +633,14 @@
 				</include>
 			</control>
 			<control type="fixedlist" id="6">
-				<left>20</left>
+				<right>20</right>
 				<top>100</top>
 				<width>880</width>
 				<bottom>20</bottom>
 				<onup>6</onup>
 				<ondown>6</ondown>
-				<onleft>9001</onleft>
-				<onright>61</onright>
+				<onright>9001</onright>
+				<onleft>61</onleft>
 				<pagecontrol>61</pagecontrol>
 				<focusposition>4</focusposition>
 				<startmovement>4</startmovement>
@@ -646,7 +649,7 @@
 				<scrolltime>200</scrolltime>
 				<itemlayout height="75" width="880">
 					<control type="image">
-						<left>10</left>
+						<right>10</right>
 						<top>5</top>
 						<width>30</width>
 						<height>30</height>
@@ -656,17 +659,17 @@
 						<visible>ListItem.IsSelected</visible>
 					</control>
 					<control type="label">
-						<left>50</left>
-						<top>5</top>
 						<right>50</right>
+						<top>5</top>
+						<left>50</left>
 						<height>30</height>
 						<aligny>center</aligny>
 						<label>$INFO[ListItem.Label]$VAR[VideoStreamDialogItemLabelVar, - [LIGHT],[/LIGHT]]</label>
 					</control>
 					<control type="label">
-						<left>50</left>
-						<top>45</top>
 						<right>50</right>
+						<top>45</top>
+						<left>50</left>
 						<height>20</height>
 						<font>font10</font>
 						<aligny>center</aligny>
@@ -674,27 +677,27 @@
 						<textcolor>grey</textcolor>
 					</control>
 					<control type="image">
-						<right>10</right>
+						<left>10</left>
 						<top>5</top>
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<align>right</align>
+						<align>left</align>
 						<texture>icons/menumarks/star.png</texture>
 						<visible>ListItem.Property(stream.isdefault)</visible>
 					</control>
 				</itemlayout>
 				<focusedlayout height="75" width="880">
 					<control type="image">
-						<left>0</left>
-						<top>0</top>
 						<right>0</right>
+						<top>0</top>
+						<left>0</left>
 						<bottom>0</bottom>
 						<texture colordiffuse="button_focus">lists/focus.png</texture>
 						<animation effect="fade" start="100" end="50" time="0">UnFocus</animation>
 					</control>
 					<control type="image">
-						<left>10</left>
+						<right>10</right>
 						<top>5</top>
 						<width>30</width>
 						<height>30</height>
@@ -704,17 +707,17 @@
 						<visible>ListItem.IsSelected</visible>
 					</control>
 					<control type="label">
-						<left>50</left>
-						<top>5</top>
 						<right>50</right>
+						<top>5</top>
+						<left>50</left>
 						<height>30</height>
 						<aligny>center</aligny>
 						<label>$INFO[ListItem.Label]$VAR[VideoStreamDialogItemLabelVar, - [LIGHT],[/LIGHT]]</label>
 					</control>
 					<control type="label">
-						<left>50</left>
-						<top>45</top>
 						<right>50</right>
+						<top>45</top>
+						<left>50</left>
 						<height>20</height>
 						<font>font10</font>
 						<aligny>center</aligny>
@@ -723,43 +726,43 @@
 						<scroll>true</scroll>
 					</control>
 					<control type="image">
-						<right>10</right>
+						<left>10</left>
 						<top>5</top>
 						<width>30</width>
 						<height>30</height>
 						<aspectratio>keep</aspectratio>
-						<align>right</align>
+						<align>left</align>
 						<texture>icons/menumarks/star.png</texture>
 						<visible>ListItem.Property(stream.isdefault)</visible>
 					</control>
 				</focusedlayout>
 			</control>
 			<control type="scrollbar" id="61">
-				<left>900</left>
+				<right>900</right>
 				<top>100</top>
 				<width>12</width>
 				<bottom>20</bottom>
-				<onleft condition="Control.IsVisible(3)">3</onleft>
-				<onleft condition="Control.IsVisible(6)">6</onleft>
-				<onright>9001</onright>
+				<onright condition="Control.IsVisible(3)">3</onright>
+				<onright condition="Control.IsVisible(6)">6</onright>
+				<onleft>9001</onleft>
 				<orientation>vertical</orientation>
 			</control>
 			<control type="label">
-				<left>925</left>
+				<right>925</right>
 				<bottom>10</bottom>
 				<width>275</width>
 				<height>35</height>
 				<font>font12</font>
-				<align>right</align>
+				<align>left</align>
 				<textcolor>grey</textcolor>
 				<label>$VAR[SelectLabel]</label>
 			</control>
 			<control type="grouplist" id="9001">
-				<left>920</left>
+				<right>920</right>
 				<top>80</top>
-				<onleft>61</onleft>
+				<onright>61</onright>
 				<itemgap>dialogbuttons_itemgap</itemgap>
-				<onright>3</onright>
+				<onleft>3</onleft>
 				<include content="DefaultDialogButton">
 					<param name="id" value="5" />
 					<param name="label" value="" />
@@ -772,13 +775,14 @@
 					<param name="id" value="7" />
 					<param name="label" value="$LOCALIZE[222]" />
 				</include>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 		</control>
 	</include>
 	<include name="GameDialogSelectSaveLayout">
 		<control type="group">
 			<centertop>50%</centertop>
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<width>1580</width>
 			<height>920</height>
 			<include content="DialogBackgroundCommons">
@@ -791,21 +795,21 @@
 				<description>Content area</description>
 				<top>100</top>
 				<bottom>20</bottom>
-				<left>30</left>
 				<right>30</right>
+				<left>30</left>
 				<control type="group">
 					<description>Panel area, including scroll bar</description>
 					<width>1224</width>
 					<height>748</height>
 					<control type="image">
-						<left>-20</left>
 						<right>-20</right>
+						<left>-20</left>
 						<top>-20</top>
 						<bottom>-20</bottom>
 						<texture border="40">buttons/dialogbutton-nofo.png</texture>
 					</control>
 					<control type="panel" id="3">
-						<onright>9001</onright>
+						<onleft>9001</onleft>
 						<pagecontrol>61</pagecontrol>
 						<scrolltime>200</scrolltime>
 						<itemlayout width="408" height="374">
@@ -883,16 +887,17 @@
 					</control>
 					<control type="scrollbar" id="61">
 						<description>Scroll bar</description>
-						<right>-12</right>
+						<left>-12</left>
 						<width>12</width>
 						<orientation>vertical</orientation>
 					</control>
+					<right>0</right>
 				</control>
 				<control type="grouplist" id="9001">
 					<description>Buttons on the right</description>
-					<left>1240</left>
+					<right>1240</right>
 					<top>-20</top>
-					<onleft>3</onleft>
+					<onright>3</onright>
 					<itemgap>dialogbuttons_itemgap</itemgap>
 					<include content="DefaultDialogButton">
 						<param name="id" value="10825" />
@@ -902,10 +907,11 @@
 						<param name="id" value="10826" />
 						<param name="label" value="$LOCALIZE[222]" />
 					</include>
+					<usecontrolcoords>true</usecontrolcoords>
 				</control>
 				<control type="group">
 					<description>Saved-with emulator name, version and icon</description>
-					<left>1260</left>
+					<right>1260</right>
 					<top>420</top>
 					<control type="label" id="10823">
 						<description>Emulator name</description>
@@ -940,18 +946,18 @@
 					<bottom>0</bottom>
 					<control type="label" id="10822">
 						<description>Caption area</description>
-						<right>200</right>
+						<left>200</left>
 						<font>font12</font>
-						<align>left</align>
+						<align>right</align>
 						<aligny>center</aligny>
 						<shadowcolor>text_shadow</shadowcolor>
 					</control>
 					<control type="label">
 						<description>Item count</description>
-						<right>0</right>
+						<left>0</left>
 						<width>200</width>
 						<font>font12</font>
-						<align>right</align>
+						<align>left</align>
 						<aligny>center</aligny>
 						<textcolor>grey</textcolor>
 						<label>$VAR[SelectLabel]</label>
@@ -963,13 +969,14 @@
 	<include name="GameDialogSelectFilterLayout">
 		<control type="button">
 			<description>background close area</description>
-			<left>0</left>
+			<right>0</right>
 			<top>0</top>
 			<width>100%</width>
 			<bottom>470</bottom>
 			<texturefocus />
 			<texturenofocus />
 			<onclick>Action(close)</onclick>
+			<align>right</align>
 		</control>
 		<control type="group">
 			<bottom>0</bottom>
@@ -981,8 +988,8 @@
 				<texture colordiffuse="E6FFFFFF">dialogs/dialog-bg-nobo.png</texture>
 			</control>
 			<control type="list" id="10813">
-				<left>18</left>
 				<right>18</right>
+				<left>18</left>
 				<top>14</top>
 				<height>56</height>
 				<orientation>horizontal</orientation>
@@ -1027,11 +1034,11 @@
 				<scrolltime tween="sine">200</scrolltime>
 				<orientation>horizontal</orientation>
 				<animation type="Conditional" condition="String.IsEqual(Window.Property(categorymove),next)" reversible="false">
-					<effect type="slide" start="240,0" end="0,0" time="200" tween="cubic" easing="out" />
+					<effect type="slide" start="-240,0" end="0,0" time="200" tween="cubic" easing="out" />
 					<effect type="fade" start="0" end="100" time="200" />
 				</animation>
 				<animation type="Conditional" condition="String.IsEqual(Window.Property(categorymove),previous)" reversible="false">
-					<effect type="slide" start="-240,0" end="0,0" time="200" tween="cubic" easing="out" />
+					<effect type="slide" start="240,0" end="0,0" time="200" tween="cubic" easing="out" />
 					<effect type="fade" start="0" end="100" time="200" />
 				</animation>
 				<itemlayout width="480" height="340">
@@ -1111,18 +1118,20 @@
 					</control>
 				</focusedlayout>
 			</control>
+			<right>0</right>
 		</control>
 	</include>
 	<include name="GameDialogSelectViewLayout">
 		<control type="button">
 			<description>background close area</description>
-			<left>0</left>
+			<right>0</right>
 			<top>0</top>
 			<width>100%</width>
 			<bottom>410</bottom>
 			<texturefocus />
 			<texturenofocus />
 			<onclick>Action(close)</onclick>
+			<align>right</align>
 		</control>
 		<control type="group">
 			<bottom>0</bottom>
@@ -1212,18 +1221,20 @@
 					</control>
 				</focusedlayout>
 			</control>
+			<right>0</right>
 		</control>
 	</include>
 	<include name="GameDialogSelectSaveInGameLayout">
 		<control type="button">
 			<description>background close area</description>
-			<left>0</left>
+			<right>0</right>
 			<top>0</top>
 			<width>100%</width>
 			<bottom>540</bottom>
 			<texturefocus />
 			<texturenofocus />
 			<onclick>Action(close)</onclick>
+			<align>right</align>
 		</control>
 		<control type="group">
 			<bottom>0</bottom>
@@ -1314,15 +1325,16 @@
 			<control type="textbox" id="10812">
 				<description>Description Area</description>
 				<top>410</top>
-				<left>100</left>
 				<right>100</right>
+				<left>100</left>
 				<height>200</height>
 				<font>font37</font>
-				<align>justify</align>
+				<align>right</align>
 				<shadowcolor>text_shadow</shadowcolor>
 				<autoscroll time="3000" delay="5000" repeat="5000">true</autoscroll>
 				<label>$INFO[ListItem.Property(savestate.caption)]</label>
 			</control>
+			<right>0</right>
 		</control>
 	</include>
 </includes>

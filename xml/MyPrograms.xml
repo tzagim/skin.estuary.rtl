@@ -42,6 +42,7 @@
 						<label>$LOCALIZE[10140]</label>
 						<onclick>Addon.OpenSettings($INFO[Container.PluginName])</onclick>
 						<visible>!String.IsEmpty(Container.PluginName)</visible>
+						<align>right</align>
 					</control>
 					<control type="button" id="621">
 						<description>Get more</description>
@@ -49,6 +50,7 @@
 						<label>$LOCALIZE[21452]</label>
 						<onclick>ActivateWindow(addonbrowser,addons://more/executable/,return)</onclick>
 						<visible>Container.Content(addons)</visible>
+						<align>right</align>
 					</control>
 				</control>
 				<include>MediaMenuNowPlaying</include>

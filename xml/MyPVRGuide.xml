@@ -173,7 +173,7 @@
 					<height>300</height>
 					<control type="image">
 						<top>10</top>
-						<left>30</left>
+						<right>30</right>
 						<width>290</width>
 						<height>250</height>
 						<aspectratio align="center" aligny="center">keep</aspectratio>
@@ -194,7 +194,7 @@
 					</control>
 					<control type="image">
 						<top>10</top>
-						<right>30</right>
+						<left>30</left>
 						<width>290</width>
 						<height>250</height>
 						<aspectratio align="center" aligny="center">keep</aspectratio>
@@ -206,16 +206,16 @@
 			</control>
 			<include>PVRChannelNumberInput</include>
 			<include content="TopBar">
-				<param name="breadcrumbs_label" value="$VAR[BreadcrumbsPVRGuideVar]" />
-				<param name="sublabel" value="" />
+				<param name="breadcrumbs_label" value="$VAR[BreadcrumbsPVRGuideVar]"/>
+				<param name="sublabel" value=""/>
 			</include>
 			<include content="BottomBar">
-				<param name="info_visible" value="true" />
+				<param name="info_visible" value="true"/>
 			</include>
 			<control type="group">
 				<include>MediaMenuCommon</include>
 				<include content="PVRSideBar">
-					<param name="group_label2" value="$INFO[Control.GetLabel(30)]" />
+					<param name="group_label2" value="$INFO[Control.GetLabel(30)]"/>
 				</include>
 			</control>
 		</control>

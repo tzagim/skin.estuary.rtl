@@ -15,7 +15,7 @@
 			<bottom>0</bottom>
 			<height>190</height>
 			<control type="image">
-				<left>-40</left>
+				<right>-40</right>
 				<width>120%</width>
 				<height>200</height>
 				<texture flipy="true">frame/osdfade.png</texture>
@@ -25,28 +25,28 @@
 				<animation effect="fade" time="200">VisibleChange</animation>
 				<control type="grouplist">
 					<visible>[PVR.IsRecordingPlayingChannel + !Player.ChannelPreviewActive] | PVR.IsPlayingActiveRecording</visible>
-					<left>20</left>
+					<right>20</right>
 					<centertop>125</centertop>
 					<height>60</height>
-					<align>left</align>
+					<align>right</align>
 					<orientation>horizontal</orientation>
 					<itemgap>-5</itemgap>
-					<control type="image">
-						<top>100</top>
-						<left>20</left>
-						<width>60</width>
-						<height>60</height>
-						<aligny>center</aligny>
-						<texture>osd/fullscreen/buttons/record.png</texture>
-					</control>
 					<control type="label">
 						<top>110</top>
-						<left>90</left>
+						<right>90</right>
 						<width>400</width>
 						<height>60</height>
 						<aligny>center</aligny>
 						<font>font25_title</font>
 						<label>[COLOR red][B]$LOCALIZE[19158][/B][/COLOR]</label>
+					</control>
+					<control type="image">
+						<top>100</top>
+						<right>20</right>
+						<width>60</width>
+						<height>60</height>
+						<aligny>center</aligny>
+						<texture>osd/fullscreen/buttons/record.png</texture>
 					</control>
 				</control>
 				<control type="group">
@@ -55,7 +55,7 @@
 				</control>
 			</control>
 			<control type="label">
-				<centerleft>50%</centerleft>
+				<centerright>50%</centerright>
 				<centertop>120</centertop>
 				<width>50%</width>
 				<height>60</height>
@@ -67,7 +67,7 @@
 				<visible>!Player.ChannelPreviewActive | VideoPlayer.HasEpg</visible>
 			</control>
 			<control type="label" id="40000">
-				<centerleft>50%</centerleft>
+				<centerright>50%</centerright>
 				<centertop>175</centertop>
 				<width>380</width>
 				<height>60</height>
@@ -107,7 +107,7 @@
 					<include content="PVRProgress"/>
 				</control>
 				<control type="slider" id="403">
-					<left>0</left>
+					<right>0</right>
 					<top>65</top>
 					<width>100%</width>
 					<height>26</height>
@@ -120,7 +120,7 @@
 			<control type="group">
 				<visible>!VideoPlayer.Content(LiveTV)</visible>
 				<control type="progress">
-					<left>0</left>
+					<right>0</right>
 					<top>70</top>
 					<width>100%</width>
 					<height>16</height>
@@ -129,7 +129,7 @@
 					<midtexture>colors/white50.png</midtexture>
 				</control>
 				<control type="progress">
-					<left>0</left>
+					<right>0</right>
 					<top>70</top>
 					<width>100%</width>
 					<height>16</height>
@@ -138,7 +138,7 @@
 					<midtexture colordiffuse="button_focus">colors/white.png</midtexture>
 				</control>
 				<control type="slider" id="401">
-					<left>0</left>
+					<right>0</right>
 					<top>65</top>
 					<width>100%</width>
 					<height>26</height>
@@ -149,50 +149,50 @@
 				</control>
 			</control>
 			<control type="ranges">
-				<left>0</left>
+				<right>0</right>
 				<top>70</top>
 				<width>100%</width>
 				<height>8</height>
 				<texturebg border="3" colordiffuse="00FFFFFF">colors/white50.png</texturebg>
-				<lefttexture>colors/white.png</lefttexture>
-				<midtexture colordiffuse="FFFF0000">colors/white.png</midtexture>
 				<righttexture>colors/white.png</righttexture>
+				<midtexture colordiffuse="FFFF0000">colors/white.png</midtexture>
+				<lefttexture>colors/white.png</lefttexture>
 				<info>Player.Editlist</info>
 			</control>
 			<control type="ranges">
-				<left>0</left>
+				<right>0</right>
 				<top>82</top>
 				<width>100%</width>
 				<height>8</height>
 				<texturebg border="3" colordiffuse="00FFFFFF">colors/red50.png</texturebg>
-				<righttexture>colors/red.png</righttexture>
+				<lefttexture>colors/red.png</lefttexture>
 				<info>Player.Cuts</info>
 			</control>
 			<control type="ranges">
-				<left>0</left>
+				<right>0</right>
 				<top>82</top>
 				<width>100%</width>
 				<height>4</height>
 				<texturebg border="3" colordiffuse="00FFFFFF">colors/white50.png</texturebg>
-				<righttexture>colors/white.png</righttexture>
+				<lefttexture>colors/white.png</lefttexture>
 				<info>Player.SceneMarkers</info>
 			</control>
 			<control type="ranges">
-				<left>0</left>
+				<right>0</right>
 				<top>82</top>
 				<width>100%</width>
 				<height>4</height>
 				<texturebg border="3" colordiffuse="00FFFFFF">colors/white50.png</texturebg>
-				<righttexture>colors/white.png</righttexture>
+				<lefttexture>colors/white.png</lefttexture>
 				<info>Player.Chapters</info>
 			</control>
 			<control type="ranges">
-				<left>0</left>
+				<right>0</right>
 				<top>76</top>
 				<width>100%</width>
 				<height>4</height>
 				<texturebg border="3" colordiffuse="00FFFFFF">colors/white50.png</texturebg>
-				<righttexture>colors/white.png</righttexture>
+				<lefttexture>colors/white.png</lefttexture>
 				<info>Player.Bookmarks</info>
 			</control>
 		</control>
@@ -206,7 +206,7 @@
 			<bottom>0</bottom>
 			<height>380</height>
 			<control type="label">
-				<left>20</left>
+				<right>20</right>
 				<width>80%</width>
 				<top>-200</top>
 				<height>25</height>
@@ -215,7 +215,7 @@
 				<font>font45_title</font>
 			</control>
 			<control type="label">
-				<left>20</left>
+				<right>20</right>
 				<width>290</width>
 				<top>-160</top>
 				<height>25</height>
@@ -224,13 +224,13 @@
 				<font>WeatherTemp</font>
 			</control>
 			<control type="image">
-				<left>0</left>
+				<right>0</right>
 				<width>100%</width>
 				<height>240</height>
 				<texture>dialogs/dialog-bg-nobo.png</texture>
 			</control>
 			<control type="image">
-				<left>20</left>
+				<right>20</right>
 				<top>20</top>
 				<width>200</width>
 				<height>200</height>
@@ -238,27 +238,27 @@
 				<texture>$INFO[Player.Icon]</texture>
 			</control>
 			<control type="textbox">
-				<left>240</left>
+				<right>240</right>
 				<top>10</top>
-				<right>20</right>
+				<left>20</left>
 				<height>160</height>
 				<label fallback="19055">$INFO[VideoPlayer.Plot]</label>
-				<align>justify</align>
+				<align>right</align>
 				<autoscroll delay="5000" repeat="7500" time="5000"></autoscroll>
 				<visible>String.IsEmpty(PVR.EpgEventIcon)</visible>
 			</control>
 			<control type="textbox">
-				<left>240</left>
-				<top>10</top>
 				<right>240</right>
+				<top>10</top>
+				<left>240</left>
 				<height>160</height>
 				<label fallback="19055">$INFO[VideoPlayer.Plot]</label>
-				<align>justify</align>
+				<align>right</align>
 				<autoscroll delay="5000" repeat="7500" time="5000"></autoscroll>
 				<visible>!String.IsEmpty(PVR.EpgEventIcon)</visible>
 			</control>
 			<control type="image">
-				<right>20</right>
+				<left>20</left>
 				<top>20</top>
 				<width>200</width>
 				<height>200</height>
@@ -267,15 +267,15 @@
 				<visible>!String.IsEmpty(PVR.EpgEventIcon)</visible>
 			</control>
 			<control type="label">
-				<left>240</left>
+				<right>240</right>
 				<top>180</top>
-				<right>20</right>
+				<left>20</left>
 				<height>25</height>
 				<label>$VAR[OSDNextLabelVar]</label>
 				<visible>VideoPlayer.HasEpg + !RDS.HasRadioText</visible>
 			</control>
 			<control type="label">
-				<left>240</left>
+				<right>240</right>
 				<top>180</top>
 				<height>25</height>
 				<label>[COLOR grey]$LOCALIZE[14304]: [/COLOR]$INFO[RDS.GetLine(0)]</label>
@@ -291,14 +291,14 @@
 			<bottom>0</bottom>
 			<height>470</height>
 			<control type="image">
-				<left>0</left>
+				<right>0</right>
 				<width>100%</width>
 				<height>330</height>
 				<texture>dialogs/dialog-bg-nobo.png</texture>
 			</control>
 			<control type="image">
 				<depth>DepthOSD+</depth>
-				<left>10</left>
+				<right>10</right>
 				<bottom>145</bottom>
 				<width>400</width>
 				<height>600</height>
@@ -309,9 +309,9 @@
 				<include>OpenClose_Left</include>
 			</control>
 			<control type="grouplist">
-				<left>420</left>
+				<right>420</right>
 				<top>10</top>
-				<right>20</right>
+				<left>20</left>
 				<height>300</height>
 				<align>left</align>
 				<orientation>vertical</orientation>
@@ -319,14 +319,14 @@
 				<control type="textbox">
 					<height>294</height>
 					<label fallback="10005">$INFO[VideoPlayer.Tagline,[B],[/B][CR]]$INFO[VideoPlayer.Plot]</label>
-					<align>left</align>
+					<align>right</align>
 					<autoscroll delay="5000" repeat="7500" time="5000"></autoscroll>
 					<visible>Integer.IsGreaterOrEqual(Playlist.Position(video), Playlist.Length(video))</visible>
 				</control>
 				<control type="textbox">
 					<height>250</height>
 					<label fallback="10005">$INFO[VideoPlayer.Tagline,[B],[/B][CR]]$INFO[VideoPlayer.Plot]</label>
-					<align>left</align>
+					<align>right</align>
 					<autoscroll delay="5000" repeat="7500" time="5000"></autoscroll>
 					<visible>Integer.IsLess(Playlist.Position(video), Playlist.Length(video))</visible>
 				</control>

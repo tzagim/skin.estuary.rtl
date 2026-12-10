@@ -27,14 +27,14 @@
 				<control type="group">
 					<visible>String.IsEqual(ListItem.AddonLifecycleType,$LOCALIZE[24170]) | String.IsEqual(ListItem.AddonLifecycleType,$LOCALIZE[24171])</visible>
 					<control type="image">
-						<left>64</left>
+						<right>64</right>
 						<top>109</top>
 						<width>472</width>
 						<height>472</height>
 						<texture colordiffuse="AAFFFFFF">colors/black.png</texture>
 					</control>
 					<control type="textbox">
-						<left>75</left>
+						<right>75</right>
 						<top>110</top>
 						<width>450</width>
 						<height>470</height>
@@ -62,12 +62,14 @@
 						<label>$LOCALIZE[31021]</label>
 					</control>
 					<control type="radiobutton" id="7">
+						<radioposx>-20</radioposx>
 						<description>Hide foreign</description>
 						<include>MediaMenuItemsCommon</include>
 						<label>$LOCALIZE[25001]</label>
 						<visible>Control.IsEnabled(7)</visible>
 					</control>
 					<control type="radiobutton" id="8">
+						<radioposx>-20</radioposx>
 						<description>Hide incompatible</description>
 						<include>MediaMenuItemsCommon</include>
 						<label>$LOCALIZE[24999]</label>
@@ -77,11 +79,13 @@
 						<description>Check for repository updates</description>
 						<include>MediaMenuItemsCommon</include>
 						<label>$LOCALIZE[24034]</label>
+						<align>right</align>
 					</control>
 					<control type="button" id="5">
 						<description>Addon settings</description>
 						<include>MediaMenuItemsCommon</include>
 						<label>$LOCALIZE[10004]</label>
+						<align>right</align>
 					</control>
 					<include>MediaMenuNowPlaying</include>
 				</control>

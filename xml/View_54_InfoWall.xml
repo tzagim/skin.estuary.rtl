@@ -169,14 +169,14 @@
 				<label>$PARAM[thumb_label]</label>
 				<font>font20_title</font>
 				<shadowcolor>text_shadow</shadowcolor>
-				<align>left</align>
+				<align>right</align>
 			</control>
 			<control type="image">		
 				<left>260</left>
 				<top>175</top>
 				<width>32</width>
 				<height>32</height>
-				<align>right</align>
+				<align>left</align>
 				<texture>$VAR[ItemStatusIconVar]</texture>
 			</control>
 			<control type="textbox">
@@ -315,7 +315,7 @@
 					<top>358</top>
 					<width>24</width>
 					<height>24</height>
-					<align>left</align>
+					<align>right</align>
 					<aligny>center</aligny>
 					<texture>$VAR[ItemTypeIconVar]</texture>
 				</control>
@@ -324,7 +324,7 @@
 					<top>358</top>
 					<width>24</width>
 					<height>24</height>
-					<align>left</align>
+					<align>right</align>
 					<aligny>center</aligny>
 					<texture>overlays/extras.png</texture>
 					<visible>ListItem.HasVideoVersions + ListItem.HasVideoExtras + !$EXP[videoasset_true] + !System.GetBool(videolibrary.flattenversions)</visible>
@@ -336,7 +336,7 @@
 					<label>$VAR[WatchedStatusVar]</label>
 					<font>font20_title</font>
 					<shadowcolor>text_shadow</shadowcolor>
-					<align>right</align>
+					<align>left</align>
 					<visible>String.IsEqual(ListItem.DBtype,tvshow) | String.IsEqual(ListItem.DBtype,set) | String.IsEqual(ListItem.DBType,season)</visible>
 				</control>
 				<control type="image">
@@ -367,17 +367,17 @@
 	<include name="View_54_InfoWall">
 		<control type="group">
 			<include>OpenClose_Right</include>
-			<left>100</left>
+			<right>100</right>
 			<top>0</top>
 			<visible>Control.IsVisible(54)</visible>
 			<include>Visible_Right</include>
 			<control type="panel" id="54">
-				<left>490</left>
+				<right>490</right>
 				<top>0</top>
-				<right>15</right>
+				<left>15</left>
 				<height>100%</height>
-				<onleft>9000</onleft>
-				<onright>531</onright>
+				<onright>9000</onright>
+				<onleft>531</onleft>
 				<onup condition="Integer.IsGreater(Container.NumPages,1)">54</onup>
 				<onup condition="!Integer.IsGreater(Container.NumPages,1)">9000</onup>
 				<ondown>54</ondown>

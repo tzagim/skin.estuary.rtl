@@ -7,42 +7,50 @@
 	<controls>
 		<control type="button" id="6">
 			<include>HiddenObject</include>
+			<align>right</align>
 		</control>
 		<control type="button" id="7">
 			<enable>String.IsEmpty(Container.PluginName) + !Container.Content(Sets)</enable>
 			<include>HiddenObject</include>
+			<align>right</align>
 		</control>
 		<control type="togglebutton" id="8">
 			<include>HiddenObject</include>
+			<align>right</align>
 		</control>
 		<control type="button" id="10">
 			<include>HiddenObject</include>
+			<align>right</align>
 		</control>
 		<control type="button" id="11">
 			<include>HiddenObject</include>
+			<align>right</align>
 		</control>
 		<control type="button" id="13">
 			<include>HiddenObject</include>
+			<align>right</align>
 		</control>
 		<control type="button" id="14">
 			<include>HiddenObject</include>
+			<align>right</align>
 		</control>
 		<control type="button" id="15">
 			<include>HiddenObject</include>
+			<align>right</align>
 		</control>
 		<control type="group">
 			<centertop>50%</centertop>
 			<height>1080</height>
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<width>1920</width>
 			<animation effect="fade" start="100" end="0" time="200" tween="sine" condition="Window.IsVisible(script-embuary-video.xml) | Window.IsVisible(script-embuary-person.xml) | Window.IsVisible(script-embuary-image.xml)">Conditional</animation>
 			<control type="group">
 				<top>150</top>
-				<left>66</left>
+				<right>66</right>
 				<include>OpenClose_Left</include>
 				<control type="image">
 					<top>-16</top>
-					<left>-16</left>
+					<right>-16</right>
 					<width>566</width>
 					<height>841</height>
 					<texture>colors/black.png</texture>
@@ -51,7 +59,7 @@
 				</control>
 				<control type="image">
 					<depth>DepthContentPopout</depth>
-					<left>4</left>
+					<right>4</right>
 					<top>4</top>
 					<width>526</width>
 					<height>801</height>
@@ -62,7 +70,7 @@
 					<visible>String.IsEqual(ListItem.DBType,episode) | String.IsEqual(ListItem.DBType,video)</visible>
 					<visible>!String.IsEmpty(ListItem.Art(thumb)) + !String.IsEqual(ListItem.Art(thumb),ListItem.Art(poster))</visible>
 					<control type="image">
-						<left>4</left>
+						<right>4</right>
 						<top>4</top>
 						<width>526</width>
 						<height>801</height>
@@ -70,7 +78,7 @@
 						<texture colordiffuse="AAFFFFFF" fallback="DefaultVideo.png">colors/black.png</texture>
 					</control>
 					<control type="image">
-						<left>14</left>
+						<right>14</right>
 						<top>4</top>
 						<width>506</width>
 						<height>801</height>
@@ -83,7 +91,7 @@
 			</control>
 			<control type="group">
 				<top>154</top>
-				<left>70</left>
+				<right>70</right>
 				<visible>String.IsEqual(ListItem.DBType,musicvideo) + !Skin.HasSetting(show_musicvideoposter)</visible>
 				<include>OpenClose_Left</include>
 				<control type="image">
@@ -91,9 +99,10 @@
 					<height>801</height>
 					<aspectratio>stretch</aspectratio>
 					<texture colordiffuse="FF555555">DefaultVideo.png</texture>
+					<right>0</right>
 				</control>
 				<control type="image">
-					<left>10</left>
+					<right>10</right>
 					<width>506</width>
 					<height>801</height>
 					<aspectratio>keep</aspectratio>
@@ -104,7 +113,7 @@
 			</control>
 			<control type="group">
 				<include>OpenClose_Right</include>
-				<left>620</left>
+				<right>620</right>
 				<top>-30</top>
 				<control type="group" id="140">
 					<top>468</top>
@@ -119,14 +128,16 @@
 						<onclick>SetProperty(TextViewer_Text,$ESCVAR[VideoInfoPlotVar],home)</onclick>
 						<onclick>ActivateWindow(1102)</onclick>
 						<onup>50</onup>
-						<onleft>4000</onleft>
 						<onright>4000</onright>
+						<onleft>4000</onleft>
 						<ondown>5000</ondown>
 						<texturenofocus border="21">dialogs/dialog-bg.png</texturenofocus>
 						<visible>Integer.IsGreater(Container(4000).NumItems,0)</visible>
+						<align>right</align>
+						<right>0</right>
 					</control>
 					<control type="image">
-						<left>735</left>
+						<right>735</right>
 						<width>509</width>
 						<height>418</height>
 						<aligny>bottom</aligny>
@@ -144,14 +155,16 @@
 						<onclick>SetProperty(TextViewer_Text,$ESCVAR[VideoInfoPlotVar],home)</onclick>
 						<onclick>ActivateWindow(1102)</onclick>
 						<onup>50</onup>
-						<onleft>4000</onleft>
 						<onright>4000</onright>
+						<onleft>4000</onleft>
 						<ondown>5000</ondown>
 						<texturenofocus border="21">dialogs/dialog-bg.png</texturenofocus>
 						<visible>!Integer.IsGreater(Container(4000).NumItems,0)</visible>
+						<align>right</align>
+						<right>0</right>
 					</control>
 					<control type="textbox">
-						<left>40</left>
+						<right>40</right>
 						<top>25</top>
 						<width>670</width>
 						<height>368</height>
@@ -160,7 +173,7 @@
 						<visible>Integer.IsGreater(Container(4000).NumItems,0)</visible>
 					</control>
 					<control type="textbox">
-						<left>40</left>
+						<right>40</right>
 						<top>25</top>
 						<width>1165</width>
 						<height>368</height>
@@ -171,14 +184,14 @@
 				</control>
 				<control type="grouplist" id="4000">
 					<orientation>vertical</orientation>
-					<left>755</left>
+					<right>755</right>
 					<top>488</top>
 					<height>377</height>
 					<itemgap>-8</itemgap>
 					<ondown>5000</ondown>
 					<onup>50</onup>
-					<onright>140</onright>
 					<onleft>140</onleft>
+					<onright>140</onright>
 					<include content="InfoDialogMetadata">
 						<param name="control_id" value="146" />
 						<param name="label" value="[COLOR button_focus]$LOCALIZE[40003]: [/COLOR]$INFO[ListItem.VideoVersionName]" />
@@ -295,18 +308,19 @@
 						<param name="altlabel" value="$LOCALIZE[564]: $INFO[ListItem.DBType]" />
 						<param name="visible" value="!String.IsEmpty(ListItem.DBType)" />
 					</include>
+					<usecontrolcoords>true</usecontrolcoords>
 				</control>
 				<control type="group">
 					<visible>Integer.IsEqual(Container(50).NumItems,0) + String.IsEmpty(ListItem.Art(tvshow.banner)) + String.IsEmpty(ListItem.Art(banner))</visible>
 					<control type="image">
-						<left>0</left>
+						<right>0</right>
 						<top>164</top>
 						<width>1245</width>
 						<height>328</height>
 						<texture border="21">dialogs/dialog-bg.png</texture>
 					</control>
 					<control type="textbox">
-						<left>17</left>
+						<right>17</right>
 						<top>185</top>
 						<width>1210</width>
 						<height>283</height>
@@ -317,7 +331,7 @@
 					</control>
 				</control>
 				<control type="image">
-					<left>77</left>
+					<right>77</right>
 					<top>185</top>
 					<width>1090</width>
 					<height>283</height>
@@ -333,8 +347,8 @@
 					<onup condition="System.AddonIsEnabled(script.embuary.info) + Control.HasFocus(50) + !String.IsEqual(ListItem.DBType,set)">RunScript(script.embuary.info,call=person,query='$ESCINFO[Container(50).ListItem.Label]')</onup>
 					<onup condition="System.HasAddon(script.embuary.info) + !System.AddonIsEnabled(script.embuary.info) + !String.IsEqual(ListItem.DBType,set)">EnableAddon(script.embuary.info)</onup>
 					<onup condition="!System.HasAddon(script.embuary.info) + !String.IsEqual(ListItem.DBType,set)">InstallAddon(script.embuary.info)</onup>
-					<onleft>50</onleft>
 					<onright>50</onright>
+					<onleft>50</onleft>
 					<ondown>140</ondown>
 					<scrolltime>200</scrolltime>
 					<orientation>horizontal</orientation>
@@ -543,14 +557,15 @@
 							</control>
 						</control>
 					</focusedlayout>
+					<right>0</right>
 				</control>
 				<control type="list" id="5000">
-					<left>0</left>
+					<right>0</right>
 					<top>864</top>
 					<width>1235</width>
 					<height>400</height>
-					<onleft>5000</onleft>
 					<onright>5000</onright>
+					<onleft>5000</onleft>
 					<onup>140</onup>
 					<ondown condition="!Integer.IsGreater(Container(5000).Position,4)">SetFocus(50,$INFO[Container(5000).Position])</ondown>
 					<ondown condition="Integer.IsGreater(Container(5000).Position,4)">SetFocus(50,4)</ondown>
@@ -759,9 +774,9 @@
 				</include>
 			</control>
 			<control type="label">
-				<right>80</right>
+				<left>80</left>
 				<top>970</top>
-				<align>right</align>
+				<align>left</align>
 				<width>1194</width>
 				<height>44</height>
 				<font>font20_title</font>
@@ -784,7 +799,7 @@
 			<animation effect="fade" start="0" end="100" time="300" delay="300">WindowOpen</animation>
 			<animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
 			<animation effect="fade" start="100" end="0" time="200" tween="sine" condition="Window.IsVisible(script-embuary-video.xml) | Window.IsVisible(script-embuary-person.xml) | Window.IsVisible(script-embuary-image.xml)">Conditional</animation>
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<width>1920</width>
 			<bottom>10</bottom>
 			<height>40</height>
@@ -793,16 +808,16 @@
 				<visible>Control.HasFocus(50) + !String.IsEqual(ListItem.DBType,set)</visible>
 				<animation effect="fade" time="200">VisibleChange</animation>
 				<top>-10</top>
-				<left>0</left>
+				<right>0</right>
 				<control type="image">
-					<left>21</left>
+					<right>21</right>
 					<width>36</width>
 					<height>36</height>
-					<animation effect="rotate" end="-90" center="36,19" time="0" condition="true">Conditional</animation>
+					<animation effect="rotate" end="90" center="36,19" time="0" condition="true">Conditional</animation>
 					<texture colordiffuse="grey">frame/menu-nofo.png</texture>
 				</control>
 				<control type="label">
-					<left>74</left>
+					<right>74</right>
 					<width>500</width>
 					<height>44</height>
 					<shadowcolor>text_shadow</shadowcolor>
@@ -813,16 +828,16 @@
 				<visible>Control.HasFocus(138)</visible>
 				<animation effect="fade" time="200">VisibleChange</animation>
 				<top>-10</top>
-				<left>0</left>
+				<right>0</right>
 				<control type="image">
 					<top>4</top>
-					<left>17</left>
+					<right>17</right>
 					<width>36</width>
 					<height>36</height>
 					<texture colordiffuse="grey">lists/played-total.png</texture>
 				</control>
 				<control type="label">
-					<left>74</left>
+					<right>74</right>
 					<width>800</width>
 					<height>44</height>
 					<shadowcolor>text_shadow</shadowcolor>

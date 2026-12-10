@@ -8,13 +8,14 @@
 			<animation effect="fade" delay="500" time="0" start="100" end="0">WindowOpen</animation>
 			<onclick>noop</onclick>
 			<visible>Control.IsVisible(51)</visible>
+			<align>right</align>
 		</control>
 		<control type="group">
 			<description>Poster Viewtype</description>
 			<centertop>50%</centertop>
 			<height>720</height>
 			<control type="image">
-				<left>0</left>
+				<right>0</right>
 				<top>8</top>
 				<width>100%</width>
 				<height>415</height>
@@ -29,7 +30,7 @@
 				<include>Visible_Right</include>
 				<include>OpenClose_Right</include>
 				<control type="fixedlist" id="51">
-					<left>0</left>
+					<right>0</right>
 					<top>0</top>
 					<width>110%</width>
 					<height>704</height>
@@ -38,11 +39,11 @@
 					<pagecontrol>5199</pagecontrol>
 					<scrolltime tween="cubic" easing="out">500</scrolltime>
 					<orientation>horizontal</orientation>
-					<onleft>51</onleft>
+					<onright>51</onright>
 					<onup>9000</onup>
 					<ondown>5199</ondown>
-					<onright>51</onright>
-					<hitrect x="100" y="0" w="800" h="400" />
+					<onleft>51</onleft>
+					<hitrect x="900r" y="0" w="800" h="400" />
 					<visible>Container.Content(movies) | Container.Content(seasons) | Container.Content(sets) | Container.Content(tvshows) | Container.Content(games) | $EXP[videoasset_true]</visible>
 					<preloaditems>1</preloaditems>
 					<viewtype label="20021">icon</viewtype>
@@ -77,7 +78,7 @@
 				<control type="group">
 					<top>25</top>
 					<control type="group">
-						<left>635</left>
+						<right>635</right>
 						<top>480</top>
 						<height>245</height>
 						<visible>ListItem.IsCollection + String.IsEmpty(ListItem.PlotOutline) + String.IsEmpty(ListItem.Plot)</visible>
@@ -89,19 +90,19 @@
 						</include>
 					</control>
 					<control type="label">
-						<left>645</left>
+						<right>645</right>
 						<top>400</top>
-						<right>50</right>
+						<left>50</left>
 						<height>40</height>
 						<label>$VAR[ListLabelVar]$VAR[ListSubLabelVar]</label>
 						<font>font45_title</font>
 						<shadowcolor>text_shadow</shadowcolor>
 					</control>
 					<control type="textbox">
-						<left>645</left>
+						<right>645</right>
 						<top>480</top>
 						<height>250</height>
-						<right>115</right>
+						<left>115</left>
 						<autoscroll time="3000" delay="7000" repeat="5000">!System.HasActiveModalDialog + Skin.HasSetting(AutoScroll)</autoscroll>
 						<label>$VAR[PlotTextBoxVar]</label>
 						<shadowcolor>text_shadow</shadowcolor>
@@ -113,14 +114,14 @@
 		<control type="group">
 			<centertop>50%</centertop>
 			<height>670</height>
-			<left>101</left>
+			<right>101</right>
 			<depth>DepthContentPopout</depth>
 			<visible>Control.IsVisible(51)</visible>
 			<include>OpenClose_Left</include>
 			<include>Visible_Left</include>
 			<control type="image">
 				<top>-16</top>
-				<left>-16</left>
+				<right>-16</right>
 				<width>516</width>
 				<height>756</height>
 				<texture>colors/black.png</texture>
@@ -128,7 +129,7 @@
 				<bordersize>20</bordersize>
 			</control>
 			<control type="image">
-				<left>4</left>
+				<right>4</right>
 				<top>4</top>
 				<width>476</width>
 				<height>716</height>
@@ -139,7 +140,7 @@
 			<control type="group">
 				<visible>String.IsEqual(ListItem.DBtype,tvshow) | String.IsEqual(ListItem.DBType,season) | ListItem.IsRecording | ListItem.HasReminder | ListItem.HasTimer | ListItem.IsCollection | ListItem.HasVideoVersions | ListItem.IsPlaying | ListItem.IsResumable | ListItem.HasVideoExtras | ListItem.HasArchive | Integer.IsGreater(ListItem.Playcount,0)</visible>
 				<control type="image">
-					<left>4</left>
+					<right>4</right>
 					<top>670</top>
 					<width>476</width>
 					<height>50</height>
@@ -147,48 +148,48 @@
 					<visible>!String.IsEmpty(ListItem.Art(poster))</visible>
 				</control>
 				<control type="image">
-					<left>10</left>
+					<right>10</right>
 					<top>684</top>
 					<width>32</width>
 					<height>32</height>
-					<align>left</align>
+					<align>right</align>
 					<aligny>center</aligny>
 					<texture>$VAR[ItemTypeIconVar]</texture>
 				</control>
 				<control type="image">
-					<left>45</left>
+					<right>45</right>
 					<top>684</top>
 					<width>32</width>
 					<height>32</height>
-					<align>left</align>
+					<align>right</align>
 					<aligny>center</aligny>
 					<texture>overlays/extras.png</texture>
 					<visible>ListItem.HasVideoVersions + ListItem.HasVideoExtras + !$EXP[videoasset_true] + !System.GetBool(videolibrary.flattenversions)</visible>
 				</control>
 				<control type="label">
-					<left>100</left>
+					<right>100</right>
 					<top>684</top>
 					<width>330</width>
 					<height>32</height>
 					<label>$VAR[WatchedStatusVar]</label>
 					<font>font20_title</font>
 					<shadowcolor>text_shadow</shadowcolor>
-					<align>right</align>
+					<align>left</align>
 					<aligny>center</aligny>
 					<visible>String.IsEqual(ListItem.DBtype,tvshow) | String.IsEqual(ListItem.DBtype,set) | String.IsEqual(ListItem.DBType,season)</visible>
 				</control>
 				<control type="image">
-					<left>435</left>
+					<right>435</right>
 					<top>684</top>
 					<width>32</width>
 					<height>32</height>
 					<texture>$VAR[ItemStatusIconVar]</texture>
-					<align>right</align>
+					<align>left</align>
 					<aligny>center</aligny>
 				</control>
 			</control>
 			<control type="progress">
-				<left>4</left>
+				<right>4</right>
 				<top>702</top>
 				<width>476</width>
 				<height>1</height>
@@ -198,7 +199,7 @@
 				<visible>!Integer.IsEqual(ListItem.PercentPlayed,0)</visible>
 			</control>
 			<control type="image">
-				<left>1</left>
+				<right>1</right>
 				<top>1</top>
 				<width>482</width>
 				<height>721</height>
@@ -207,7 +208,7 @@
 				<texture border="4" infill="false" colordiffuse="button_focus">colors/white.png</texture>
 			</control>
 			<control type="group">
-				<left>216</left>
+				<right>216</right>
 				<top>-18</top>
 				<include content="RatingCircle">
 					<param name="animation" value="True" />

@@ -6,7 +6,7 @@
 		<control type="group">
 			<centertop>50%</centertop>
 			<height>995</height>
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<width>1820</width>
 			<include content="DialogBackgroundCommons">
 				<param name="width" value="1820" />
@@ -15,49 +15,49 @@
 				<param name="header_id" value="2" />
 			</include>
 			<control type="group">
-				<left>10</left>
+				<right>10</right>
 				<top>70</top>
 				<control type="scrollbar" id="60">
-					<left>660</left>
+					<right>660</right>
 					<top>30</top>
 					<width>12</width>
 					<height>870</height>
-					<onleft>20</onleft>
-					<onright condition="Integer.IsGreater(Container(20).NumItems, 0)">9002</onright>
-					<onright condition="Integer.IsEqual(Container(20).NumItems, 0)">9003</onright>
+					<onright>20</onright>
+					<onleft condition="Integer.IsGreater(Container(20).NumItems, 0)">9002</onleft>
+					<onleft condition="Integer.IsEqual(Container(20).NumItems, 0)">9003</onleft>
 					<orientation>vertical</orientation>
 				</control>
 				<control type="image">
-					<left>0</left>
+					<right>0</right>
 					<top>10</top>
 					<width>672</width>
 					<height>910</height>
 					<texture border="40">buttons/dialogbutton-nofo.png</texture>
 				</control>
 				<control type="list" id="20">
-					<left>20</left>
+					<right>20</right>
 					<top>30</top>
 					<width>630</width>
 					<height>870</height>
 					<onup>20</onup>
 					<ondown>20</ondown>
-					<onleft>9000</onleft>
-					<onright>60</onright>
+					<onright>9000</onright>
+					<onleft>60</onleft>
 					<pagecontrol>60</pagecontrol>
 					<scrolltime>200</scrolltime>
 					<itemlayout height="70" width="630">
 						<control type="group">
 							<animation effect="fade" start="100" end="50" time="0" condition="!ListItem.Property(ActiveChannel)">Conditional</animation>
 							<control type="image">
-								<left>0</left>
 								<right>0</right>
+								<left>0</left>
 								<bottom>0</bottom>
 								<texture colordiffuse="selected">colors/white.png</texture>
 								<animation effect="fade" end="20" time="0" condition="true">Conditional</animation>
 								<visible>ListItem.Property(Changed)</visible>
 							</control>
 							<control type="image">
-								<left>15</left>
+								<right>15</right>
 								<top>10</top>
 								<width>50</width>
 								<height>50</height>
@@ -65,7 +65,7 @@
 								<aspectratio>keep</aspectratio>
 							</control>
 							<control type="image">
-								<right>0</right>
+								<left>0</left>
 								<top>10</top>
 								<width>50</width>
 								<height>50</height>
@@ -74,8 +74,8 @@
 								<visible>ListItem.Property(ParentalLocked)</visible>
 							</control>
 							<control type="label">
-								<left>85</left>
-								<right>40</right>
+								<right>85</right>
+								<left>40</left>
 								<bottom>0</bottom>
 								<aligny>center</aligny>
 								<label>$INFO[ListItem.Property(Number),[B],[/B] - ]$INFO[ListItem.Property(Name)]</label>
@@ -84,22 +84,22 @@
 					</itemlayout>
 					<focusedlayout height="70" width="630">
 						<control type="image">
-							<left>0</left>
 							<right>0</right>
+							<left>0</left>
 							<bottom>0</bottom>
 							<texture colordiffuse="selected">colors/white.png</texture>
 							<animation effect="fade" end="20" time="0" condition="true">Conditional</animation>
 							<visible>ListItem.Property(Changed)</visible>
 						</control>
 						<control type="image">
-							<left>0</left>
 							<right>0</right>
+							<left>0</left>
 							<bottom>0</bottom>
 							<texture colordiffuse="button_focus">lists/focus.png</texture>
 							<animation effect="fade" start="100" end="30" time="0" condition="!Control.HasFocus(20)">conditional</animation>
 						</control>
 						<control type="image">
-							<left>15</left>
+							<right>15</right>
 							<top>10</top>
 							<width>50</width>
 							<height>50</height>
@@ -107,7 +107,7 @@
 							<aspectratio>keep</aspectratio>
 						</control>
 						<control type="image">
-							<right>0</right>
+							<left>0</left>
 							<top>10</top>
 							<width>50</width>
 							<height>50</height>
@@ -116,18 +116,18 @@
 							<visible>ListItem.Property(ParentalLocked)</visible>
 						</control>
 						<control type="label">
-							<left>45</left>
+							<right>45</right>
 							<top>-15</top>
-							<right>40</right>
+							<left>40</left>
 							<height>70</height>
 							<textoffsetx>40</textoffsetx>
 							<aligny>center</aligny>
 							<label>$INFO[ListItem.Property(Number),[B],[/B] - ]$INFO[ListItem.Property(Name)]</label>
 						</control>
 						<control type="label">
-							<left>85</left>
+							<right>85</right>
 							<top>35</top>
-							<right>40</right>
+							<left>40</left>
 							<height>30</height>
 							<font>font12</font>
 							<aligny>center</aligny>
@@ -137,11 +137,11 @@
 				</control>
 			</control>
 			<control type="group">
-				<left>700</left>
+				<right>700</right>
 				<control type="grouplist" id="9002">
 					<top>80</top>
-					<onleft>60</onleft>
-					<onright>9000</onright>
+					<onright>60</onright>
+					<onleft>9000</onleft>
 					<onup>34</onup>
 					<ondown>35</ondown>
 					<itemgap>-22</itemgap>
@@ -155,46 +155,55 @@
 						<aligny>center</aligny>
 						<textcolor>button_focus</textcolor>
 						<shadowcolor>black</shadowcolor>
+						<right>0</right>
 					</control>
 					<control type="radiobutton" id="7">
 						<description>Channel activated</description>
 						<width>700</width>
 						<include>SettingsItemCommon</include>
 						<label>$LOCALIZE[19074]</label>
+						<right>0</right>
 					</control>
 					<control type="edit" id="8">
 						<description>Channel name</description>
 						<width>700</width>
 						<include>SettingsItemCommon</include>
 						<label>$LOCALIZE[19201]</label>
+						<right>0</right>
 					</control>
 					<control type="button" id="9">
 						<description>Channel logo Button</description>
 						<width>700</width>
 						<include>SettingsItemCommon</include>
 						<label>$LOCALIZE[19202]</label>
+						<right>0</right>
+						<align>right</align>
 					</control>
 					<control type="radiobutton" id="12">
 						<description>EPG activated</description>
 						<width>700</width>
 						<include>SettingsItemCommon</include>
 						<label>$LOCALIZE[19206]</label>
+						<right>0</right>
 					</control>
 					<control type="spincontrolex" id="13">
 						<description>EPG source</description>
 						<width>700</width>
 						<include>SettingsItemCommon</include>
 						<label>$LOCALIZE[19200]</label>
+						<right>0</right>
 					</control>
 					<control type="radiobutton" id="14">
 						<description>Parental locked</description>
 						<width>700</width>
 						<include>SettingsItemCommon</include>
 						<label>$LOCALIZE[19267]</label>
+						<right>0</right>
 					</control>
+					<usecontrolcoords>true</usecontrolcoords>
 				</control>
 				<control type="image">
-					<left>600</left>
+					<right>600</right>
 					<top>299</top>
 					<width>70</width>
 					<height>50</height>
@@ -204,8 +213,8 @@
 				<control type="grouplist" id="9003">
 					<top>590</top>
 					<itemgap>-18</itemgap>
-					<onleft>60</onleft>
-					<onright>9000</onright>
+					<onright>60</onright>
+					<onleft>9000</onleft>
 					<onup>14</onup>
 					<ondown>7</ondown>
 					<control type="label">
@@ -218,6 +227,7 @@
 						<aligny>center</aligny>
 						<textcolor>button_focus</textcolor>
 						<shadowcolor>black</shadowcolor>
+						<right>0</right>
 					</control>
 					<control type="button" id="35">
 						<description>Refresh channel logos Button</description>
@@ -226,6 +236,7 @@
 						<textoffsetx>40</textoffsetx>
 						<align>center</align>
 						<label>$LOCALIZE[19041]</label>
+						<right>0</right>
 					</control>
 					<control type="button" id="31">
 						<description>New channel Button</description>
@@ -234,6 +245,7 @@
 						<textoffsetx>40</textoffsetx>
 						<align>center</align>
 						<label>$LOCALIZE[19204]</label>
+						<right>0</right>
 					</control>
 					<control type="button" id="30">
 						<description>Group Manager Button</description>
@@ -242,6 +254,7 @@
 						<textoffsetx>40</textoffsetx>
 						<align>center</align>
 						<label>$LOCALIZE[19205]</label>
+						<right>0</right>
 					</control>
 					<control type="togglebutton" id="34">
 						<description>TV/Radio toggle</description>
@@ -253,15 +266,17 @@
 						<label>$LOCALIZE[19024]</label>
 						<altlabel>$LOCALIZE[19023]</altlabel>
 						<usealttexture>!String.IsEmpty(Window.Property(IsRadio))</usealttexture>
+						<right>0</right>
 					</control>
+					<usecontrolcoords>true</usecontrolcoords>
 				</control>
 			</control>
 			<control type="grouplist" id="9000">
-				<right>20</right>
+				<left>20</left>
 				<top>90</top>
-				<onleft condition="Integer.IsGreater(Container(20).NumItems, 0)">9002</onleft>
-				<onleft condition="Integer.IsEqual(Container(20).NumItems, 0)">9003</onleft>
-				<onright>20</onright>
+				<onright condition="Integer.IsGreater(Container(20).NumItems, 0)">9002</onright>
+				<onright condition="Integer.IsEqual(Container(20).NumItems, 0)">9003</onright>
+				<onleft>20</onleft>
 				<itemgap>dialogbuttons_itemgap</itemgap>
 				<width>400</width>
 				<include content="DefaultDialogButton">
@@ -279,6 +294,7 @@
 					<param name="id" value="6" />
 					<param name="label" value="$LOCALIZE[222]" />
 				</include>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 		</control>
 	</controls>

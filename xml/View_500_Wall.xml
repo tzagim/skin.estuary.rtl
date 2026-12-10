@@ -3,17 +3,17 @@
 	<include name="View_500_Wall">
 		<control type="group">
 			<include>OpenClose_Right</include>
-			<left>50</left>
+			<right>50</right>
 			<top>0</top>
 			<visible>Control.IsVisible(500)</visible>
 			<include>Visible_Right</include>
 			<control type="panel" id="500">
-				<left>0</left>
+				<right>0</right>
 				<top>0</top>
 				<width>98%</width>
 				<height>100%</height>
-				<onleft>9000</onleft>
-				<onright>531</onright>
+				<onright>9000</onright>
+				<onleft>531</onleft>
 				<onup condition="Integer.IsGreater(Container.NumPages,1)">500</onup>
 				<onup condition="!Integer.IsGreater(Container.NumPages,1)">9000</onup>
 				<ondown>500</ondown>

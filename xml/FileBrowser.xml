@@ -4,7 +4,7 @@
 	<include>Animation_DialogPopupOpenClose</include>
 	<controls>
 		<control type="group">
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<centertop>50%</centertop>
 			<width>1300</width>
 			<height>850</height>
@@ -15,14 +15,14 @@
 				<param name="header_id" value="411" />
 			</include>
 			<control type="grouplist" id="9000">
-				<left>990</left>
+				<right>990</right>
 				<top>85</top>
 				<width>400</width>
 				<height>400</height>
 				<itemgap>dialogbuttons_itemgap</itemgap>
 				<orientation>vertical</orientation>
-				<onleft>450</onleft>
 				<onright>450</onright>
+				<onleft>450</onleft>
 				<onup>9000</onup>
 				<ondown>9000</ondown>
 				<include content="DefaultDialogButton">
@@ -43,9 +43,10 @@
 					<param name="label" value="$LOCALIZE[749]" />
 					<param name="visible" value="Control.IsEnabled(416)" />
 				</include>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 			<control type="image">
-				<left>1010</left>
+				<right>1010</right>
 				<top>420</top>
 				<width>260</width>
 				<height>380</height>
@@ -55,19 +56,19 @@
 				<texture border="4" background="true">$INFO[ListItem.Icon]</texture>
 			</control>
 			<control type="image">
-				<left>0</left>
+				<right>0</right>
 				<top>80</top>
 				<width>980</width>
 				<height>740</height>
 				<texture border="40">buttons/dialogbutton-nofo.png</texture>
 			</control>
 			<control type="panel" id="450">
-				<left>20</left>
+				<right>20</right>
 				<top>100</top>
 				<width>940</width>
 				<height>700</height>
-				<onleft>9000</onleft>
-				<onright>60</onright>
+				<onright>9000</onright>
+				<onleft>60</onleft>
 				<onup>450</onup>
 				<ondown>450</ondown>
 				<pagecontrol>60</pagecontrol>
@@ -118,12 +119,12 @@
 				</focusedlayout>
 			</control>
 			<control type="panel" id="451">
-				<left>20</left>
+				<right>20</right>
 				<top>100</top>
 				<width>940</width>
 				<height>700</height>
-				<onleft>9000</onleft>
-				<onright>60</onright>
+				<onright>9000</onright>
+				<onleft>60</onleft>
 				<onup>451</onup>
 				<ondown>451</ondown>
 				<pagecontrol>60</pagecontrol>
@@ -174,17 +175,17 @@
 				</focusedlayout>
 			</control>
 			<control type="scrollbar" id="60">
-				<left>965</left>
+				<right>965</right>
 				<top>100</top>
 				<width>12</width>
 				<height>698</height>
-				<onleft>450</onleft>
-				<onright>9000</onright>
+				<onright>450</onright>
+				<onleft>9000</onleft>
 				<orientation>vertical</orientation>
 			</control>
 			<control type="label" id="412">
 				<description>Path label</description>
-				<left>25</left>
+				<right>25</right>
 				<bottom>10</bottom>
 				<width>595</width>
 				<height>30</height>
@@ -194,11 +195,11 @@
 				<textcolor>grey</textcolor>
 			</control>
 			<control type="label">
-				<left>0</left>
+				<right>0</right>
 				<bottom>10</bottom>
 				<width>1270</width>
 				<height>30</height>
-				<align>right</align>
+				<align>left</align>
 				<aligny>bottom</aligny>
 				<textcolor>grey</textcolor>
 				<font>font12</font>

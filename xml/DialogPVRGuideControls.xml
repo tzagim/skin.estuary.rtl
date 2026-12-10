@@ -6,13 +6,14 @@
 	<controls>
 		<control type="button">
 			<description>background close area</description>
-			<left>0</left>
+			<right>0</right>
 			<top>0</top>
 			<width>100%</width>
 			<bottom>280</bottom>
-			<texturefocus />
-			<texturenofocus />
+			<texturefocus/>
+			<texturenofocus/>
 			<onclick>Action(close)</onclick>
+			<align>right</align>
 		</control>
 		<control type="group">
 			<bottom>0</bottom>
@@ -20,14 +21,14 @@
 			<animation effect="fade" time="200">VisibleChange</animation>
 			<control type="group" id="200">
 				<control type="image">
-					<left>0</left>
+					<right>0</right>
 					<top>0</top>
 					<width>100%</width>
 					<height>100%</height>
 					<texture>dialogs/dialog-bg-nobo.png</texture>
 				</control>
 				<control type="group">
-					<left>20</left>
+					<right>20</right>
 					<width>600</width>
 					<control type="label">
 						<top>12</top>
@@ -43,32 +44,13 @@
 						<itemgap>20</itemgap>
 						<scrolltime tween="sine">200</scrolltime>
 						<orientation>horizontal</orientation>
-						<onleft>70045</onleft>
-						<onright>70040</onright>
-						<control type="radiobutton" id="600">
+						<onright>70045</onright>
+						<onleft>70040</onleft>
+						<control type="radiobutton" id="605">
 							<include content="OSDButton">
-								<param name="texture" value="osd/fullscreen/buttons/previous.png"/>
+								<param name="texture" value="osd/fullscreen/buttons/calendar.png"/>
 							</include>
-							<onclick>PVR.EpgGridControl(FirstProgramme)</onclick>
-						</control>
-						<control type="radiobutton" id="601">
-							<include content="OSDButton">
-								<param name="texture" value="osd/fullscreen/buttons/rewind.png"/>
-							</include>
-							<onclick>PVR.EpgGridControl(-12)</onclick>
-						</control>
-						<control type="radiobutton" id="602">
-							<include content="OSDButton">
-								<param name="texture" value="osd/fullscreen/buttons/play.png"/>
-							</include>
-							<animation effect="rotate" start="0" end="-90" center="auto" condition="true">Conditional</animation>
-							<onclick>PVR.EpgGridControl(CurrentProgramme)</onclick>
-						</control>
-						<control type="radiobutton" id="603">
-							<include content="OSDButton">
-								<param name="texture" value="osd/fullscreen/buttons/forward.png"/>
-							</include>
-							<onclick>PVR.EpgGridControl(+12)</onclick>
+							<onclick>PVR.EpgGridControl(SelectDate)</onclick>
 						</control>
 						<control type="radiobutton" id="604">
 							<include content="OSDButton">
@@ -76,16 +58,35 @@
 							</include>
 							<onclick>PVR.EpgGridControl(LastProgramme)</onclick>
 						</control>
-						<control type="radiobutton" id="605">
+						<control type="radiobutton" id="603">
 							<include content="OSDButton">
-								<param name="texture" value="osd/fullscreen/buttons/calendar.png"/>
+								<param name="texture" value="osd/fullscreen/buttons/forward.png"/>
 							</include>
-							<onclick>PVR.EpgGridControl(SelectDate)</onclick>
+							<onclick>PVR.EpgGridControl(+12)</onclick>
+						</control>
+						<control type="radiobutton" id="602">
+							<include content="OSDButton">
+								<param name="texture" value="osd/fullscreen/buttons/play.png"/>
+							</include>
+							<animation effect="rotate" start="0" end="90" center="auto" condition="true">Conditional</animation>
+							<onclick>PVR.EpgGridControl(CurrentProgramme)</onclick>
+						</control>
+						<control type="radiobutton" id="601">
+							<include content="OSDButton">
+								<param name="texture" value="osd/fullscreen/buttons/rewind.png"/>
+							</include>
+							<onclick>PVR.EpgGridControl(-12)</onclick>
+						</control>
+						<control type="radiobutton" id="600">
+							<include content="OSDButton">
+								<param name="texture" value="osd/fullscreen/buttons/previous.png"/>
+							</include>
+							<onclick>PVR.EpgGridControl(FirstProgramme)</onclick>
 						</control>
 					</control>
 				</control>
 				<control type="textbox">
-					<left>620</left>
+					<right>620</right>
 					<top>54</top>
 					<align>center</align>
 					<aligny>center</aligny>
@@ -94,7 +95,7 @@
 					<label>$VAR[PVRGuideControlsHelpTextVar]</label>
 				</control>
 				<control type="group">
-					<right>370</right>
+					<left>370</left>
 					<width>300</width>
 					<control type="label">
 						<top>12</top>
@@ -110,32 +111,32 @@
 						<itemgap>20</itemgap>
 						<scrolltime tween="sine">200</scrolltime>
 						<orientation>horizontal</orientation>
-						<onleft>605</onleft>
-						<onright>70043</onright>
-						<control type="radiobutton" id="70040">
-							<include content="OSDButton">
-								<param name="texture" value="osd/fullscreen/buttons/previous.png"/>
-							</include>
-							<onclick>PVR.EpgGridControl(FirstChannel)</onclick>
-						</control>
-						<control type="radiobutton" id="70041">
-							<include content="OSDButton">
-								<param name="texture" value="osd/fullscreen/buttons/play.png"/>
-							</include>
-							<animation effect="rotate" start="0" end="-90" center="auto" condition="true">Conditional</animation>
-							<onclick>PVR.EpgGridControl(PlayingChannel)</onclick>
-							<visible>PVR.IsPlayingTV | PVR.IsPlayingRadio | PVR.IsPlayingEpgTag</visible>
-						</control>
+						<onright>605</onright>
+						<onleft>70043</onleft>
 						<control type="radiobutton" id="70042">
 							<include content="OSDButton">
 								<param name="texture" value="osd/fullscreen/buttons/next.png"/>
 							</include>
 							<onclick>PVR.EpgGridControl(LastChannel)</onclick>
 						</control>
+						<control type="radiobutton" id="70041">
+							<include content="OSDButton">
+								<param name="texture" value="osd/fullscreen/buttons/play.png"/>
+							</include>
+							<animation effect="rotate" start="0" end="90" center="auto" condition="true">Conditional</animation>
+							<onclick>PVR.EpgGridControl(PlayingChannel)</onclick>
+							<visible>PVR.IsPlayingTV | PVR.IsPlayingRadio | PVR.IsPlayingEpgTag</visible>
+						</control>
+						<control type="radiobutton" id="70040">
+							<include content="OSDButton">
+								<param name="texture" value="osd/fullscreen/buttons/previous.png"/>
+							</include>
+							<onclick>PVR.EpgGridControl(FirstChannel)</onclick>
+						</control>
 					</control>
 				</control>
 				<control type="group">
-					<right>20</right>
+					<left>20</left>
 					<width>300</width>
 					<control type="label">
 						<top>12</top>
@@ -151,14 +152,13 @@
 						<itemgap>20</itemgap>
 						<scrolltime tween="sine">200</scrolltime>
 						<orientation>horizontal</orientation>
-						<onleft>70042</onleft>
-						<onright>600</onright>
-						<control type="radiobutton" id="70043">
+						<onright>70042</onright>
+						<onleft>600</onleft>
+						<control type="radiobutton" id="70045">
 							<include content="OSDButton">
-								<param name="texture" value="osd/fullscreen/buttons/play.png"/>
+								<param name="texture" value="DefaultPlaylist.png"/>
 							</include>
-							<animation effect="rotate" start="0" end="180" center="auto" condition="true">Conditional</animation>
-							<onclick>PVR.EpgGridControl(PreviousGroup)</onclick>
+							<onclick>PVR.EpgGridControl(SelectGroup)</onclick>
 						</control>
 						<control type="radiobutton" id="70044">
 							<include content="OSDButton">
@@ -166,11 +166,12 @@
 							</include>
 							<onclick>PVR.EpgGridControl(NextGroup)</onclick>
 						</control>
-						<control type="radiobutton" id="70045">
+						<control type="radiobutton" id="70043">
 							<include content="OSDButton">
-								<param name="texture" value="DefaultPlaylist.png"/>
+								<param name="texture" value="osd/fullscreen/buttons/play.png"/>
 							</include>
-							<onclick>PVR.EpgGridControl(SelectGroup)</onclick>
+							<animation effect="rotate" start="0" end="-180" center="auto" condition="true">Conditional</animation>
+							<onclick>PVR.EpgGridControl(PreviousGroup)</onclick>
 						</control>
 					</control>
 				</control>

@@ -16,11 +16,11 @@
 			<visible>!Player.HasMedia + !String.IsEmpty(Skin.String(HomeFanart.path))</visible>
 		</control>
 		<control type="group">
-			<left>40</left>
+			<right>40</right>
 			<top>133</top>
 			<include>OpenClose_Right</include>
 			<control type="grouplist">
-				<left>420</left>
+				<right>420</right>
 				<top>30</top>
 				<height>550</height>
 				<orientation>vertical</orientation>
@@ -28,81 +28,94 @@
 					<height>47</height>
 					<width>1400</width>
 					<font>Mono26</font>
+					<right>0</right>
 				</control>
 				<control type="label" id="3">
 					<height>47</height>
 					<width>1400</width>
 					<font>Mono26</font>
+					<right>0</right>
 				</control>
 				<control type="label" id="4">
 					<height>47</height>
 					<width>1400</width>
 					<font>Mono26</font>
+					<right>0</right>
 				</control>
 				<control type="label" id="5">
 					<height>47</height>
 					<width>1400</width>
 					<font>Mono26</font>
+					<right>0</right>
 				</control>
 				<control type="label" id="6">
 					<height>47</height>
 					<width>1400</width>
 					<font>Mono26</font>
+					<right>0</right>
 				</control>
 				<control type="label" id="7">
 					<height>47</height>
 					<width>1400</width>
 					<font>Mono26</font>
+					<right>0</right>
 				</control>
 				<control type="label" id="8">
 					<height>47</height>
 					<width>1400</width>
 					<font>Mono26</font>
+					<right>0</right>
 				</control>
 				<control type="label" id="9">
 					<height>47</height>
 					<width>1400</width>
 					<font>Mono26</font>
+					<right>0</right>
 				</control>
 				<control type="label" id="10">
 					<height>47</height>
 					<width>1400</width>
 					<font>Mono26</font>
+					<right>0</right>
 				</control>
 				<control type="label" id="11">
 					<height>47</height>
 					<width>1400</width>
 					<font>Mono26</font>
+					<right>0</right>
 				</control>
 				<control type="label" id="12">
 					<height>47</height>
 					<width>1400</width>
 					<font>Mono26</font>
+					<right>0</right>
 				</control>
 				<control type="label" id="13">
 					<height>47</height>
 					<width>1400</width>
 					<font>Mono26</font>
+					<right>0</right>
 				</control>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 			<control type="textbox" id="30">
-				<left>420</left>
-				<right>50</right>
+				<right>420</right>
+				<left>50</left>
 				<top>30</top>
 				<bottom>347</bottom>
 				<pagecontrol>60</pagecontrol>
 				<autoscroll delay="5000" repeat="7500" time="5000">!Control.HasFocus(60)</autoscroll>
 			</control>
 			<control type="scrollbar" id="60">
-				<right>0</right>
+				<left>0</left>
 				<top>0</top>
 				<width>12</width>
 				<bottom>340</bottom>
 				<orientation>vertical</orientation>
 				<texturesliderbackground />
-				<animation effect="slide" end="6,0" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(60)">conditional</animation>
-				<onleft>9000</onleft>
+				<animation effect="slide" end="-6,0" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(60)">conditional</animation>
 				<onright>9000</onright>
+				<onleft>9000</onleft>
 				<visible>Control.IsVisible(30)</visible>
 				<animation effect="fade" start="0" end="100" time="200" delay="300">Visible</animation>
 				<animation effect="fade" start="100" end="0" time="200">Hidden</animation>
@@ -110,16 +123,16 @@
 				<animation effect="fade" start="100" end="0" time="150">WindowClose</animation>
 			</control>
 			<control type="image">
-				<left>380</left>
+				<right>380</right>
 				<top>-3</top>
-				<right>0</right>
+				<left>0</left>
 				<height>3</height>
 				<texture colordiffuse="button_focus" border="2">dialogs/separator-grey.png</texture>
 			</control>
 			<control type="group" id="102">
 				<description>System Info page that shows a QR code linking to https://kodi.tv/donate/</description>
-				<left>420</left>
-				<right>50</right>
+				<right>420</right>
+				<left>50</left>
 				<top>30</top>
 				<bottom>30</bottom>
 				<control type="textbox">
@@ -143,7 +156,7 @@
 			</control>
 		</control>
 		<control type="group">
-			<left>0</left>
+			<right>0</right>
 			<top>0</top>
 			<depth>DepthContentPanel</depth>
 			<include>OpenClose_Left</include>
@@ -151,13 +164,13 @@
 				<param name="width" value="480" />
 			</include>
 			<control type="grouplist" id="9000">
-				<left>0</left>
+				<right>0</right>
 				<top>130</top>
 				<width>420</width>
 				<height>100%</height>
 				<onup>9000</onup>
 				<ondown>9000</ondown>
-				<onright>60</onright>
+				<onleft>60</onleft>
 				<control type="button" id="95">
 					<description>Button Summary Values</description>
 					<include content="DefaultSettingButton">
@@ -165,6 +178,8 @@
 					</include>
 					<width>420</width>
 					<label>$LOCALIZE[20037]</label>
+					<right>0</right>
+					<align>right</align>
 				</control>
 				<control type="button" id="94">
 					<description>Button Storage</description>
@@ -173,6 +188,8 @@
 					</include>
 					<width>420</width>
 					<label>$LOCALIZE[13277]</label>
+					<right>0</right>
+					<align>right</align>
 				</control>
 				<control type="button" id="96">
 					<description>Button Network</description>
@@ -181,6 +198,8 @@
 					</include>
 					<width>420</width>
 					<label>$LOCALIZE[13279]</label>
+					<right>0</right>
+					<align>right</align>
 				</control>
 				<control type="button" id="97">
 					<description>Button Video</description>
@@ -189,6 +208,8 @@
 					</include>
 					<width>420</width>
 					<label>$LOCALIZE[13280]</label>
+					<right>0</right>
+					<align>right</align>
 				</control>
 				<control type="button" id="98">
 					<description>Button Hardware</description>
@@ -197,6 +218,8 @@
 					</include>
 					<width>420</width>
 					<label>$LOCALIZE[13281]</label>
+					<right>0</right>
+					<align>right</align>
 				</control>
 				<control type="button" id="99">
 					<description>Button PVR</description>
@@ -205,6 +228,8 @@
 					</include>
 					<width>420</width>
 					<label>$LOCALIZE[19191]</label>
+					<right>0</right>
+					<align>right</align>
 				</control>
 				<control type="button" id="100">
 					<description>Button Privacy policy</description>
@@ -213,6 +238,8 @@
 					</include>
 					<width>420</width>
 					<label>$LOCALIZE[12389]</label>
+					<right>0</right>
+					<align>right</align>
 				</control>
 				<control type="button" id="101">
 					<description>Button "Thank you!"</description>
@@ -221,7 +248,10 @@
 					</include>
 					<width>420</width>
 					<label>$LOCALIZE[12396]</label>
+					<right>0</right>
+					<align>right</align>
 				</control>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 		</control>
 		<include content="TopBar">
@@ -230,18 +260,18 @@
 		<include>BottomBar</include>
 		<control type="group" id="104">
 			<bottom>0</bottom>
-			<left>40</left>
+			<right>40</right>
 			<height>370</height>
 			<include>OpenClose_Right</include>
 			<control type="image">
-				<left>380</left>
+				<right>380</right>
 				<top>30</top>
-				<right>0</right>
+				<left>0</left>
 				<height>3</height>
 				<texture colordiffuse="button_focus" border="2">dialogs/separator-grey.png</texture>
 			</control>
 			<control type="grouplist">
-				<left>420</left>
+				<right>420</right>
 				<orientation>vertical</orientation>
 				<control type="label">
 					<description>Memory Text</description>
@@ -252,12 +282,15 @@
 					<textoffsety>40</textoffsety>
 					<shadowcolor>black</shadowcolor>
 					<font>font12</font>
+					<right>0</right>
+					<align>left</align>
 				</control>
 				<control type="progress">
 					<description>Memory BAR</description>
 					<width>730</width>
 					<height>16</height>
 					<info>system.memory(used)</info>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<description>CPU Text</description>
@@ -268,6 +301,8 @@
 					<shadowcolor>black</shadowcolor>
 					<font>font12</font>
 					<visible>System.SupportsCPUUsage</visible>
+					<right>0</right>
+					<align>left</align>
 				</control>
 				<control type="progress">
 					<description>CPU BAR</description>
@@ -275,14 +310,16 @@
 					<height>16</height>
 					<info>System.CPUUsage</info>
 					<visible>System.SupportsCPUUsage</visible>
+					<right>0</right>
 				</control>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 			<control type="group">
 				<animation effect="slide" end="0,-55" time="0" condition="!System.SupportsCPUUsage">Conditional</animation>
 				<control type="label">
 					<top>155</top>
-					<left>420</left>
-					<width>auto</width>
+					<right>420</right>
+					<width max="1200">auto</width>
 					<height>50</height>
 					<aligny>bottom</aligny>
 					<textoffsety>10</textoffsety>
@@ -294,17 +331,9 @@
 					<description>Kodi build version</description>
 					<itemgap>10</itemgap>
 					<top>200</top>
-					<left>420</left>
+					<right>420</right>
 					<width>820</width>
 					<orientation>horizontal</orientation>
-					<control type="label">
-						<description>Build label</description>
-						<width>auto</width>
-						<height>40</height>
-						<font>font12</font>
-						<label>$LOCALIZE[144]</label>
-						<shadowcolor>black</shadowcolor>
-					</control>
 					<control type="label">
 						<description>Kodi Build Version</description>
 						<width>auto</width>
@@ -313,23 +342,26 @@
 						<label>$INFO[System.BuildVersionShort]$INFO[System.BuildVersionCode, (,)]</label>
 						<textcolor>button_focus</textcolor>
 						<shadowcolor>black</shadowcolor>
+						<align>left</align>
 					</control>
+					<control type="label">
+						<description>Build label</description>
+						<width>auto</width>
+						<height>40</height>
+						<font>font12</font>
+						<label>$LOCALIZE[144]</label>
+						<shadowcolor>black</shadowcolor>
+						<align>left</align>
+					</control>
+					<align>right</align>
 				</control>
 				<control type="grouplist">
 					<description>Git version</description>
 					<itemgap>10</itemgap>
 					<top>235</top>
-					<left>420</left>
+					<right>420</right>
 					<width>820</width>
 					<orientation>horizontal</orientation>
-					<control type="label">
-						<description>Git label</description>
-						<width>auto</width>
-						<height>40</height>
-						<font>font12</font>
-						<label>Git:</label>
-						<shadowcolor>black</shadowcolor>
-					</control>
 					<control type="label">
 						<description>Git version</description>
 						<width>auto</width>
@@ -338,23 +370,26 @@
 						<label>$INFO[System.BuildVersionGit]</label>
 						<textcolor>button_focus</textcolor>
 						<shadowcolor>black</shadowcolor>
+						<align>left</align>
 					</control>
+					<control type="label">
+						<description>Git label</description>
+						<width>auto</width>
+						<height>40</height>
+						<font>font12</font>
+						<label>Git:</label>
+						<shadowcolor>black</shadowcolor>
+						<align>left</align>
+					</control>
+					<align>right</align>
 				</control>
 				<control type="grouplist">
 					<description>Build date</description>
 					<itemgap>10</itemgap>
 					<top>270</top>
-					<left>420</left>
+					<right>420</right>
 					<width>820</width>
 					<orientation>horizontal</orientation>
-					<control type="label">
-						<description>kodi Compiled Text</description>
-						<width>auto</width>
-						<height>40</height>
-						<font>font12</font>
-						<label>$LOCALIZE[174]</label>
-						<shadowcolor>black</shadowcolor>
-					</control>
 					<control type="label" id="53">
 						<description>Kodi Build Date</description>
 						<width>auto</width>
@@ -362,7 +397,18 @@
 						<font>font12</font>
 						<textcolor>button_focus</textcolor>
 						<shadowcolor>black</shadowcolor>
+						<align>left</align>
 					</control>
+					<control type="label">
+						<description>kodi Compiled Text</description>
+						<width>auto</width>
+						<height>40</height>
+						<font>font12</font>
+						<label>$LOCALIZE[174]</label>
+						<shadowcolor>black</shadowcolor>
+						<align>left</align>
+					</control>
+					<align>right</align>
 				</control>
 			</control>
 		</control>

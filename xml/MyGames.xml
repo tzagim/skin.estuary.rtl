@@ -35,7 +35,7 @@
 					<width>550</width>
 					<control type="textbox">
 						<top>120</top>
-						<left>30</left>
+						<right>30</right>
 						<width>550</width>
 						<aligny>center</aligny>
 						<height>110</height>
@@ -43,7 +43,7 @@
 						<label>$INFO[ListItem.Label]</label>
 					</control>
 					<control type="textbox">
-						<left>30</left>
+						<right>30</right>
 						<top>240</top>
 						<width>525</width>
 						<bottom>100</bottom>
@@ -52,7 +52,7 @@
 						<autoscroll delay="10000" time="3000" repeat="10000">Skin.HasSetting(autoscroll)</autoscroll>
 					</control>
 					<control type="textbox">
-						<left>30</left>
+						<right>30</right>
 						<top>360</top>
 						<width>530</width>
 						<height>413</height>
@@ -64,7 +64,7 @@
 						<visible>String.IsEmpty(Listitem.Plot) + String.IsEmpty(Listitem.Tagline) + !ListItem.IsCollection + !ListItem.IsParentFolder</visible>
 					</control>
 					<control type="group">
-						<left>20</left>
+						<right>20</right>
 						<top>245</top>
 						<visible>ListItem.IsCollection + String.IsEmpty(ListItem.Plot)</visible>
 						<include content="InfoList">
@@ -75,6 +75,7 @@
 							<param name="font" value="font13" />
 						</include>
 					</control>
+					<right>0</right>
 				</control>
 			</control>
 			<include content="TopBar">
@@ -101,12 +102,14 @@
 						<label>$LOCALIZE[21452]</label>
 						<onclick>ActivateWindow(addonbrowser,addons://more/game/,return)</onclick>
 						<visible>Container.Content(addons)</visible>
+						<align>right</align>
 					</control>
 					<control type="button" id="624">
 						<include>MediaMenuItemsCommon</include>
 						<label>$LOCALIZE[10140]</label>
 						<onclick>Addon.OpenSettings($INFO[Container.PluginName])</onclick>
 						<visible>!String.IsEmpty(Container.PluginName)</visible>
+						<align>right</align>
 					</control>
 					<include>MediaMenuNowPlaying</include>
 				</control>

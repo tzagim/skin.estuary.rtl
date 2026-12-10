@@ -53,8 +53,10 @@
 						<visible>!Container.Content(addons)+ String.IsEmpty(Container.PluginName)</visible>
 						<altlabel>$LOCALIZE[13353]</altlabel>
 						<usealttexture>library.isscanningmusic</usealttexture>
+						<align>right</align>
 					</control>
 					<control type="radiobutton" id="16">
+						<radioposx>-20</radioposx>
 						<label>$LOCALIZE[589]</label>
 						<include>MediaMenuItemsCommon</include>
 					</control>
@@ -63,18 +65,21 @@
 						<label>$LOCALIZE[31056]</label>
 						<onclick>ActivateWindow(musicplaylist)</onclick>
 						<visible>Integer.IsGreater(Playlist.Length(music),0)</visible>
+						<align>right</align>
 					</control>
 					<control type="button" id="621">
 						<include>MediaMenuItemsCommon</include>
 						<label>$LOCALIZE[21452]</label>
 						<onclick>ActivateWindow(addonbrowser,addons://more/audio/,return)</onclick>
 						<visible>Container.Content(addons)</visible>
+						<align>right</align>
 					</control>
 					<control type="button" id="624">
 						<include>MediaMenuItemsCommon</include>
 						<label>$LOCALIZE[10140]</label>
 						<onclick>Addon.OpenSettings($INFO[Container.PluginName])</onclick>
 						<visible>!String.IsEmpty(Container.PluginName)</visible>
+						<align>right</align>
 					</control>
 					<control type="button" id="622">
 						<include>MediaMenuItemsCommon</include>
@@ -83,6 +88,7 @@
 						<onclick condition="System.HasAddon(plugin.library.node.editor) + !System.AddonIsEnabled(plugin.library.node.editor)">EnableAddon(plugin.library.node.editor)</onclick>
 						<onclick condition="!System.HasAddon(plugin.library.node.editor)">InstallAddon(plugin.library.node.editor)</onclick>
 						<visible>String.IsEmpty(Container.FolderPath) + String.IsEmpty(Container.PluginName)</visible>
+						<align>right</align>
 					</control>
 					<include>MediaMenuNowPlaying</include>
 				</control>

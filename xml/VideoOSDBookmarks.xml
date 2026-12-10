@@ -5,19 +5,20 @@
 	<controls>
 		<control type="button">
 			<description>background close area</description>
-			<left>0</left>
+			<right>0</right>
 			<top>0</top>
 			<width>100%</width>
 			<bottom>546</bottom>
 			<texturefocus />
 			<texturenofocus />
 			<onclick>Action(close)</onclick>
+			<align>right</align>
 		</control>
 		<control type="group">
 			<bottom>0</bottom>
 			<height>550</height>
 			<control type="image">
-				<left>0</left>
+				<right>0</right>
 				<width>100%</width>
 				<height>410</height>
 				<animation effect="fade" start="0" end="100" time="300">WindowOpen</animation>
@@ -25,7 +26,7 @@
 				<texture colordiffuse="E6FFFFFF">dialogs/dialog-bg-nobo.png</texture>
 			</control>
 			<control type="textbox">
-				<left>0</left>
+				<right>0</right>
 				<top>1</top>
 				<width>1920</width>
 				<height>410</height>
@@ -37,7 +38,7 @@
 			</control>
 			<control type="grouplist" id="9001">
 				<orientation>horizontal</orientation>
-				<left>0</left>
+				<right>0</right>
 				<top>-10</top>
 				<width>100%</width>
 				<align>center</align>
@@ -45,9 +46,10 @@
 				<onup>11</onup>
 				<ondown>11</ondown>
 				<include content="DefaultDialogButton">
-					<param name="id" value="2" />
-					<param name="label" value="$LOCALIZE[294]" />
+					<param name="id" value="4" />
+					<param name="label" value="$LOCALIZE[20406]" />
 					<param name="width" value="350" />
+					<param name="visible" value="Control.IsEnabled(4)" />
 				</include>
 				<include content="DefaultDialogButton">
 					<param name="id" value="3" />
@@ -55,14 +57,13 @@
 					<param name="width" value="350" />
 				</include>
 				<include content="DefaultDialogButton">
-					<param name="id" value="4" />
-					<param name="label" value="$LOCALIZE[20406]" />
+					<param name="id" value="2" />
+					<param name="label" value="$LOCALIZE[294]" />
 					<param name="width" value="350" />
-					<param name="visible" value="Control.IsEnabled(4)" />
 				</include>
 			</control>
 			<control type="panel" id="11">
-				<left>0</left>
+				<right>0</right>
 				<top>81</top>
 				<width>100%</width>
 				<height>350</height>

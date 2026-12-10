@@ -7,23 +7,23 @@
 		<control type="group">
 			<centertop>50%</centertop>
 			<height>1080</height>
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<width>1920</width>
 			<control type="group">
 				<top>150</top>
-				<left>66</left>
+				<right>66</right>
 				<include>OpenClose_Left</include>
 				<control type="group">
 					<control type="image">
 						<top>-16</top>
-						<left>-16</left>
+						<right>-16</right>
 						<width>566</width>
 						<height>718</height>
 						<aspectratio>stretch</aspectratio>
 						<texture border="21">dialogs/dialog-bg.png</texture>
 					</control>
 					<control type="image">
-						<left>14</left>
+						<right>14</right>
 						<width>505</width>
 						<height>655</height>
 						<aligny>center</aligny>
@@ -32,7 +32,7 @@
 						<visible>!String.IsEmpty(ListItem.ChannelLogo) + String.IsEmpty(ListItem.Art(thumb)) + String.IsEmpty(ListItem.EpgEventIcon)</visible>
 					</control>
 					<control type="image">
-						<left>14</left>
+						<right>14</right>
 						<width>505</width>
 						<height>655</height>
 						<aligny>center</aligny>
@@ -41,7 +41,7 @@
 						<visible>String.IsEmpty(ListItem.ChannelLogo) + String.IsEmpty(ListItem.Art(thumb)) + !String.IsEmpty(ListItem.EpgEventIcon)</visible>
 					</control>
 					<control type="image">
-						<left>14</left>
+						<right>14</right>
 						<width>505</width>
 						<height>655</height>
 						<aspectratio>keep</aspectratio>
@@ -50,7 +50,7 @@
 						<visible>String.IsEmpty(ListItem.ChannelLogo) + !String.IsEmpty(ListItem.Art(thumb)) + String.IsEmpty(ListItem.EpgEventIcon)</visible>
 					</control>
 					<control type="image">
-						<left>14</left>
+						<right>14</right>
 						<top>14</top>
 						<width>505</width>
 						<height>315</height>
@@ -59,7 +59,7 @@
 						<visible>!String.IsEmpty(ListItem.ChannelLogo) + [!String.IsEmpty(ListItem.Art(thumb)) | !String.IsEmpty(ListItem.EpgEventIcon)]</visible>
 					</control>
 					<control type="image">
-						<left>14</left>
+						<right>14</right>
 						<top>360</top>
 						<width>505</width>
 						<height>315</height>
@@ -68,7 +68,7 @@
 						<visible>!String.IsEmpty(ListItem.ChannelLogo) + String.IsEmpty(ListItem.Art(thumb)) + !String.IsEmpty(ListItem.EpgEventIcon)</visible>
 					</control>
 					<control type="image">
-						<left>14</left>
+						<right>14</right>
 						<top>360</top>
 						<width>505</width>
 						<height>315</height>
@@ -80,7 +80,7 @@
 			</control>
 			<control type="group">
 				<include>OpenClose_Right</include>
-				<left>600</left>
+				<right>600</right>
 				<top>-30</top>
 				<control type="group" id="140">
 					<top>164</top>
@@ -95,14 +95,16 @@
 						<onclick condition="!String.IsEmpty(ListItem.Plot)">SetProperty(TextViewer_Text,$ESCINFO[ListItem.Plot],home)</onclick>
 						<onclick condition="!String.IsEmpty(ListItem.Plot)">ActivateWindow(1102)</onclick>
 						<onup>5000</onup>
-						<onleft>4000</onleft>
 						<onright>4000</onright>
+						<onleft>4000</onleft>
 						<ondown>5000</ondown>
 						<texturenofocus border="21">dialogs/dialog-bg.png</texturenofocus>
 						<visible>Integer.IsGreater(Container(4000).NumItems,0)</visible>
+						<align>right</align>
+						<right>0</right>
 					</control>
 					<control type="image">
-						<left>755</left>
+						<right>755</right>
 						<width>509</width>
 						<height>718</height>
 						<aligny>bottom</aligny>
@@ -120,14 +122,16 @@
 						<onclick condition="!String.IsEmpty(ListItem.Plot)">SetProperty(TextViewer_Text,$ESCINFO[ListItem.Plot],home)</onclick>
 						<onclick condition="!String.IsEmpty(ListItem.Plot)">ActivateWindow(1102)</onclick>
 						<onup>50</onup>
-						<onleft>4000</onleft>
 						<onright>4000</onright>
+						<onleft>4000</onleft>
 						<ondown>5000</ondown>
 						<texturenofocus border="21">dialogs/dialog-bg.png</texturenofocus>
 						<visible>!Integer.IsGreater(Container(4000).NumItems,0)</visible>
+						<align>right</align>
+						<right>0</right>
 					</control>
 					<control type="textbox">
-						<left>40</left>
+						<right>40</right>
 						<top>25</top>
 						<width>690</width>
 						<height>660</height>
@@ -136,7 +140,7 @@
 						<visible>Integer.IsGreater(Container(4000).NumItems,0)</visible>
 					</control>
 					<control type="textbox">
-						<left>40</left>
+						<right>40</right>
 						<top>25</top>
 						<width>1185</width>
 						<height>660</height>
@@ -147,14 +151,14 @@
 				</control>
 				<control type="grouplist" id="4000">
 					<orientation>vertical</orientation>
-					<left>775</left>
+					<right>775</right>
 					<top>185</top>
 					<height>677</height>
 					<itemgap>-8</itemgap>
 					<ondown>5000</ondown>
 					<onup>5000</onup>
-					<onright>140</onright>
 					<onleft>140</onleft>
+					<onright>140</onright>
 					<include content="InfoDialogMetadata">
 						<param name="control_id" value="150" />
 						<param name="label" value="[COLOR button_focus]$LOCALIZE[19029]: [/COLOR]$INFO[ListItem.ChannelNumberLabel,(,) ]$INFO[ListItem.ChannelName]" />
@@ -251,17 +255,18 @@
 						<param name="altlabel" value="$LOCALIZE[31017]: $INFO[ListItem.ParentalRatingCode]" />
 						<param name="visible" value="!String.IsEmpty(ListItem.ParentalRatingCode)" />
 					</include>
+					<usecontrolcoords>true</usecontrolcoords>
 				</control>
 			</control>
 			<control type="group">
 				<include>OpenClose_Right</include>
-				<left>90</left>
+				<right>90</right>
 				<top>864</top>
 				<width>1740</width>
 				<height>400</height>
 				<control type="grouplist" id="5000">
-					<onleft>5000</onleft>
 					<onright>5000</onright>
+					<onleft>5000</onleft>
 					<onup>140</onup>
 					<ondown>140</ondown>
 					<itemgap>-18</itemgap>
@@ -269,46 +274,10 @@
 					<orientation>horizontal</orientation>
 					<scrolltime tween="quadratic">200</scrolltime>
 					<include content="InfoDialogButton">
-						<param name="id" value="5" />
-						<param name="icon" value="icons/infodialogs/launch.png" />
-						<param name="label" value="$LOCALIZE[19165]" />
-						<param name="visible" value="Window.IsActive(PVRGuideInfo)" />
-					</include>
-					<include content="InfoDialogButton">
-						<param name="id" value="10" />
-						<param name="icon" value="icons/infodialogs/cinema.png" />
-						<param name="label" value="$LOCALIZE[19190]" />
-						<param name="visible" value="Window.IsActive(PVRGuideInfo)" />
-					</include>
-					<include content="InfoDialogButton">
-						<param name="id" value="8" />
-						<param name="icon" value="icons/infodialogs/play_record.png" />
-						<param name="label" value="$LOCALIZE[19687]" />
-						<param name="visible" value="Window.IsActive(PVRGuideInfo) | Window.IsActive(PVRRecordingInfo)" />
-					</include>
-					<include content="InfoDialogButton">
-						<param name="id" value="6" />
-						<param name="icon" value="icons/infodialogs/record.png" />
-						<param name="label" value="$LOCALIZE[264]" />
-						<param name="visible" value="Window.IsActive(PVRGuideInfo)" />
-					</include>
-					<include content="InfoDialogButton">
-						<param name="id" value="9" />
-						<param name="icon" value="icons/infodialogs/timer.png" />
-						<param name="label" value="$LOCALIZE[19061]" />
-						<param name="visible" value="Window.IsActive(PVRGuideInfo)" />
-					</include>
-					<include content="InfoDialogButton">
-						<param name="id" value="11" />
-						<param name="icon" value="icons/infodialogs/bell.png" />
-						<param name="label" value="$LOCALIZE[826]" />
-						<param name="visible" value="Window.IsActive(PVRGuideInfo)" />
-					</include>
-					<include content="InfoDialogButton">
-						<param name="id" value="4" />
-						<param name="icon" value="icons/infodialogs/similar.png" />
-						<param name="label" value="$LOCALIZE[19003]" />
-						<param name="visible" value="Window.IsActive(PVRGuideInfo) | Window.IsActive(PVRRecordingInfo)" />
+						<param name="id" value="13" />
+						<param name="icon" value="icons/infodialogs/director.png" />
+						<param name="label" value="$LOCALIZE[31123]" />
+						<param name="visible" value="!String.IsEmpty(ListItem.Director)" />
 					</include>
 					<include content="InfoDialogButton">
 						<param name="id" value="102" />
@@ -319,10 +288,46 @@
 						<param name="visible" value="!String.IsEmpty(ListItem.Art(fanart))" />
 					</include>
 					<include content="InfoDialogButton">
-						<param name="id" value="13" />
-						<param name="icon" value="icons/infodialogs/director.png" />
-						<param name="label" value="$LOCALIZE[31123]" />
-						<param name="visible" value="!String.IsEmpty(ListItem.Director)" />
+						<param name="id" value="4" />
+						<param name="icon" value="icons/infodialogs/similar.png" />
+						<param name="label" value="$LOCALIZE[19003]" />
+						<param name="visible" value="Window.IsActive(PVRGuideInfo) | Window.IsActive(PVRRecordingInfo)" />
+					</include>
+					<include content="InfoDialogButton">
+						<param name="id" value="11" />
+						<param name="icon" value="icons/infodialogs/bell.png" />
+						<param name="label" value="$LOCALIZE[826]" />
+						<param name="visible" value="Window.IsActive(PVRGuideInfo)" />
+					</include>
+					<include content="InfoDialogButton">
+						<param name="id" value="9" />
+						<param name="icon" value="icons/infodialogs/timer.png" />
+						<param name="label" value="$LOCALIZE[19061]" />
+						<param name="visible" value="Window.IsActive(PVRGuideInfo)" />
+					</include>
+					<include content="InfoDialogButton">
+						<param name="id" value="6" />
+						<param name="icon" value="icons/infodialogs/record.png" />
+						<param name="label" value="$LOCALIZE[264]" />
+						<param name="visible" value="Window.IsActive(PVRGuideInfo)" />
+					</include>
+					<include content="InfoDialogButton">
+						<param name="id" value="8" />
+						<param name="icon" value="icons/infodialogs/play_record.png" />
+						<param name="label" value="$LOCALIZE[19687]" />
+						<param name="visible" value="Window.IsActive(PVRGuideInfo) | Window.IsActive(PVRRecordingInfo)" />
+					</include>
+					<include content="InfoDialogButton">
+						<param name="id" value="10" />
+						<param name="icon" value="icons/infodialogs/cinema.png" />
+						<param name="label" value="$LOCALIZE[19190]" />
+						<param name="visible" value="Window.IsActive(PVRGuideInfo)" />
+					</include>
+					<include content="InfoDialogButton">
+						<param name="id" value="5" />
+						<param name="icon" value="icons/infodialogs/launch.png" />
+						<param name="label" value="$LOCALIZE[19165]" />
+						<param name="visible" value="Window.IsActive(PVRGuideInfo)" />
 					</include>
 				</control>
 				<include content="LeftRightArrows">
@@ -341,7 +346,7 @@
 		<control type="group">
 			<animation effect="fade" start="0" end="100" time="300" delay="300">WindowOpen</animation>
 			<animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<width>1920</width>
 			<bottom>0</bottom>
 			<height>70</height>
@@ -350,16 +355,16 @@
 				<visible>Control.HasFocus(138)</visible>
 				<animation effect="fade" time="200">VisibleChange</animation>
 				<top>10</top>
-				<left>0</left>
+				<right>0</right>
 				<control type="image">
 					<top>4</top>
-					<left>17</left>
+					<right>17</right>
 					<width>36</width>
 					<height>36</height>
 					<texture colordiffuse="grey">lists/played-total.png</texture>
 				</control>
 				<control type="label">
-					<left>74</left>
+					<right>74</right>
 					<width>800</width>
 					<height>44</height>
 					<shadowcolor>text_shadow</shadowcolor>

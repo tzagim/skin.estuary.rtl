@@ -75,95 +75,96 @@
 					<onright>95200</onright>
 					<control type="button" id="100">
 						<description>(0,0) key button</description>
-						<onup condition="[!Integer.IsGreater(Container(9010).NumItems,0) | !Control.IsVisible(9010)]">304</onup>
-						<onup condition="Integer.IsGreater(Container(9010).NumItems,0) + Control.IsVisible(9010)">9010</onup>
+						<onup condition="!Integer.IsGreater(Container(9010).NumItems,0)">304</onup>
+						<onup condition="Integer.IsGreater(Container(9010).NumItems,0)">9010</onup>
 						<ondown>120</ondown>
 						<include>KeyboardButton</include>
 					</control>
 					<control type="button" id="101">
 						<description>(0,1) key button</description>
-						<onup condition="[!Integer.IsGreater(Container(9010).NumItems,0) | !Control.IsVisible(9010)]">303</onup>
-						<onup condition="Integer.IsGreater(Container(9010).NumItems,0) + Control.IsVisible(9010)">9010</onup>
+						<onup condition="!Integer.IsGreater(Container(9010).NumItems,0)">303</onup>
+						<onup condition="Integer.IsGreater(Container(9010).NumItems,0)">9010</onup>
 						<ondown>121</ondown>
 						<include>KeyboardButton</include>
 					</control>
 					<control type="button" id="102">
 						<description>(0,2) key button</description>
-						<onup condition="[!Integer.IsGreater(Container(9010).NumItems,0) | !Control.IsVisible(9010)]">302</onup>
-						<onup condition="Integer.IsGreater(Container(9010).NumItems,0) + Control.IsVisible(9010)">9010</onup>
+						<onup condition="!Integer.IsGreater(Container(9010).NumItems,0)">302</onup>
+						<onup condition="Integer.IsGreater(Container(9010).NumItems,0)">9010</onup>
 						<ondown>122</ondown>
 						<include>KeyboardButton</include>
 					</control>
 					<control type="button" id="103">
 						<description>(0,3) key button</description>
-						<onup condition="[!Integer.IsGreater(Container(9010).NumItems,0) | !Control.IsVisible(9010)]">32</onup>
-						<onup condition="Integer.IsGreater(Container(9010).NumItems,0) + Control.IsVisible(9010)">9010</onup>
+						<onup condition="!Integer.IsGreater(Container(9010).NumItems,0)">32</onup>
+						<onup condition="Integer.IsGreater(Container(9010).NumItems,0)">9010</onup>
 						<ondown>123</ondown>
 						<include>KeyboardButton</include>
 					</control>
 					<control type="button" id="104">
 						<description>(0,4) key button</description>
-						<onup condition="[!Integer.IsGreater(Container(9010).NumItems,0) | !Control.IsVisible(9010)]">32</onup>
-						<onup condition="Integer.IsGreater(Container(9010).NumItems,0) + Control.IsVisible(9010)">9010</onup>
+						<onup condition="!Integer.IsGreater(Container(9010).NumItems,0)">32</onup>
+						<onup condition="Integer.IsGreater(Container(9010).NumItems,0)">9010</onup>
 						<ondown>124</ondown>
 						<include>KeyboardButton</include>
 					</control>
 					<control type="button" id="105">
 						<description>(0,5) key button</description>
-						<onup condition="[!Integer.IsGreater(Container(9010).NumItems,0) | !Control.IsVisible(9010)]">32</onup>
-						<onup condition="Integer.IsGreater(Container(9010).NumItems,0) + Control.IsVisible(9010)">9010</onup>
+						<onup condition="!Integer.IsGreater(Container(9010).NumItems,0)">32</onup>
+						<onup condition="Integer.IsGreater(Container(9010).NumItems,0)">9010</onup>
 						<ondown>125</ondown>
 						<include>KeyboardButton</include>
 					</control>
 					<control type="button" id="106">
 						<description>(0,6) key button</description>
-						<onup condition="[!Integer.IsGreater(Container(9010).NumItems,0) | !Control.IsVisible(9010)]">32</onup>
-						<onup condition="Integer.IsGreater(Container(9010).NumItems,0) + Control.IsVisible(9010)">9010</onup>
+						<onup condition="!Integer.IsGreater(Container(9010).NumItems,0)">32</onup>
+						<onup condition="Integer.IsGreater(Container(9010).NumItems,0)">9010</onup>
 						<ondown>126</ondown>
 						<include>KeyboardButton</include>
 					</control>
 					<control type="button" id="107">
 						<description>(0,7) key button</description>
-						<onup condition="[!Integer.IsGreater(Container(9010).NumItems,0) | !Control.IsVisible(9010)]">305</onup>
-						<onup condition="Integer.IsGreater(Container(9010).NumItems,0) + Control.IsVisible(9010)">9010</onup>
+						<onup condition="!Integer.IsGreater(Container(9010).NumItems,0)">305</onup>
+						<onup condition="Integer.IsGreater(Container(9010).NumItems,0)">9010</onup>
 						<ondown>127</ondown>
 						<include>KeyboardButton</include>
 					</control>
 					<control type="button" id="108">
 						<description>(0,8) key button</description>
-						<onup condition="[!Integer.IsGreater(Container(9010).NumItems,0) | !Control.IsVisible(9010)]">306</onup>
-						<onup condition="Integer.IsGreater(Container(9010).NumItems,0) + Control.IsVisible(9010)">9010</onup>
+						<onup condition="!Integer.IsGreater(Container(9010).NumItems,0)">306</onup>
+						<onup condition="Integer.IsGreater(Container(9010).NumItems,0)">9010</onup>
 						<ondown>128</ondown>
 						<include>KeyboardButton</include>
 					</control>
 					<control type="button" id="109">
 						<description>(0,9) key button</description>
-						<onup condition="[!Integer.IsGreater(Container(9010).NumItems,0) | !Control.IsVisible(9010)]">8</onup>
-						<onup condition="Integer.IsGreater(Container(9010).NumItems,0) + Control.IsVisible(9010)">9010</onup>
+						<onup condition="!Integer.IsGreater(Container(9010).NumItems,0)">8</onup>
+						<onup condition="Integer.IsGreater(Container(9010).NumItems,0)">9010</onup>
 						<ondown>129</ondown>
 						<include>KeyboardButton</include>
 					</control>
 					<control type="button" id="110">
 						<description>(0,10) key button</description>
-						<onup condition="[!Integer.IsGreater(Container(9010).NumItems,0) | !Control.IsVisible(9010)]">170</onup>
-						<onup condition="Integer.IsGreater(Container(9010).NumItems,0) + Control.IsVisible(9010)">9010</onup>
+						<onup condition="!Integer.IsGreater(Container(9010).NumItems,0)">170</onup>
+						<onup condition="Integer.IsGreater(Container(9010).NumItems,0)">9010</onup>
 						<ondown>130</ondown>
 						<include>KeyboardButton</include>
 					</control>
 					<control type="button" id="111">
 						<description>(0,11) key button</description>
-						<onup condition="[!Integer.IsGreater(Container(9010).NumItems,0) | !Control.IsVisible(9010)]">171</onup>
-						<onup condition="Integer.IsGreater(Container(9010).NumItems,0) + Control.IsVisible(9010)">9010</onup>
+						<onup condition="!Integer.IsGreater(Container(9010).NumItems,0)">171</onup>
+						<onup condition="Integer.IsGreater(Container(9010).NumItems,0)">9010</onup>
 						<ondown>131</ondown>
 						<include>KeyboardButton</include>
 					</control>
 					<control type="button" id="112">
 						<description>(0,12) key button</description>
-						<onup condition="[!Integer.IsGreater(Container(9010).NumItems,0) | !Control.IsVisible(9010)]">172</onup>
-						<onup condition="Integer.IsGreater(Container(9010).NumItems,0) + Control.IsVisible(9010)">9010</onup>
+						<onup condition="!Integer.IsGreater(Container(9010).NumItems,0)">172</onup>
+						<onup condition="Integer.IsGreater(Container(9010).NumItems,0)">9010</onup>
 						<ondown>132</ondown>
 						<include>KeyboardButton</include>
 					</control>
+					<align>left</align>
 				</control>
 				<!-- 2nd row -->
 				<control type="grouplist">
@@ -250,6 +251,7 @@
 						<ondown>152</ondown>
 						<include>KeyboardButton</include>
 					</control>
+					<align>left</align>
 				</control>
 				<!-- 3rd row -->
 				<control type="grouplist">
@@ -336,6 +338,7 @@
 						<ondown>172</ondown>
 						<include>KeyboardButton</include>
 					</control>
+					<align>left</align>
 				</control>
 				<!-- 4th row -->
 				<control type="grouplist">
@@ -422,6 +425,7 @@
 						<ondown>112</ondown>
 						<include>KeyboardButton</include>
 					</control>
+					<align>left</align>
 				</control>
 				<!-- 5th row -->
 				<control type="grouplist">
@@ -445,6 +449,7 @@
 						<radioposx>32l</radioposx>
 						<radiowidth>56</radiowidth>
 						<radioheight>36</radioheight>
+						<align>left</align>
 					</control>
 					<control type="radiobutton" id="303">
 						<description>CAPS LOCK button</description>
@@ -462,6 +467,7 @@
 						<radioposy>42</radioposy>
 						<radiowidth>42</radiowidth>
 						<radioheight>47</radioheight>
+						<align>left</align>
 					</control>
 					<control type="radiobutton" id="302">
 						<description>SHIFT button</description>
@@ -478,6 +484,7 @@
 						<radioposx>42</radioposx>
 						<radiowidth>36</radiowidth>
 						<radioheight>36</radioheight>
+						<align>left</align>
 					</control>
 					<control type="radiobutton" id="32">
 						<description>SPACE button</description>
@@ -494,6 +501,7 @@
 						<radioposx>34</radioposx>
 						<radiowidth>328</radiowidth>
 						<radioheight>36</radioheight>
+						<align>left</align>
 					</control>
 					<control type="radiobutton" id="305">
 						<description>previous button</description>
@@ -510,6 +518,7 @@
 						<radioposx>38</radioposx>
 						<radiowidth>36</radiowidth>
 						<radioheight>36</radioheight>
+						<align>left</align>
 					</control>
 					<control type="radiobutton" id="306">
 						<description>next button</description>
@@ -526,6 +535,7 @@
 						<radioposx>45</radioposx>
 						<radiowidth>36</radiowidth>
 						<radioheight>36</radioheight>
+						<align>left</align>
 					</control>
 					<control type="radiobutton" id="8">
 						<description>BACKSPACE button</description>
@@ -542,7 +552,9 @@
 						<radioposx>31</radioposx>
 						<radiowidth>51</radiowidth>
 						<radioheight>36</radioheight>
+						<align>left</align>
 					</control>
+					<align>left</align>
 				</control>
 			</control>
 			<control type="grouplist" id="95200">
@@ -550,8 +562,8 @@
 				<height>460</height>
 				<centerleft>88%</centerleft>
 				<itemgap>dialogbuttons_itemgap</itemgap>
-				<onup condition="[!Integer.IsGreater(Container(9010).NumItems,0) | !Control.IsVisible(9010)]">95200</onup>
-				<onup condition="Integer.IsGreater(Container(9010).NumItems,0) + Control.IsVisible(9010)">9010</onup>
+				<onup condition="!Integer.IsGreater(Container(9010).NumItems,0)">95200</onup>
+				<onup condition="Integer.IsGreater(Container(9010).NumItems,0)">9010</onup>
 				<ondown>95200</ondown>
 				<onleft>78500</onleft>
 				<onright>140</onright>
@@ -580,6 +592,7 @@
 					<param name="label" value="$LOCALIZE[1006]" />
 					<param name="width" value="350" />
 				</include>
+				<align>left</align>
 			</control>
 			<control type="panel" id="9010">
 				<centerleft>50%</centerleft>
@@ -592,7 +605,7 @@
 				<onright>9010</onright>
 				<onup>noop</onup>
 				<ondown>105</ondown>
-				<visible>!Control.IsVisible(313) + !String.IsEmpty(Control.GetLabel(312).index(1))</visible>
+				<visible>!Control.IsVisible(313)</visible>
 				<itemlayout width="500" height="60">
 					<control type="image">
 						<left>10</left>
@@ -610,6 +623,7 @@
 						<font>font12</font>
 						<shadowcolor>text_shadow</shadowcolor>
 						<aligny>center</aligny>
+						<align>left</align>
 					</control>
 				</itemlayout>
 				<focusedlayout width="500" height="60">
@@ -637,6 +651,7 @@
 							<font>font12</font>
 							<shadowcolor>text_shadow</shadowcolor>
 							<aligny>center</aligny>
+							<align>left</align>
 						</control>
 					</control>
 				</focusedlayout>
@@ -650,6 +665,7 @@
 				<font>font37</font>
 				<shadowcolor>text_shadow</shadowcolor>
 				<aligny>center</aligny>
+				<align>left</align>
 			</control>
 			<control type="group">
 				<visible>Control.IsVisible(313)</visible>
@@ -675,6 +691,7 @@
 					<font>font37</font>
 					<shadowcolor>text_shadow</shadowcolor>
 					<aligny>center</aligny>
+					<align>left</align>
 				</control>
 			</control>
 		</control>

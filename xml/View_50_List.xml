@@ -3,37 +3,37 @@
 	<include name="View_50_List">
 		<control type="group">
 			<include>OpenClose_Right</include>
-			<left>596</left>
+			<right>596</right>
 			<visible>Control.IsVisible(50)</visible>
 			<include>Visible_Right</include>
 			<include content="ListContainer">
-				<param name="list_id" value="50" />
-				<param name="right" value="594" />
-				<param name="viewtype_label" value="$LOCALIZE[535]" />
+				<param name="list_id" value="50"></param>
+				<param name="right" value="594"></param>
+				<param name="viewtype_label" value="$LOCALIZE[535]"></param>
 			</include>
 			<control type="group">
 				<depth>DepthContentPanel</depth>
 				<control type="group">
-					<right>-20</right>
+					<left>-20</left>
 					<width>634</width>
 					<include content="ContentPanel">
-						<param name="left" value="0" />
-						<param name="top" value="-20" />
-						<param name="width" value="656" />
-						<param name="flipx" value="true" />
+						<param name="left" value="0"></param>
+						<param name="top" value="-20"></param>
+						<param name="width" value="656"></param>
+						<param name="flipx" value="false"></param>
 					</include>
 					<include content="RightListPanel">
-						<param name="list_id" value="50" />
+						<param name="list_id" value="50"></param>
 					</include>
 					<control type="scrollbar" id="50600">
-						<left>20</left>
+						<right>20</right>
 						<top>list_top_offset</top>
 						<width>12</width>
 						<bottom>list_bottom_offset</bottom>
-						<onleft>50</onleft>
 						<onright>50</onright>
+						<onleft>50</onleft>
 						<orientation>vertical</orientation>
-						<animation effect="zoom" end="50,100" time="300" tween="sine" center="20,0" easing="inout" condition="!Control.HasFocus(50600)">conditional</animation>
+						<animation effect="zoom" end="50,100" time="300" tween="sine" center="614,0" easing="inout" condition="!Control.HasFocus(50600)">conditional</animation>
 					</control>
 				</control>
 			</control>
@@ -43,18 +43,18 @@
 		<control type="group">
 			<depth>DepthContentPanel</depth>
 			<control type="group">
-				<right>-32</right>
+				<left>-32</left>
 				<include content="ContentPanel">
-					<param name="left" value="0" />
-					<param name="top" value="-20" />
-					<param name="width" value="656" />
-					<param name="flipx" value="true" />
+					<param name="left" value="0"></param>
+					<param name="top" value="-20"></param>
+					<param name="width" value="656"></param>
+					<param name="flipx" value="false"></param>
 				</include>
 				<control type="group">
 					<visible>!Container.Content(songs)</visible>
 					<control type="image">
 						<depth>DepthContentPopout</depth>
-						<left>48</left>
+						<right>48</right>
 						<top>120</top>
 						<width>540</width>
 						<height>850</height>
@@ -64,17 +64,17 @@
 						<texture fallback="DefaultVideo.png" background="true">$VAR[InfoWallThumbVar]</texture>
 					</control>
 					<control type="group">
-						<left>291</left>
+						<right>291</right>
 						<top>950</top>
 						<include content="RatingCircle">
-							<param name="animation" value="True" />
+							<param name="animation" value="True"></param>
 						</include>
 					</control>
 				</control>
 				<control type="group">
 					<visible>Control.IsVisible(503) + Window.IsActive(musicplaylist)</visible>
 					<control type="image">
-						<left>58</left>
+						<right>58</right>
 						<top>110</top>
 						<width>540</width>
 						<height>470</height>
@@ -83,21 +83,21 @@
 						<texture fallback="DefaultAudio.png" background="true">$INFO[Player.Icon]</texture>
 					</control>
 					<control type="group">
-						<left>301</left>
+						<right>301</right>
 						<top>560</top>
 						<control type="group">
 							<animation effect="fade" time="0" condition="$PARAM[animation]">VisibleChange</animation>
 							<include content="UserRatingContent" condition="Skin.HasSetting(circle_userrating)">
-								<param name="infolabel" value="MusicPlayer.UserRating" />
+								<param name="infolabel" value="MusicPlayer.UserRating"></param>
 							</include>
 							<include content="UserRatingContent" condition="Skin.HasSetting(circle_rating)">
-								<param name="infolabel" value="MusicPlayer.Rating" />
+								<param name="infolabel" value="MusicPlayer.Rating"></param>
 							</include>
 						</control>
 					</control>
 					<control type="textbox" id="15599">
 						<visible>Player.HasAudio + Window.IsActive(musicplaylist)</visible>
-						<left>58</left>
+						<right>58</right>
 						<top>600</top>
 						<width>540</width>
 						<bottom>70</bottom>
@@ -106,7 +106,7 @@
 					</control>
 					<control type="textbox" id="15599">
 						<visible>!Player.HasAudio + Window.IsActive(musicplaylist)</visible>
-						<left>58</left>
+						<right>58</right>
 						<top>640</top>
 						<width>540</width>
 						<bottom>70</bottom>
@@ -122,8 +122,8 @@
 		<param name="right">0</param>
 		<definition>
 			<control type="fixedlist" id="$PARAM[list_id]">
-				<left>$PARAM[left]</left>
-				<right>$PARAM[right]</right>
+				<right>$PARAM[left]</right>
+				<left>$PARAM[right]</left>
 				<top>list_top_offset</top>
 				<bottom>list_bottom_offset</bottom>
 				<movement>6</movement>
@@ -131,24 +131,24 @@
 				<scrolltime tween="cubic" easing="out">500</scrolltime>
 				<orientation>vertical</orientation>
 				<pagecontrol>$PARAM[list_id]600</pagecontrol>
-				<onleft>9000</onleft>
-				<onright>$PARAM[list_id]600</onright>
+				<onright>9000</onright>
+				<onleft>$PARAM[list_id]600</onleft>
 				<onup>$PARAM[list_id]</onup>
 				<ondown>$PARAM[list_id]</ondown>
 				<viewtype label="$PARAM[viewtype_label]">list</viewtype>
 				<visible>Container.Content(movies) | Container.Content(sets) | Container.Content(tvshows) | Container.Content(seasons) | Container.Content(games) | Window.IsActive(videoplaylist) | Window.IsActive(musicplaylist) | $EXP[videoasset_true]</visible>
 				<focusedlayout height="list_item_height">
 					<control type="image">
-						<left>0</left>
 						<right>0</right>
+						<left>0</left>
 						<top>0</top>
 						<bottom>0</bottom>
 						<texture colordiffuse="button_focus">lists/focus.png</texture>
 						<visible>Control.HasFocus($PARAM[list_id])</visible>
 					</control>
 					<control type="label">
-						<left>70</left>
 						<right>70</right>
+						<left>70</left>
 						<top>0</top>
 						<bottom>0</bottom>
 						<aligny>center</aligny>
@@ -160,9 +160,9 @@
 					<control type="label">
 						<top>0</top>
 						<bottom>0</bottom>
-						<left>100</left>
-						<right>20</right>
-						<align>right</align>
+						<right>100</right>
+						<left>20</left>
+						<align>left</align>
 						<aligny>center</aligny>
 						<font>font12</font>
 						<label>$VAR[ListLabel2Var]</label>
@@ -170,7 +170,7 @@
 						<shadowcolor>text_shadow</shadowcolor>
 					</control>
 					<control type="image">
-						<left>21</left>
+						<right>21</right>
 						<centertop>50%</centertop>
 						<width>32</width>
 						<height>32</height>
@@ -178,7 +178,7 @@
 						<animation effect="fade" start="30" end="100" time="300" reversible="false">Focus</animation>
 					</control>
 					<control type="image">
-						<left>21</left>
+						<right>21</right>
 						<centertop>50%</centertop>
 						<width>32</width>
 						<height>32</height>
@@ -190,8 +190,8 @@
 				</focusedlayout>
 				<itemlayout height="list_item_height">
 					<control type="label">
-						<left>70</left>
 						<right>70</right>
+						<left>70</left>
 						<top>0</top>
 						<bottom>0</bottom>
 						<aligny>center</aligny>
@@ -200,11 +200,11 @@
 						<shadowcolor>text_shadow</shadowcolor>
 					</control>
 					<control type="label">
-						<left>20</left>
 						<right>20</right>
+						<left>20</left>
 						<top>0</top>
 						<bottom>0</bottom>
-						<align>right</align>
+						<align>left</align>
 						<aligny>center</aligny>
 						<font>font12</font>
 						<label>$VAR[ListLabel2Var]</label>
@@ -212,7 +212,7 @@
 						<shadowcolor>text_shadow</shadowcolor>
 					</control>
 					<control type="image">
-						<left>21</left>
+						<right>21</right>
 						<centertop>50%</centertop>
 						<width>32</width>
 						<height>32</height>
@@ -224,16 +224,16 @@
 	</include>
 	<include name="ListThumbInfoPanel">
 		<param name="fallback_image"></param>
-		<param name="flip_bg">false</param>
+		<param name="flip_bg">true</param>
 		<definition>
 			<control type="group">
 				<depth>DepthContentPanel</depth>
 				<include content="ContentPanel">
-					<param name="width" value="656" />
-					<param name="flipx" value="$PARAM[flip_bg]" />
+					<param name="width" value="656"></param>
+					<param name="flipx" value="$PARAM[flip_bg]"></param>
 				</include>
 				<control type="image">
-					<left>30</left>
+					<right>30</right>
 					<top>110</top>
 					<width>540</width>
 					<height>470</height>
@@ -243,7 +243,7 @@
 					<visible>!String.IsEqual(ListItem.DbType,episode) + !String.IsEqual(ListItem.DBType,song)</visible>
 				</control>
 				<control type="image">
-					<left>30</left>
+					<right>30</right>
 					<top>110</top>
 					<width>540</width>
 					<height>330</height>
@@ -253,7 +253,7 @@
 					<visible>String.IsEqual(ListItem.DbType,episode)</visible>
 				</control>
 				<control type="image">
-					<left>30</left>
+					<right>30</right>
 					<top>110</top>
 					<width>540</width>
 					<height>470</height>
@@ -263,14 +263,14 @@
 					<visible>String.IsEqual(ListItem.DBType,song)</visible>
 				</control>
 				<control type="group">
-					<left>273</left>
+					<right>273</right>
 					<top>560</top>
 					<include condition="Skin.HasSetting(circle_rating) | Skin.HasSetting(circle_userrating)">RatingCircle</include>
 					<animation effect="slide" end="0,-140" time="0" condition="String.IsEqual(ListItem.DbType,episode)">conditional</animation>
 				</control>
 				<control type="group">
 					<visible>!Container.Content() | !String.isempty(ListItem.Plot)</visible>
-					<left>30</left>
+					<right>30</right>
 					<control type="textbox" id="15500">
 						<top>600</top>
 						<width>540</width>
@@ -278,6 +278,7 @@
 						<autoscroll time="3000" delay="7000" repeat="5000">!System.HasModalDialog + Skin.HasSetting(AutoScroll)</autoscroll>
 						<label>$VAR[ListBoxInfoVar]</label>
 						<visible>!String.IsEqual(ListItem.DbType,episode) + !String.IsEqual(ListItem.DBType,song)</visible>
+						<right>0</right>
 					</control>
 					<control type="textbox" id="15501">
 						<top>465</top>
@@ -286,6 +287,7 @@
 						<autoscroll time="3000" delay="7000" repeat="5000">!System.HasModalDialog + Skin.HasSetting(AutoScroll)</autoscroll>
 						<label>$INFO[ListItem.Plot]</label>
 						<visible>String.IsEqual(ListItem.DbType,episode)</visible>
+						<right>0</right>
 					</control>
 					<control type="textbox" id="15502">
 						<top>600</top>
@@ -294,24 +296,25 @@
 						<autoscroll time="3000" delay="3000" repeat="5000">!System.HasModalDialog + Skin.HasSetting(AutoScroll)</autoscroll>
 						<label>$VAR[ListBoxInfoVar]</label>
 						<visible>String.IsEqual(ListItem.DBType,song)</visible>
+						<right>0</right>
 					</control>
 				</control>
 				<control type="group">
-					<left>20</left>
+					<right>20</right>
 					<top>640</top>
 					<visible>ListItem.IsCollection + String.IsEmpty(ListItem.Plot)</visible>
 					<include content="InfoList">
-						<param name="bottom" value="100" />
-						<param name="width" value="540" />
-						<param name="sortby" value="year" />
-						<param name="sortorder" value="ascending" />
-						<param name="font" value="font13" />
+						<param name="bottom" value="100"></param>
+						<param name="width" value="540"></param>
+						<param name="sortby" value="year"></param>
+						<param name="sortorder" value="ascending"></param>
+						<param name="font" value="font13"></param>
 					</include>
 				</control>
 				<control type="group">
 					<visible>!ListItem.IsCollection + String.IsEmpty(Control.GetLabel(15500)) + Control.IsVisible(15500)</visible>
 					<control type="textbox">
-						<left>30</left>
+						<right>30</right>
 						<top>460</top>
 						<width>540</width>
 						<height>413</height>
@@ -325,26 +328,26 @@
 						<visible>!Container.Content() | !String.isempty(ListItem.Plot)</visible>
 					</control>
 					<control type="group">
-						<left>20</left>
+						<right>20</right>
 						<top>640</top>
 						<visible>!String.IsEmpty(ListItem.DBID)</visible>
 						<include content="InfoList">
-							<param name="list_id" value="42000" />
-							<param name="bottom" value="100" />
-							<param name="width" value="540" />
-							<param name="sortby" value="year" />
-							<param name="sortorder" value="ascending" />
-							<param name="item_label" value="$INFO[ListItem.Year,[COLOR button_focus],[/COLOR]  -  ]$INFO[ListItem.Label]" />
-							<param name="visible" value="String.IsEqual(ListItem.DBType,artist)" />
+							<param name="list_id" value="42000"></param>
+							<param name="bottom" value="100"></param>
+							<param name="width" value="540"></param>
+							<param name="sortby" value="year"></param>
+							<param name="sortorder" value="ascending"></param>
+							<param name="item_label" value="$INFO[ListItem.Year,[COLOR button_focus],[/COLOR]  -  ]$INFO[ListItem.Label]"></param>
+							<param name="visible" value="String.IsEqual(ListItem.DBType,artist)"></param>
 						</include>
 						<include content="InfoList">
-							<param name="list_id" value="43000" />
-							<param name="bottom" value="100" />
-							<param name="width" value="540" />
-							<param name="sortby" value="track" />
-							<param name="sortorder" value="ascending" />
-							<param name="item_label" value="$INFO[ListItem.Duration,[COLOR button_focus],[/COLOR]  -  ]$INFO[ListItem.Label]" />
-							<param name="visible" value="String.IsEqual(ListItem.DBType,album)" />
+							<param name="list_id" value="43000"></param>
+							<param name="bottom" value="100"></param>
+							<param name="width" value="540"></param>
+							<param name="sortby" value="track"></param>
+							<param name="sortorder" value="ascending"></param>
+							<param name="item_label" value="$INFO[ListItem.Duration,[COLOR button_focus],[/COLOR]  -  ]$INFO[ListItem.Label]"></param>
+							<param name="visible" value="String.IsEqual(ListItem.DBType,album)"></param>
 						</include>
 					</control>
 				</control>

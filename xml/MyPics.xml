@@ -12,7 +12,7 @@
 			<include>View_52_IconWall</include>
 			<include>View_53_Shift</include>
 			<control type="group">
-				<left>50</left>
+				<right>50</right>
 				<include>View_54_InfoWall</include>
 		</control>
 			<include>View_55_WideList</include>
@@ -27,7 +27,7 @@
 					<param name="width" value="656" />
 				</include>
 				<control type="textbox">
-					<left>40</left>
+					<right>40</right>
 					<top>360</top>
 					<width>529</width>
 					<height>413</height>
@@ -39,155 +39,156 @@
 					<visible>!ListItem.IsParentFolder + ListItem.IsFolder</visible>
 				</control>
 				<control type="grouplist">
-					<left>20</left>
+					<right>20</right>
 					<top>152</top>
 					<width>570</width>
 					<height>760</height>
 					<orientation>vertical</orientation>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21820]"/>
+						<param name="label" value="$LOCALIZE[21820]" />
 						<param name="value" value="ListItem.PictureDatetime" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21805]"/>
+						<param name="label" value="$LOCALIZE[21805]" />
 						<param name="value" value="ListItem.PictureResolution" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21826]"/>
+						<param name="label" value="$LOCALIZE[21826]" />
 						<param name="value" value="ListItem.PictureAperture" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21863]"/>
+						<param name="label" value="$LOCALIZE[21863]" />
 						<param name="value" value="ListItem.PictureAuthor" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21867]"/>
+						<param name="label" value="$LOCALIZE[21867]" />
 						<param name="value" value="ListItem.PictureByline" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21868]"/>
+						<param name="label" value="$LOCALIZE[21868]" />
 						<param name="value" value="ListItem.PictureBylineTitle" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21822]"/>
+						<param name="label" value="$LOCALIZE[21822]" />
 						<param name="value" value="ListItem.PictureCamMake" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21823]"/>
+						<param name="label" value="$LOCALIZE[21823]" />
 						<param name="value" value="ListItem.PictureCamModel" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21862]"/>
+						<param name="label" value="$LOCALIZE[21862]" />
 						<param name="value" value="ListItem.PictureCaption" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21866]"/>
+						<param name="label" value="$LOCALIZE[21866]" />
 						<param name="value" value="ListItem.PictureCategory" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21839]"/>
+						<param name="label" value="$LOCALIZE[21839]" />
 						<param name="value" value="ListItem.PictureCCDWidth" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21873]"/>
+						<param name="label" value="$LOCALIZE[21873]" />
 						<param name="value" value="ListItem.PictureCity" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21807]"/>
+						<param name="label" value="$LOCALIZE[21807]" />
 						<param name="value" value="ListItem.PictureColour" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21839]"/>
+						<param name="label" value="$LOCALIZE[21839]" />
 						<param name="value" value="ListItem.PictureComment" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21871]"/>
+						<param name="label" value="$LOCALIZE[21871]" />
 						<param name="value" value="ListItem.PictureCopyrightNotice" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21875]"/>
+						<param name="label" value="$LOCALIZE[21875]" />
 						<param name="value" value="ListItem.PictureCountry" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21879]"/>
+						<param name="label" value="$LOCALIZE[21879]" />
 						<param name="value" value="ListItem.PictureCountryCode" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21869]"/>
+						<param name="label" value="$LOCALIZE[21869]" />
 						<param name="value" value="ListItem.PictureCredit" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21821]"/>
+						<param name="label" value="$LOCALIZE[21821]" />
 						<param name="value" value="ListItem.PictureDesc" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21838]"/>
+						<param name="label" value="$LOCALIZE[21838]" />
 						<param name="value" value="ListItem.PictureDigitalZoom" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21832]"/>
+						<param name="label" value="$LOCALIZE[21832]" />
 						<param name="value" value="ListItem.PictureExpMode" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21829]"/>
+						<param name="label" value="$LOCALIZE[21829]" />
 						<param name="value" value="ListItem.PictureExposure" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21831]"/>
+						<param name="label" value="$LOCALIZE[21831]" />
 						<param name="value" value="ListItem.PictureExposureBias" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21830]"/>
+						<param name="label" value="$LOCALIZE[21830]" />
 						<param name="value" value="ListItem.PictureExpTime" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21833]"/>
+						<param name="label" value="$LOCALIZE[21833]" />
 						<param name="value" value="ListItem.PictureFlashUsed" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21827]"/>
+						<param name="label" value="$LOCALIZE[21827]" />
 						<param name="value" value="ListItem.PictureFocalLen" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21828]"/>
+						<param name="label" value="$LOCALIZE[21828]" />
 						<param name="value" value="ListItem.PictureFocusDist" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21840]"/>
+						<param name="label" value="$LOCALIZE[21840]" />
 						<param name="value" value="ListItem.PictureGPSLat" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21841]"/>
+						<param name="label" value="$LOCALIZE[21841]" />
 						<param name="value" value="ListItem.PictureGPSLon" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21842]"/>
+						<param name="label" value="$LOCALIZE[21842]" />
 						<param name="value" value="ListItem.PictureGPSAlt" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21864]"/>
+						<param name="label" value="$LOCALIZE[21864]" />
 						<param name="value" value="ListItem.PictureHeadline" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21858]"/>
+						<param name="label" value="$LOCALIZE[21858]" />
 						<param name="value" value="ListItem.PictureImageType" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21837]"/>
+						<param name="label" value="$LOCALIZE[21837]" />
 						<param name="value" value="ListItem.PictureISO" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21861]"/>
+						<param name="label" value="$LOCALIZE[21861]" />
 						<param name="value" value="ListItem.PictureKeywords" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21843]"/>
+						<param name="label" value="$LOCALIZE[21843]" />
 						<param name="value" value="ListItem.PictureOrientation" />
 					</include>
 					<include content="PicsInfoLine">
-						<param name="label" value="$LOCALIZE[21808]"/>
+						<param name="label" value="$LOCALIZE[21808]" />
 						<param name="value" value="ListItem.PictureProcess" />
 					</include>
+					<usecontrolcoords>true</usecontrolcoords>
 				</control>
 			</control>
 			<control type="group">
@@ -216,12 +217,15 @@
 					<control type="button" id="6">
 						<label>$LOCALIZE[13317]</label>
 						<include>MediaMenuItemsCommon</include>
+						<align>right</align>
 					</control>
 					<control type="button" id="7">
 						<label>$LOCALIZE[13318]</label>
 						<include>MediaMenuItemsCommon</include>
+						<align>right</align>
 					</control>
 					<control type="radiobutton" id="9">
+						<radioposx>-20</radioposx>
 						<label>$LOCALIZE[13319]</label>
 						<include>MediaMenuItemsCommon</include>
 					</control>
@@ -230,6 +234,7 @@
 						<label>$LOCALIZE[10140]</label>
 						<onclick>Addon.OpenSettings($INFO[Container.PluginName])</onclick>
 						<visible>!String.IsEmpty(Container.PluginName)</visible>
+						<align>right</align>
 					</control>
 					<control type="button" id="621">
 						<description>Get more</description>
@@ -237,6 +242,7 @@
 						<label>$LOCALIZE[21452]</label>
 						<onclick>ActivateWindow(addonbrowser,addons://more/image/,return)</onclick>
 						<visible>Container.Content(addons)</visible>
+						<align>right</align>
 					</control>
 					<include>MediaMenuNowPlaying</include>
 				</control>

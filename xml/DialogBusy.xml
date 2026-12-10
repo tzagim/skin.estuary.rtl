@@ -15,30 +15,30 @@
 			</control>
 			<control type="group">
 				<depth>DepthMax</depth>
-				<centerleft>50%</centerleft>
+				<centerright>50%</centerright>
 				<centertop>50%</centertop>
 				<width>80</width>
 				<height>80</height>
 				<control type="image">
-					<centerleft>50%</centerleft>
+					<centerright>50%</centerright>
 					<centertop>50%</centertop>
 					<width>80</width>
 					<height>80</height>
 					<aspectratio>keep</aspectratio>
-					<animation effect="rotate" end="-45" center="auto" time="200" delay="600" loop="true" reversible="false" condition="true">Conditional</animation>
+					<animation effect="rotate" end="45" center="auto" time="200" delay="600" loop="true" reversible="false" condition="true">Conditional</animation>
 					<texture colordiffuse="button_focus">spinner.png</texture>
 				</control>
 				<control type="image">
-					<centerleft>50%</centerleft>
+					<centerright>50%</centerright>
 					<centertop>50%</centertop>
 					<width>50</width>
 					<height>50</height>
 					<aspectratio>keep</aspectratio>
-					<animation effect="rotate" end="45" center="auto" time="200" delay="600" loop="true" reversible="false" condition="true">Conditional</animation>
+					<animation effect="rotate" end="-45" center="auto" time="200" delay="600" loop="true" reversible="false" condition="true">Conditional</animation>
 					<texture flipx="true" colordiffuse="button_focus">spinner.png</texture>
 				</control>
 				<control type="image">
-					<centerleft>50%</centerleft>
+					<centerright>50%</centerright>
 					<centertop>50%</centertop>
 					<width>30</width>
 					<height>30</height>

@@ -3,17 +3,18 @@
 	<defaultcontrol always="true">999</defaultcontrol>
 	<controls>
 		<control type="button" id="999">
-			<left>0</left>
+			<right>0</right>
 			<top>0</top>
 			<width>100%</width>
 			<height>100%</height>
 			<texturefocus />
 			<texturenofocus />
-			<onright>StepForward</onright>
-			<onleft>StepBack</onleft>
+			<onleft>StepForward</onleft>
+			<onright>StepBack</onright>
 			<onup>ChapterOrSceneOrBigStepForward</onup>
 			<ondown>ChapterOrSceneOrBigStepBack</ondown>
 			<onclick>OSD</onclick>
+			<align>right</align>
 		</control>
 	</controls>
 </window>

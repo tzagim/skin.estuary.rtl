@@ -11,14 +11,14 @@
 			<height>250</height>
 			<animation effect="slide" end="0,-20" time="150" condition="VideoPlayer.Content(LiveTV)">conditional</animation>
 			<control type="image">
-				<left>0</left>
+				<right>0</right>
 				<width>100%</width>
 				<top>-220</top>
 				<height>330</height>
 				<texture border="40">dialogs/dialog-bg-nobo.png</texture>
 			</control>
 			<control type="grouplist">
-				<left>50</left>
+				<right>50</right>
 				<top>-204</top>
 				<visible>String.IsEqual(Window(Home).Property(PlayerInfoDialogFocus),5551)</visible>
 				<control type="label">
@@ -28,6 +28,7 @@
 					<label>$INFO[PVR.ActStreamServiceName,[COLOR button_focus]$LOCALIZE[19099]:[/COLOR] ]</label>
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -36,6 +37,7 @@
 					<label>$INFO[PVR.ActStreamProviderName,[COLOR button_focus]$LOCALIZE[19101]:[/COLOR] ]</label>
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -44,6 +46,7 @@
 					<label>$INFO[PVR.ActStreamClient,[COLOR button_focus]$LOCALIZE[19012]:[/COLOR] ]</label>
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -52,6 +55,7 @@
 					<label>$INFO[PVR.ActStreamDevice,[COLOR button_focus]$LOCALIZE[19006]:[/COLOR] ]</label>
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -60,6 +64,7 @@
 					<label>$INFO[PVR.ActStreamStatus,[COLOR button_focus]$LOCALIZE[19007]:[/COLOR] ]</label>
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -68,10 +73,12 @@
 					<label>$INFO[PVR.ActStreamEncryptionName,[COLOR button_focus]$LOCALIZE[19015]:[/COLOR] ]</label>
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
+					<right>0</right>
 				</control>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 			<control type="grouplist">
-				<left>985</left>
+				<right>985</right>
 				<top>-204</top>
 				<visible>String.IsEqual(Window(Home).Property(PlayerInfoDialogFocus),5551)</visible>
 				<usecontrolcoords>true</usecontrolcoords>
@@ -130,7 +137,7 @@
 				</control>
 			</control>
 			<control type="grouplist">
-				<left>50</left>
+				<right>50</right>
 				<top>-204</top>
 				<visible>String.IsEqual(Window(Home).Property(PlayerInfoDialogFocus),5552)</visible>
 				<control type="label">
@@ -141,6 +148,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(VideoPlayer.VideoCodec)</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -150,6 +158,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(VideoPlayer.VideoResolution)</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -158,6 +167,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(VideoPlayer.HdrType)</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -167,6 +177,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(VideoPlayer.VideoAspect)</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -176,10 +187,12 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(VideoPlayer.VideoBitrate)</visible>
+					<right>0</right>
 				</control>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 			<control type="grouplist">
-				<left>985</left>
+				<right>985</right>
 				<top>-204</top>
 				<visible>String.IsEqual(Window(Home).Property(PlayerInfoDialogFocus),5552)</visible>
 				<control type="label">
@@ -190,6 +203,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(VideoPlayer.AudioCodec)</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -199,6 +213,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(VideoPlayer.AudioChannels)</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -208,6 +223,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(VideoPlayer.AudioBitrate)</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>880</width>
@@ -216,10 +232,12 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(VideoPlayer.AudioLanguage)</visible>
+					<right>0</right>
 				</control>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 			<control type="grouplist">
-				<left>985</left>
+				<right>985</right>
 				<top>-4</top>
 				<visible>String.IsEqual(Window(Home).Property(PlayerInfoDialogFocus),5552)</visible>
 				<control type="label">
@@ -230,6 +248,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>VideoPlayer.HasSubtitles + VideoPlayer.SubtitlesEnabled + !String.IsEmpty(VideoPlayer.SubtitleCodec)</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -239,10 +258,12 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>VideoPlayer.HasSubtitles + VideoPlayer.SubtitlesEnabled + !String.IsEmpty(VideoPlayer.SubtitlesLanguage)</visible>
+					<right>0</right>
 				</control>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 			<control type="grouplist">
-				<left>50</left>
+				<right>50</right>
 				<top>-204</top>
 				<visible>String.IsEqual(Window(Home).Property(PlayerInfoDialogFocus),5553)</visible>
 				<control type="label">
@@ -253,6 +274,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(Player.Process(videodecoder))</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -262,6 +284,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(Player.Process(pixformat))</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -271,6 +294,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(Player.Process(deintmethod))</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -280,6 +304,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(Player.Process(videowidth))</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -288,10 +313,12 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(Player.CacheLevel)</visible>
+					<right>0</right>
 				</control>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 			<control type="grouplist">
-				<left>985</left>
+				<right>985</right>
 				<top>-204</top>
 				<visible>String.IsEqual(Window(Home).Property(PlayerInfoDialogFocus),5553)</visible>
 				<control type="label">
@@ -302,6 +329,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(Player.Process(audiodecoder))</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -311,6 +339,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(Player.Process(audiochannels))</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>885</width>
@@ -320,10 +349,12 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(Player.Process(audiobitspersample))</visible>
+					<right>0</right>
 				</control>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 			<control type="grouplist">
-				<left>985</left>
+				<right>985</right>
 				<top>-4</top>
 				<visible>String.IsEqual(Window(Home).Property(PlayerInfoDialogFocus),5553)</visible>
 				<control type="label">
@@ -334,10 +365,12 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>VideoPlayer.HasSubtitles + VideoPlayer.SubtitlesEnabled + !String.IsEmpty(Player.Process(subtitledecoder))</visible>
+					<right>0</right>
 				</control>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 			<control type="grouplist">
-				<left>50</left>
+				<right>50</right>
 				<top>-204</top>
 				<visible>String.IsEqual(Window(Home).Property(PlayerInfoDialogFocus),5554)</visible>
 				<control type="label">
@@ -348,6 +381,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(System.ScreenResolution)</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>1820</width>
@@ -357,6 +391,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(System.FPS)</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>1820</width>
@@ -366,6 +401,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>System.SupportsCPUUsage</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>1820</width>
@@ -375,6 +411,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>System.SupportsCPUUsage</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>1820</width>
@@ -384,6 +421,7 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!System.SupportsCPUUsage</visible>
+					<right>0</right>
 				</control>
 				<control type="label">
 					<width>1820</width>
@@ -392,33 +430,28 @@
 					<font>font14</font>
 					<shadowcolor>black</shadowcolor>
 					<visible>!String.IsEmpty(System.CPUTemperature)</visible>
+					<right>0</right>
 				</control>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 			<control type="grouplist" id="5550">
-				<right>20</right>
+				<left>20</left>
 				<top>-310</top>
 				<width>1000</width>
 				<height>100</height>
-				<align>right</align>
+				<align>left</align>
 				<orientation>horizontal</orientation>
 				<itemgap>-10</itemgap>
 				<onup>Close</onup>
 				<ondown>Close</ondown>
 				<usecontrolcoords>true</usecontrolcoords>
-				<control type="button" id="5551">
+				<control type="button" id="5554">
 					<width>auto</width>
 					<height>100</height>
 					<textoffsetx>40</textoffsetx>
-					<label>$LOCALIZE[31137]</label>
-					<visible>VideoPlayer.Content(livetv)</visible>
-					<onfocus>SetProperty(PlayerInfoDialogFocus,5551,Home)</onfocus>
-				</control>
-				<control type="button" id="5552">
-					<width>auto</width>
-					<height>100</height>
-					<textoffsetx>40</textoffsetx>
-					<label>$LOCALIZE[31610]</label>
-					<onfocus>SetProperty(PlayerInfoDialogFocus,5552,Home)</onfocus>
+					<label>$LOCALIZE[31611]</label>
+					<onfocus>SetProperty(PlayerInfoDialogFocus,5554,Home)</onfocus>
+					<align>right</align>
 				</control>
 				<control type="button" id="5553">
 					<width>auto</width>
@@ -426,13 +459,24 @@
 					<textoffsetx>40</textoffsetx>
 					<label>$LOCALIZE[31138]</label>
 					<onfocus>SetProperty(PlayerInfoDialogFocus,5553,Home)</onfocus>
+					<align>right</align>
 				</control>
-				<control type="button" id="5554">
+				<control type="button" id="5552">
 					<width>auto</width>
 					<height>100</height>
 					<textoffsetx>40</textoffsetx>
-					<label>$LOCALIZE[31611]</label>
-					<onfocus>SetProperty(PlayerInfoDialogFocus,5554,Home)</onfocus>
+					<label>$LOCALIZE[31610]</label>
+					<onfocus>SetProperty(PlayerInfoDialogFocus,5552,Home)</onfocus>
+					<align>right</align>
+				</control>
+				<control type="button" id="5551">
+					<width>auto</width>
+					<height>100</height>
+					<textoffsetx>40</textoffsetx>
+					<label>$LOCALIZE[31137]</label>
+					<visible>VideoPlayer.Content(livetv)</visible>
+					<onfocus>SetProperty(PlayerInfoDialogFocus,5551,Home)</onfocus>
+					<align>right</align>
 				</control>
 			</control>
 		</control>

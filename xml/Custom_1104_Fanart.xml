@@ -17,6 +17,7 @@
 		<control type="button" id="3000">
 			<include>HiddenObject</include>
 			<onclick>Action(close)</onclick>
+			<align>right</align>
 		</control>
 	</controls>
 </window>

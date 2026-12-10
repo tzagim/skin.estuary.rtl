@@ -6,7 +6,7 @@
 		<control type="group">
 		<centertop>50%</centertop>
 		<height>750</height>
-		<centerleft>50%</centerleft>
+		<centerright>50%</centerright>
 		<width>1200</width>
 		<include content="DialogBackgroundCommons">
 			<param name="width" value="1200" />
@@ -16,7 +16,7 @@
 		</include>
 		<control type="label">
 			<description>path label</description>
-			<left>30</left>
+			<right>30</right>
 			<top>90</top>
 			<width>1140</width>
 			<height>30</height>
@@ -26,27 +26,27 @@
 			<label>$LOCALIZE[1021]</label>
 		</control>
 		<control type="image">
-			<left>25</left>
+			<right>25</right>
 			<top>145</top>
 			<width>860</width>
 			<height>285</height>
 			<texture border="40">buttons/dialogbutton-nofo.png</texture>
 		</control>
 		<control type="list" id="10">
-			<left>45</left>
+			<right>45</right>
 			<top>165</top>
 			<width>820</width>
 			<height>245</height>
 			<onup>9001</onup>
-			<onleft>9000</onleft>
-			<onright>60</onright>
+			<onright>9000</onright>
+			<onleft>60</onleft>
 			<ondown>12</ondown>
 			<pagecontrol>60</pagecontrol>
 			<scrolltime>200</scrolltime>
 			<itemlayout height="70" width="820">
 				<control type="label">
-					<left>10</left>
 					<right>10</right>
+					<left>10</left>
 					<top>0</top>
 					<bottom>0</bottom>
 					<aligny>center</aligny>
@@ -56,38 +56,38 @@
 			</itemlayout>
 			<focusedlayout height="70" width="820">
 				<control type="image">
-					<left>0</left>
+					<right>0</right>
 					<top>0</top>
 					<bottom>0</bottom>
-					<right>0</right>
+					<left>0</left>
 					<texture colordiffuse="button_focus">lists/focus.png</texture>
 					<animation effect="fade" start="100" end="50" time="0">UnFocus</animation>
 				</control>
 				<control type="label">
-					<left>10</left>
+					<right>10</right>
 					<top>0</top>
 					<bottom>0</bottom>
-					<right>10</right>
+					<left>10</left>
 					<aligny>center</aligny>
 					<label>$INFO[ListItem.Label]</label>
 				</control>
 			</focusedlayout>
 		</control>
 		<control type="scrollbar" id="60">
-			<left>870</left>
+			<right>870</right>
 			<top>166</top>
 			<width>12</width>
 			<height>243</height>
-			<onleft>10</onleft>
-			<onright>9000</onright>
+			<onright>10</onright>
+			<onleft>9000</onleft>
 			<orientation>vertical</orientation>
 		</control>
 		<control type="grouplist" id="9000">
-			<left>880</left>
+			<right>880</right>
 			<top>147</top>
 			<orientation>vertical</orientation>
-			<onleft>10</onleft>
 			<onright>10</onright>
+			<onleft>10</onleft>
 			<ondown>12</ondown>
 			<itemgap>-7</itemgap>
 			<include content="DefaultDialogButton">
@@ -102,10 +102,11 @@
 				<param name="id" value="14" />
 				<param name="label" value="$LOCALIZE[1210]" />
 			</include>
+			<usecontrolcoords>true</usecontrolcoords>
 		</control>
 		<control type="label">
 			<description>Name label</description>
-			<left>30</left>
+			<right>30</right>
 			<top>460</top>
 			<width>1140</width>
 			<height>30</height>
@@ -116,7 +117,7 @@
 		</control>
 		<control type="edit" id="12">
 			<description>Name Button</description>
-			<left>30</left>
+			<right>30</right>
 			<top>500</top>
 			<width>1140</width>
 			<height>90</height>
@@ -127,7 +128,7 @@
 			<ondown>9001</ondown>
 		</control>
 		<control type="grouplist" id="9001">
-			<left>0</left>
+			<right>0</right>
 			<bottom>40</bottom>
 			<height>100</height>
 			<width>1200</width>
@@ -135,12 +136,12 @@
 			<orientation>horizontal</orientation>
 			<onup>12</onup>
 			<include content="DefaultDialogButton">
-				<param name="id" value="18" />
-				<param name="label" value="$LOCALIZE[186]" />
-			</include>
-			<include content="DefaultDialogButton">
 				<param name="id" value="19" />
 				<param name="label" value="$LOCALIZE[222]" />
+			</include>
+			<include content="DefaultDialogButton">
+				<param name="id" value="18" />
+				<param name="label" value="$LOCALIZE[186]" />
 			</include>
 		</control>
 		</control>

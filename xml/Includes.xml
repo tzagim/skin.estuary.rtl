@@ -37,35 +37,34 @@
 				<animation effect="fade" start="100" end="0" time="200" tween="sine" condition="System.HasActiveModalDialog">Conditional</animation>
 				<animation effect="fade" start="0" end="100" delay="300" time="320">WindowOpen</animation>
 				<control type="group">
-					<right>0</right>
+					<left>0</left>
 					<top>list_top_offset</top>
 					<width>60</width>
 					<bottom>$PARAM[bottom_offset]</bottom>
 					<control type="scrollbar" id="531">
-						<right>0</right>
+						<left>0</left>
 						<top>0</top>
 						<bottom>0</bottom>
 						<width>13</width>
-						<onleft condition="![Window.IsVisible(musicplaylist) | Window.IsVisible(videoplaylist)]">50</onleft>
-						<onleft condition="Window.IsVisible(musicplaylist) | Window.IsVisible(videoplaylist)">55</onleft>
 						<onright condition="![Window.IsVisible(musicplaylist) | Window.IsVisible(videoplaylist)]">50</onright>
 						<onright condition="Window.IsVisible(musicplaylist) | Window.IsVisible(videoplaylist)">55</onright>
+						<onleft condition="![Window.IsVisible(musicplaylist) | Window.IsVisible(videoplaylist)]">50</onleft>
+						<onleft condition="Window.IsVisible(musicplaylist) | Window.IsVisible(videoplaylist)">55</onleft>
 						<orientation>vertical</orientation>
 						<texturesliderbackground />
 						<animation effect="fade" start="0" end="100" time="200" delay="300">Visible</animation>
 						<animation effect="fade" start="100" end="0" time="200">Hidden</animation>
-						<animation effect="slide" end="6,0" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(531)">conditional</animation>
+						<animation effect="slide" end="-6,0" time="300" tween="sine" easing="inout" condition="!Control.HasFocus(531)">conditional</animation>
 						<visible>Control.IsVisible(52) | Control.IsVisible(500) | Control.IsVisible(55) | Control.IsVisible(501) | Control.IsVisible(54)</visible>
 					</control>
 				</control>
 				<control type="group">
-					<left>0</left>
 					<right>0</right>
 					<bottom>0</bottom>
 					<width>100%</width>
 					<height>60</height>
 					<control type="scrollbar" id="5199">
-						<left>0</left>
+						<right>0</right>
 						<bottom>0</bottom>
 						<width>100%</width>
 						<height>12</height>
@@ -85,7 +84,7 @@
 		</definition>
 	</include>
 	<include name="HiddenObject">
-		<left>-3000</left>
+		<right>-3000</right>
 		<top>-3000</top>
 		<width>1</width>
 		<height>1</height>
@@ -100,10 +99,10 @@
 			<control type="group">
 				<animation effect="fade" time="0" condition="$PARAM[animation]">VisibleChange</animation>
 				<include content="UserRatingContent" condition="Skin.HasSetting(circle_userrating)">
-					<param name="infolabel" value="ListItem.UserRating" />
+					<param name="infolabel" value="ListItem.UserRating"></param>
 				</include>
 				<include content="UserRatingContent" condition="Skin.HasSetting(circle_rating)">
-					<param name="infolabel" value="ListItem.Rating" />
+					<param name="infolabel" value="ListItem.Rating"></param>
 				</include>
 			</control>
 		</definition>
@@ -111,7 +110,7 @@
 	<include name="UserRatingContent">
 		<visible>!String.IsEmpty($PARAM[infolabel])</visible>
 		<control type="image">
-			<left>3</left>
+			<right>3</right>
 			<top>-3</top>
 			<width>44</width>
 			<height>44</height>
@@ -119,7 +118,7 @@
 			<texture colordiffuse="button_focus">overlays/badge.png</texture>
 		</control>
 		<control type="label">
-			<left>3</left>
+			<right>3</right>
 			<top>-3</top>
 			<align>center</align>
 			<aligny>center</aligny>
@@ -170,6 +169,7 @@
 					</control>
 				</itemlayout>
 				<content sortby="$PARAM[sortby]" sortorder="$PARAM[sortorder]">$PARAM[path]</content>
+				<right>0</right>
 			</control>
 		</definition>
 	</include>
@@ -183,21 +183,24 @@
 			<control type="label">
 				<width>auto</width>
 				<height>40</height>
+				<align>left</align>
 				<aligny>center</aligny>
-				<label>$PARAM[label]:</label>
-				<textcolor>button_focus</textcolor>
+				<label>$INFO[$PARAM[value]]</label>
 			</control>
 			<control type="label">
 				<width>auto</width>
 				<height>40</height>
-				<align>right</align>
 				<aligny>center</aligny>
-				<label>$INFO[$PARAM[value]]</label>
+				<label>$PARAM[label]:</label>
+				<textcolor>button_focus</textcolor>
+				<align>left</align>
 			</control>
+			<right>0</right>
+			<align>right</align>
 		</control>
 	</include>
 	<include name="DefaultSimpleListLayout">
-		<param name="align">left</param>
+		<param name="align">right</param>
 		<param name="height">70</param>
 		<param name="font">font13</param>
 		<param name="fontcolor">grey</param>
@@ -206,25 +209,25 @@
 				<control type="group">
 					<visible>ListItem.Property(PVR.IsRecordingTimer) | ListItem.Property(PVR.IsRemindingTimer)</visible>
 					<control type="image">
-						<left>20</left>
+						<right>20</right>
 						<width>40</width>
-						<aspectratio align="left">keep</aspectratio>
+						<aspectratio align="right">keep</aspectratio>
 						<aligny>center</aligny>
 						<texture>icons/pvr/timers/recording.png</texture>
 						<visible>ListItem.Property(PVR.IsRecordingTimer)</visible>
 					</control>
 					<control type="image">
-						<left>20</left>
+						<right>20</right>
 						<width>40</width>
-						<aspectratio align="left">keep</aspectratio>
+						<aspectratio align="right">keep</aspectratio>
 						<aligny>center</aligny>
 						<texture>icons/pvr/timers/bell.png</texture>
 						<visible>ListItem.Property(PVR.IsRemindingTimer)</visible>
 					</control>
 					<control type="label">
-						<left>80</left>
+						<right>80</right>
 						<top>0</top>
-						<right>20</right>
+						<left>20</left>
 						<bottom>0</bottom>
 						<align>$PARAM[align]</align>
 						<font>$PARAM[font]</font>
@@ -236,9 +239,9 @@
 				<control type="group">
 					<visible>!ListItem.Property(PVR.IsRecordingTimer) + !ListItem.Property(PVR.IsRemindingTimer)</visible>
 					<control type="label">
-						<left>20</left>
-						<top>0</top>
 						<right>20</right>
+						<top>0</top>
+						<left>20</left>
 						<bottom>0</bottom>
 						<align>$PARAM[align]</align>
 						<font>$PARAM[font]</font>
@@ -250,9 +253,9 @@
 			</itemlayout>
 			<focusedlayout width="$PARAM[width]" height="$PARAM[height]">
 				<control type="image">
-					<left>0</left>
-					<top>0</top>
 					<right>0</right>
+					<top>0</top>
+					<left>0</left>
 					<bottom>0</bottom>
 					<texture colordiffuse="button_focus">lists/focus.png</texture>
 					<animation effect="fade" start="100" end="50" time="0">UnFocus</animation>
@@ -260,25 +263,25 @@
 				<control type="group">
 					<visible>ListItem.Property(PVR.IsRecordingTimer) | ListItem.Property(PVR.IsRemindingTimer)</visible>
 					<control type="image">
-						<left>20</left>
+						<right>20</right>
 						<width>40</width>
-						<aspectratio align="left">keep</aspectratio>
+						<aspectratio align="right">keep</aspectratio>
 						<aligny>center</aligny>
 						<texture>icons/pvr/timers/recording.png</texture>
 						<visible>ListItem.Property(PVR.IsRecordingTimer)</visible>
 					</control>
 					<control type="image">
-						<left>20</left>
+						<right>20</right>
 						<width>40</width>
-						<aspectratio align="left">keep</aspectratio>
+						<aspectratio align="right">keep</aspectratio>
 						<aligny>center</aligny>
 						<texture>icons/pvr/timers/bell.png</texture>
 						<visible>ListItem.Property(PVR.IsRemindingTimer)</visible>
 					</control>
 					<control type="label">
-						<left>80</left>
+						<right>80</right>
 						<top>0</top>
-						<right>20</right>
+						<left>20</left>
 						<bottom>0</bottom>
 						<align>$PARAM[align]</align>
 						<font>$PARAM[font]</font>
@@ -290,9 +293,9 @@
 				<control type="group">
 					<visible>!ListItem.Property(PVR.IsRecordingTimer) + !ListItem.Property(PVR.IsRemindingTimer)</visible>
 					<control type="label">
-						<left>20</left>
-						<top>0</top>
 						<right>20</right>
+						<top>0</top>
+						<left>20</left>
 						<bottom>0</bottom>
 						<align>$PARAM[align]</align>
 						<font>$PARAM[font]</font>
@@ -310,27 +313,79 @@
 			<control type="grouplist">
 				<visible>Window.IsActive(Home) | Window.IsActive(10025) | Window.IsActive(TVRecordings) | Window.IsActive(RadioRecordings)</visible>
 				<orientation>horizontal</orientation>
-				<right>20</right>
+				<left>20</left>
 				<height>40</height>
-				<align>right</align>
+				<align>left</align>
 				<itemgap>15</itemgap>
 				<width>1900</width>
 				<usecontrolcoords>true</usecontrolcoords>
-				<control type="image">
-					<width>114</width>
-					<height>36</height>
-					<fadetime>0</fadetime>
-					<aspectratio align="right" aligny="center">keep</aspectratio>
-					<texture>$INFO[ListItem.Studio,resource://resource.images.studios.white/,.png]</texture>
-					<visible>System.AddonIsEnabled(resource.images.studios.white) + !String.IsEmpty($PARAM[infolabel_prefix]ListItem.Studio)</visible>
+				<control type="label">
+					<visible>!String.IsEmpty(ListItem.SubtitleLanguage)</visible>
+					<left>-12</left>
+					<width>auto</width>
+					<height>32</height>
+					<aligny>center</aligny>
+					<font>font_flag</font>
+					<label>$VAR[MediaSubtitlePropVar]</label>
+					<align>left</align>
 				</control>
 				<control type="image">
-					<visible>![String.IsEmpty(ListItem.Premiered) + String.IsEmpty(ListItem.Year)]</visible>
-					<top>-2</top>
+					<visible>!String.IsEmpty(ListItem.SubtitleLanguage) + !String.IsEqual(ListItem.SubtitleLanguage,und)</visible>
 					<width>32</width>
 					<height>32</height>
-					<aspectratio align="right" aligny="center">keep</aspectratio>
-					<texture colordiffuse="button_focus">lists/year.png</texture>
+					<aspectratio align="left" aligny="center">keep</aspectratio>
+					<texture colordiffuse="button_focus">lists/subtitles.png</texture>
+				</control>
+				<control type="label">
+					<visible>!String.IsEmpty(ListItem.AudioCodec) + !Control.IsVisible(504)</visible>
+					<left>-15</left>
+					<width>auto</width>
+					<height>32</height>
+					<aligny>center</aligny>
+					<font>font_flag</font>
+					<label>$VAR[MediaAudioPropVar]</label>
+					<align>left</align>
+				</control>
+				<control type="image">
+					<visible>!String.IsEmpty(ListItem.AudioCodec) + !Control.IsVisible(504)</visible>
+					<width>32</width>
+					<height>32</height>
+					<aspectratio align="left" aligny="center">keep</aspectratio>
+					<texture colordiffuse="button_focus">lists/audio.png</texture>
+				</control>
+				<control type="label">
+					<visible>!String.IsEmpty(ListItem.VideoCodec) + !Control.IsVisible(504)</visible>
+					<left>-15</left>
+					<width>auto</width>
+					<height>32</height>
+					<aligny>center</aligny>
+					<font>font_flag</font>
+					<label>$VAR[MediaVideoPropVar]</label>
+					<align>left</align>
+				</control>
+				<control type="image">
+					<visible>!String.IsEmpty(ListItem.VideoCodec) + !Control.IsVisible(504)</visible>
+					<width>32</width>
+					<height>32</height>
+					<aspectratio align="left" aligny="center"></aspectratio>
+					<texture colordiffuse="button_focus">lists/video.png</texture>
+				</control>
+				<control type="label">
+					<visible>!String.IsEmpty(ListItem.Duration) + !Control.IsVisible(504)</visible>
+					<left>-12</left>
+					<width>auto</width>
+					<height>32</height>
+					<aligny>center</aligny>
+					<font>font_flag</font>
+					<label>$INFO[ListItem.Duration]</label>
+					<align>left</align>
+				</control>
+				<control type="image">
+					<visible>!String.IsEmpty(ListItem.Duration) + !Control.IsVisible(504)</visible>
+					<width>32</width>
+					<height>32</height>
+					<aspectratio align="left" aligny="center">keep</aspectratio>
+					<texture colordiffuse="button_focus">lists/duration.png</texture>
 				</control>
 				<control type="label">
 					<visible>![String.IsEmpty(ListItem.Premiered) + String.IsEmpty(ListItem.Year)]</visible>
@@ -340,104 +395,51 @@
 					<aligny>center</aligny>
 					<font>font_flag</font>
 					<label fallback="$INFO[ListItem.Year]">$INFO[ListItem.Premiered]</label>
+					<align>left</align>
 				</control>
 				<control type="image">
-					<visible>!String.IsEmpty(ListItem.Duration) + !Control.IsVisible(504)</visible>
+					<visible>![String.IsEmpty(ListItem.Premiered) + String.IsEmpty(ListItem.Year)]</visible>
+					<top>-2</top>
 					<width>32</width>
 					<height>32</height>
-					<aspectratio align="right" aligny="center">keep</aspectratio>
-					<texture colordiffuse="button_focus">lists/duration.png</texture>
-				</control>
-				<control type="label">
-					<visible>!String.IsEmpty(ListItem.Duration) + !Control.IsVisible(504)</visible>
-					<left>-12</left>
-					<width>auto</width>
-					<height>32</height>
-					<aligny>center</aligny>
-					<font>font_flag</font>
-					<label>$INFO[ListItem.Duration]</label>
+					<aspectratio align="left" aligny="center">keep</aspectratio>
+					<texture colordiffuse="button_focus">lists/year.png</texture>
 				</control>
 				<control type="image">
-					<visible>!String.IsEmpty(ListItem.VideoCodec) + !Control.IsVisible(504)</visible>
-					<width>32</width>
-					<height>32</height>
-					<aspectratio align="right" aligny="center"></aspectratio>
-					<texture colordiffuse="button_focus">lists/video.png</texture>
-				</control>
-				<control type="label">
-					<visible>!String.IsEmpty(ListItem.VideoCodec) + !Control.IsVisible(504)</visible>
-					<left>-15</left>
-					<width>auto</width>
-					<height>32</height>
-					<aligny>center</aligny>
-					<font>font_flag</font>
-					<label>$VAR[MediaVideoPropVar]</label>
-				</control>
-				<control type="image">
-					<visible>!String.IsEmpty(ListItem.AudioCodec) + !Control.IsVisible(504)</visible>
-					<width>32</width>
-					<height>32</height>
-					<aspectratio align="right" aligny="center">keep</aspectratio>
-					<texture colordiffuse="button_focus">lists/audio.png</texture>
-				</control>
-				<control type="label">
-					<visible>!String.IsEmpty(ListItem.AudioCodec) + !Control.IsVisible(504)</visible>
-					<left>-15</left>
-					<width>auto</width>
-					<height>32</height>
-					<aligny>center</aligny>
-					<font>font_flag</font>
-					<label>$VAR[MediaAudioPropVar]</label>
-				</control>
-				<control type="image">
-					<visible>!String.IsEmpty(ListItem.SubtitleLanguage) + !String.IsEqual(ListItem.SubtitleLanguage,und)</visible>
-					<width>32</width>
-					<height>32</height>
-					<aspectratio align="right" aligny="center">keep</aspectratio>
-					<texture colordiffuse="button_focus">lists/subtitles.png</texture>
-				</control>
-				<control type="label">
-					<visible>!String.IsEmpty(ListItem.SubtitleLanguage)</visible>
-					<left>-12</left>
-					<width>auto</width>
-					<height>32</height>
-					<aligny>center</aligny>
-					<font>font_flag</font>
-					<label>$VAR[MediaSubtitlePropVar]</label>
+					<width>114</width>
+					<height>36</height>
+					<fadetime>0</fadetime>
+					<aspectratio align="left" aligny="center">keep</aspectratio>
+					<texture>$INFO[ListItem.Studio,resource://resource.images.studios.white/,.png]</texture>
+					<visible>System.AddonIsEnabled(resource.images.studios.white) + !String.IsEmpty($PARAM[infolabel_prefix]ListItem.Studio)</visible>
 				</control>
 			</control>
 			<control type="grouplist">
 				<visible>[Player.ShowInfo | Window.IsActive(fullscreeninfo)] + !Player.ChannelPreviewActive + Window.IsActive(fullscreenvideo)</visible>
 				<orientation>horizontal</orientation>
-				<right>20</right>
+				<left>20</left>
 				<bottom>0</bottom>
 				<height>40</height>
-				<align>right</align>
+				<align>left</align>
 				<itemgap>15</itemgap>
 				<width>1900</width>
 				<usecontrolcoords>true</usecontrolcoords>
-				<control type="image">
-					<visible>!String.IsEmpty(VideoPlayer.VideoCodec)</visible>
-					<width>32</width>
-					<height>32</height>
-					<aspectratio align="right" aligny="center">keep</aspectratio>
-					<texture colordiffuse="button_focus">lists/video.png</texture>
-				</control>
 				<control type="label">
-					<visible>!String.IsEmpty(VideoPlayer.VideoCodec)</visible>
-					<left>-15</left>
+					<visible>VideoPlayer.SubtitlesEnabled + [!String.IsEmpty(VideoPlayer.SubtitleCodec) | !String.IsEmpty(VideoPlayer.SubtitlesLanguage)]</visible>
+					<left>-12</left>
 					<width>auto</width>
 					<height>32</height>
 					<aligny>center</aligny>
 					<font>font_flag</font>
-					<label>$VAR[MediaVideoPropVar]</label>
+					<label>$VAR[MediaSubtitlePropVar]</label>
+					<align>left</align>
 				</control>
 				<control type="image">
-					<visible>!String.IsEmpty(VideoPlayer.AudioCodec)</visible>
+					<visible>VideoPlayer.SubtitlesEnabled + [!String.IsEmpty(VideoPlayer.SubtitleCodec) | !String.IsEmpty(VideoPlayer.SubtitlesLanguage)]</visible>
 					<width>32</width>
 					<height>32</height>
-					<aspectratio align="right" aligny="center">keep</aspectratio>
-					<texture colordiffuse="button_focus">lists/audio.png</texture>
+					<aspectratio align="left" aligny="center">keep</aspectratio>
+					<texture colordiffuse="button_focus">lists/subtitles.png</texture>
 				</control>
 				<control type="label">
 					<visible>!String.IsEmpty(VideoPlayer.AudioCodec)</visible>
@@ -447,41 +449,60 @@
 					<aligny>center</aligny>
 					<font>font_flag</font>
 					<label>$VAR[MediaAudioPropVar]</label>
+					<align>left</align>
 				</control>
 				<control type="image">
-					<visible>VideoPlayer.SubtitlesEnabled + [!String.IsEmpty(VideoPlayer.SubtitleCodec) | !String.IsEmpty(VideoPlayer.SubtitlesLanguage)]</visible>
+					<visible>!String.IsEmpty(VideoPlayer.AudioCodec)</visible>
 					<width>32</width>
 					<height>32</height>
-					<aspectratio align="right" aligny="center">keep</aspectratio>
-					<texture colordiffuse="button_focus">lists/subtitles.png</texture>
+					<aspectratio align="left" aligny="center">keep</aspectratio>
+					<texture colordiffuse="button_focus">lists/audio.png</texture>
 				</control>
 				<control type="label">
-					<visible>VideoPlayer.SubtitlesEnabled + [!String.IsEmpty(VideoPlayer.SubtitleCodec) | !String.IsEmpty(VideoPlayer.SubtitlesLanguage)]</visible>
-					<left>-12</left>
+					<visible>!String.IsEmpty(VideoPlayer.VideoCodec)</visible>
+					<left>-15</left>
 					<width>auto</width>
 					<height>32</height>
 					<aligny>center</aligny>
 					<font>font_flag</font>
-					<label>$VAR[MediaSubtitlePropVar]</label>
+					<label>$VAR[MediaVideoPropVar]</label>
+					<align>left</align>
+				</control>
+				<control type="image">
+					<visible>!String.IsEmpty(VideoPlayer.VideoCodec)</visible>
+					<width>32</width>
+					<height>32</height>
+					<aspectratio align="left" aligny="center">keep</aspectratio>
+					<texture colordiffuse="button_focus">lists/video.png</texture>
 				</control>
 			</control>
 			<control type="grouplist">
 				<visible>!String.IsEqual(ListItem.DbType,musicvideo) + [Container.Content(albums) | Window.IsActive(music)]</visible>
 				<orientation>horizontal</orientation>
-				<right>20</right>
+				<left>20</left>
 				<bottom>10</bottom>
 				<height>40</height>
-				<align>right</align>
+				<align>left</align>
 				<itemgap>15</itemgap>
 				<width>1900</width>
 				<usecontrolcoords>true</usecontrolcoords>
+				<control type="label">
+					<visible>!String.IsEmpty(ListItem.FileExtension)</visible>
+					<left>-15</left>
+					<width>auto</width>
+					<height>32</height>
+					<aligny>center</aligny>
+					<font>font_flag</font>
+					<label>$VAR[MediaMusicPropVar]</label>
+					<align>left</align>
+				</control>
 				<control type="image">
-					<visible>!String.IsEmpty(ListItem.Duration) + Container.Content(albums) + ![Window.IsVisible(songinformation) | Window.IsVisible(musicinformation)]</visible>
+					<visible>!String.IsEmpty(ListItem.FileExtension)</visible>
 					<top>0</top>
 					<width>32</width>
 					<height>32</height>
-					<aspectratio align="right" aligny="center">keep</aspectratio>
-					<texture colordiffuse="button_focus">lists/duration.png</texture>
+					<aspectratio align="left" aligny="center">keep</aspectratio>
+					<texture colordiffuse="button_focus">lists/audio.png</texture>
 				</control>
 				<control type="label">
 					<visible>!String.IsEmpty(ListItem.Duration) + Container.Content(albums) + ![Window.IsVisible(songinformation) | Window.IsVisible(musicinformation)]</visible>
@@ -491,42 +512,27 @@
 					<aligny>center</aligny>
 					<font>font_flag</font>
 					<label>$INFO[ListItem.Duration]</label>
+					<align>left</align>
 				</control>
 				<control type="image">
-					<visible>!String.IsEmpty(ListItem.FileExtension)</visible>
+					<visible>!String.IsEmpty(ListItem.Duration) + Container.Content(albums) + ![Window.IsVisible(songinformation) | Window.IsVisible(musicinformation)]</visible>
 					<top>0</top>
 					<width>32</width>
 					<height>32</height>
-					<aspectratio align="right" aligny="center">keep</aspectratio>
-					<texture colordiffuse="button_focus">lists/audio.png</texture>
-				</control>
-				<control type="label">
-					<visible>!String.IsEmpty(ListItem.FileExtension)</visible>
-					<left>-15</left>
-					<width>auto</width>
-					<height>32</height>
-					<aligny>center</aligny>
-					<font>font_flag</font>
-					<label>$VAR[MediaMusicPropVar]</label>
+					<aspectratio align="left" aligny="center">keep</aspectratio>
+					<texture colordiffuse="button_focus">lists/duration.png</texture>
 				</control>
 			</control>
 			<control type="grouplist">
 				<visible>Player.ShowInfo + !Player.ChannelPreviewActive + Window.IsActive(visualisation)</visible>)
 				<orientation>horizontal</orientation>
-				<right>20</right>
+				<left>20</left>
 				<bottom>9</bottom>
 				<height>40</height>
-				<align>right</align>
+				<align>left</align>
 				<itemgap>15</itemgap>
 				<width>1900</width>
 				<usecontrolcoords>true</usecontrolcoords>
-				<control type="image">
-					<top>0</top>
-					<width>32</width>
-					<height>32</height>
-					<aspectratio align="right" aligny="center">keep</aspectratio>
-					<texture colordiffuse="button_focus">lists/audio.png</texture>
-				</control>
 				<control type="label">
 					<left>-15</left>
 					<width>auto</width>
@@ -534,6 +540,14 @@
 					<aligny>center</aligny>
 					<font>font_flag</font>
 					<label>$VAR[MediaMusicPropVar]</label>
+					<align>left</align>
+				</control>
+				<control type="image">
+					<top>0</top>
+					<width>32</width>
+					<height>32</height>
+					<aspectratio align="left" aligny="center">keep</aspectratio>
+					<texture colordiffuse="button_focus">lists/audio.png</texture>
 				</control>
 			</control>
 		</definition>
@@ -543,7 +557,7 @@
 			<width>268</width>
 			<visible>!String.IsEmpty($PARAM[label])</visible>
 			<control type="image">
-				<left>40</left>
+				<right>40</right>
 				<width>80</width>
 				<height>80</height>
 				<texture colordiffuse="D0FFFFFF">$PARAM[texture]</texture>
@@ -556,6 +570,7 @@
 				<align>center</align>
 				<aligny>center</aligny>
 				<label>$INFO[$PARAM[label]]</label>
+				<right>0</right>
 			</control>
 		</control>
 	</include>
@@ -564,7 +579,7 @@
 			<width>268</width>
 			<visible>!String.IsEmpty($PARAM[label])</visible>
 			<control type="image">
-				<left>50</left>
+				<right>50</right>
 				<width>60</width>
 				<height>60</height>
 				<texture colordiffuse="D0FFFFFF">$PARAM[texture]</texture>
@@ -577,6 +592,7 @@
 				<align>center</align>
 				<aligny>center</aligny>
 				<label>$INFO[$PARAM[label]]</label>
+				<right>0</right>
 			</control>
 		</control>
 	</include>
@@ -585,30 +601,29 @@
 		<param name="right"></param>
 		<definition>
 			<control type="fixedlist" id="$PARAM[list_id]">
-				<left>0</left>
+				<right>0</right>
 				<top>list_top_offset</top>
 				<bottom>list_bottom_offset</bottom>
-				<right>$PARAM[right]</right>
 				<width>$PARAM[width]</width>
 				<focusposition>4</focusposition>
 				<movement>3</movement>
-				<onleft>$PARAM[onleft_id]</onleft>
-				<onright>$PARAM[onright_id]</onright>
+				<onright>$PARAM[onleft_id]</onright>
+				<onleft>$PARAM[onright_id]</onleft>
 				<onup>$PARAM[list_id]</onup>
 				<ondown>$PARAM[list_id]</ondown>
 				<pagecontrol>$PARAM[scrollbar_id]</pagecontrol>
 				<scrolltime>200</scrolltime>
 				<focusedlayout height="list_item_height">
 					<control type="image">
-						<left>0</left>
-						<top>0</top>
 						<right>0</right>
+						<top>0</top>
+						<left>0</left>
 						<bottom>0</bottom>
 						<texture colordiffuse="button_focus">lists/focus.png</texture>
 						<animation effect="fade" start="100" end="0" time="0" condition="!Control.HasFocus($PARAM[list_id])">Conditional</animation>
 					</control>
 					<control type="image">
-						<left>15</left>
+						<right>15</right>
 						<top>0</top>
 						<width>32</width>
 						<bottom>0</bottom>
@@ -616,22 +631,22 @@
 						<texture>$VAR[ListWatchedIconVar]</texture>
 					</control>
 					<control type="label">
-						<left>65</left>
+						<right>65</right>
 						<top>0</top>
 						<bottom>0</bottom>
-						<right>20</right>
+						<left>20</left>
 						<aligny>center</aligny>
 						<scroll>true</scroll>
 						<label>$INFO[ListItem.Label]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 					</control>
 					<control type="label">
-						<left>0</left>
+						<right>0</right>
 						<textoffsetx>30</textoffsetx>
 						<top>0</top>
 						<bottom>0</bottom>
-						<right>0</right>
-						<align>right</align>
+						<left>0</left>
+						<align>left</align>
 						<aligny>center</aligny>
 						<label>$INFO[ListItem.Label2]</label>
 						<shadowcolor>text_shadow</shadowcolor>
@@ -639,7 +654,7 @@
 				</focusedlayout>
 				<itemlayout height="list_item_height">
 					<control type="image">
-						<left>15</left>
+						<right>15</right>
 						<top>0</top>
 						<width>32</width>
 						<bottom>0</bottom>
@@ -647,21 +662,21 @@
 						<texture>$VAR[ListWatchedIconVar]</texture>
 					</control>
 					<control type="label">
-						<left>65</left>
+						<right>65</right>
 						<top>0</top>
 						<bottom>0</bottom>
-						<right>20</right>
+						<left>20</left>
 						<aligny>center</aligny>
 						<label>$INFO[ListItem.Label]</label>
 						<shadowcolor>text_shadow</shadowcolor>
 					</control>
 					<control type="label">
-						<left>0</left>
+						<right>0</right>
 						<textoffsetx>30</textoffsetx>
 						<top>0</top>
 						<bottom>0</bottom>
-						<right>0</right>
-						<align>right</align>
+						<left>0</left>
+						<align>left</align>
 						<aligny>center</aligny>
 						<label>$INFO[ListItem.Label2]</label>
 						<textcolor>grey</textcolor>
@@ -676,18 +691,18 @@
 		<definition>
 			<control type="group" id="$PARAM[group_id]">
 				<include content="Visible_Right_Delayed">
-					<param name="id" value="$PARAM[id]"/>
+					<param name="id" value="$PARAM[id]"></param>
 				</include>
 				<visible>String.IsEqual(Container(9000).ListItem.Property(id),$PARAM[id])</visible>
 				<control type="group">
 					<visible>Integer.IsGreater(Container($PARAM[group_id]50).NumItems,0) | Container($PARAM[group_id]50).IsUpdating</visible>
 					<control type="panel" id="$PARAM[group_id]50">
-						<left>540</left>
+						<right>540</right>
 						<top>0</top>
-						<right>50</right>
+						<left>50</left>
 						<height>100%</height>
-						<onleft>9000</onleft>
-						<onright>$PARAM[group_id]30</onright>
+						<onright>9000</onright>
+						<onleft>$PARAM[group_id]30</onleft>
 						<onup>$PARAM[group_id]50</onup>
 						<ondown>$PARAM[group_id]50</ondown>
 						<preloaditems>2</preloaditems>
@@ -697,7 +712,7 @@
 							<control type="group">
 								<top>150</top>
 								<include content="InfoWallMusicLayout">
-									<param name="fallback_image" value="DefaultAddon.png" />
+									<param name="fallback_image" value="DefaultAddon.png"></param>
 								</include>
 							</control>
 						</itemlayout>
@@ -707,35 +722,35 @@
 								<animation effect="zoom" start="100" end="110" time="200" tween="sine" easing="inout" center="150,320">Focus</animation>
 								<animation effect="zoom" start="110" end="100" time="200" tween="sine" easing="inout" center="150,320">UnFocus</animation>
 								<include content="InfoWallMusicLayout">
-									<param name="fallback_image" value="DefaultAddon.png" />
-									<param name="focused" value="true" />
+									<param name="fallback_image" value="DefaultAddon.png"></param>
+									<param name="focused" value="true"></param>
 								</include>
 							</control>
 						</focusedlayout>
 						<content sortby="lastused" sortorder="descending" target="$PARAM[container_target]">$PARAM[container_path]</content>
 					</control>
 					<control type="scrollbar" id="$PARAM[group_id]30">
-						<right>0</right>
+						<left>0</left>
 						<top>80</top>
 						<width>12</width>
 						<height>920</height>
 						<orientation>vertical</orientation>
 						<texturesliderbackground />
-						<animation effect="slide" end="6,0" time="300" tween="sine" easing="inout" condition="!Control.HasFocus($PARAM[group_id]30)">conditional</animation>
-						<onleft>$PARAM[group_id]50</onleft>
-						<onright>noop</onright>
+						<animation effect="slide" end="-6,0" time="300" tween="sine" easing="inout" condition="!Control.HasFocus($PARAM[group_id]30)">conditional</animation>
+						<onright>$PARAM[group_id]50</onright>
+						<onleft>noop</onleft>
 					</control>
 				</control>
 				<control type="group">
-					<left>462</left>
+					<right>462</right>
 					<include content="ImageWidget">
-						<param name="text_label" value="$LOCALIZE[31153]" />
-						<param name="button_label" value="$LOCALIZE[31144]" />
-						<param name="button_onclick" value="$PARAM[imagewidget_onclick]"/>
-						<param name="button_id" value="$PARAM[group_id]333"/>
-						<param name="visible_2" value="false"/>
-						<param name="visible" value="![Integer.IsGreater(Container($PARAM[group_id]50).NumItems,0) | Container($PARAM[group_id]50).IsUpdating]"/>
-						<param name="button2_onclick" value="Skin.SetBool(HomeMenuNoTVShowButton)"/>
+						<param name="text_label" value="$LOCALIZE[31153]"></param>
+						<param name="button_label" value="$LOCALIZE[31144]"></param>
+						<param name="button_onclick" value="$PARAM[imagewidget_onclick]"></param>
+						<param name="button_id" value="$PARAM[group_id]333"></param>
+						<param name="visible_2" value="false"></param>
+						<param name="visible" value="![Integer.IsGreater(Container($PARAM[group_id]50).NumItems,0) | Container($PARAM[group_id]50).IsUpdating]"></param>
+						<param name="button2_onclick" value="Skin.SetBool(HomeMenuNoTVShowButton)"></param>
 					</include>
 				</control>
 			</control>
@@ -745,7 +760,7 @@
 		<param name="id">33333</param>
 		<definition>
 			<control type="grouplist">
-				<left>20</left>
+				<right>20</right>
 				<top>5</top>
 				<animation effect="fade" start="0" end="100" time="300">WindowOpen</animation>
 				<animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
@@ -761,15 +776,17 @@
 					<height>35</height>
 					<scroll>true</scroll>
 					<animation effect="slide" start="0,0" end="0,15" time="0" condition="String.IsEmpty(Control.GetLabel($PARAM[id]))">Conditional</animation>
+					<right>0</right>
 				</control>
 				<control type="label" id="$PARAM[id]">
 					<label>$PARAM[sub_label]</label>
 					<font>font12</font>
-					<left>85</left>
+					<right>85</right>
 					<shadowcolor>text_shadow</shadowcolor>
 					<height>100</height>
 					<width>1400</width>
 				</control>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 		</definition>
 	</include>
@@ -778,8 +795,8 @@
 		<param name="posy">20</param>
 		<definition>
 			<control type="grouplist">
-				<left>100</left>
 				<right>100</right>
+				<left>100</left>
 				<top>$PARAM[posy]</top>
 				<animation effect="fade" start="0" end="100" time="300" delay="300">WindowOpen</animation>
 				<animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
@@ -795,15 +812,17 @@
 					<align>center</align>
 					<scroll>true</scroll>
 					<animation effect="slide" start="0,0" end="0,25" time="0" condition="String.IsEmpty(Control.GetLabel($PARAM[id]))">Conditional</animation>
+					<right>0</right>
 				</control>
 				<control type="label" id="$PARAM[id]">
 					<label>$PARAM[sub_label]</label>
-					<left>85</left>
+					<right>85</right>
 					<shadowcolor>text_shadow</shadowcolor>
 					<align>center</align>
 					<height>100</height>
 					<width>100%</width>
 				</control>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 		</definition>
 	</include>
@@ -814,7 +833,7 @@
 		<param name="visible">true</param>
 		<definition>
 			<control type="button" id="$PARAM[container_id]588">
-				<left>$PARAM[posx]</left>
+				<right>$PARAM[posx]</right>
 				<top>$PARAM[down_posy]</top>
 				<width>48</width>
 				<height>24</height>
@@ -827,9 +846,10 @@
 				<onclick>PageDown</onclick>
 				<visible>Container($PARAM[container_id]).HasNext + Control.IsVisible($PARAM[container_id])</visible>
 				<visible>$PARAM[visible]</visible>
+				<align>right</align>
 			</control>
 			<control type="button" id="$PARAM[container_id]589">
-				<left>$PARAM[posx]</left>
+				<right>$PARAM[posx]</right>
 				<top>$PARAM[up_posy]</top>
 				<width>48</width>
 				<height>24</height>
@@ -842,6 +862,7 @@
 				<onclick>PageUp</onclick>
 				<visible>Container($PARAM[container_id]).HasPrevious + Control.IsVisible($PARAM[container_id])</visible>
 				<visible>$PARAM[visible]</visible>
+				<align>right</align>
 			</control>
 		</definition>
 	</include>
@@ -852,19 +873,7 @@
 		<param name="visible">!System.HasActiveModalDialog</param>
 		<definition>
 			<control type="image">
-				<left>$PARAM[left_posx]</left>
-				<top>$PARAM[posy]</top>
-				<width>28</width>
-				<height>28</height>
-				<texture flipx="true" colordiffuse="button_focus">overlays/arrowright.png</texture>
-				<animation effect="zoom" start="0,100" end="100,100" center="auto" time="200">VisibleChange</animation>
-				<animation effect="zoom" start="0,100" end="100,100" delay="500" center="auto" time="200">WindowOpen</animation>
-				<animation effect="zoom" start="100,100" end="0,100" center="auto" time="200">WindowClose</animation>
-				<visible>Control.IsVisible($PARAM[list_id]) + Container($PARAM[list_id]).HasPrevious</visible>
-				<visible>$PARAM[visible]</visible>
-			</control>
-			<control type="image">
-				<left>$PARAM[right_posx]</left>
+				<right>$PARAM[left_posx]</right>
 				<top>$PARAM[posy]</top>
 				<width>28</width>
 				<height>28</height>
@@ -872,11 +881,23 @@
 				<animation effect="zoom" start="0,100" end="100,100" center="auto" time="200">VisibleChange</animation>
 				<animation effect="zoom" start="0,100" end="100,100" delay="500" center="auto" time="200">WindowOpen</animation>
 				<animation effect="zoom" start="100,100" end="0,100" center="auto" time="200">WindowClose</animation>
+				<visible>Control.IsVisible($PARAM[list_id]) + Container($PARAM[list_id]).HasPrevious</visible>
+				<visible>$PARAM[visible]</visible>
+			</control>
+			<control type="image">
+				<right>$PARAM[right_posx]</right>
+				<top>$PARAM[posy]</top>
+				<width>28</width>
+				<height>28</height>
+				<texture colordiffuse="button_focus" flipx="true">overlays/arrowright.png</texture>
+				<animation effect="zoom" start="0,100" end="100,100" center="auto" time="200">VisibleChange</animation>
+				<animation effect="zoom" start="0,100" end="100,100" delay="500" center="auto" time="200">WindowOpen</animation>
+				<animation effect="zoom" start="100,100" end="0,100" center="auto" time="200">WindowClose</animation>
 				<visible>Control.IsVisible($PARAM[list_id]) + Container($PARAM[list_id]).HasNext</visible>
 				<visible>$PARAM[visible]</visible>
 			</control>
 			<control type="button" id="$PARAM[list_id]500">
-				<left>$PARAM[left_posx]</left>
+				<right>$PARAM[left_posx]</right>
 				<top>$PARAM[posy]</top>
 				<width>28</width>
 				<height>28</height>
@@ -884,9 +905,10 @@
 				<texturenofocus />
 				<onclick>Control.Move($PARAM[list_id],-1)</onclick>
 				<visible allowhiddenfocus="true">Container($PARAM[list_id]).HasPrevious + [Control.HasFocus($PARAM[list_id]) | Control.HasFocus($PARAM[list_id]500)]</visible>
+				<align>right</align>
 			</control>
 			<control type="button" id="$PARAM[list_id]501">
-				<left>$PARAM[right_posx]</left>
+				<right>$PARAM[right_posx]</right>
 				<top>$PARAM[posy]</top>
 				<width>28</width>
 				<height>28</height>
@@ -894,12 +916,13 @@
 				<texturenofocus />
 				<onclick>Control.Move($PARAM[list_id],1)</onclick>
 				<visible allowhiddenfocus="true">Container($PARAM[list_id]).HasNext + [Control.HasFocus($PARAM[list_id]) | Control.HasFocus($PARAM[list_id]501)]</visible>
+				<align>right</align>
 			</control>
 		</definition>
 	</include>
 	<include name="DialogBackgroundCommons">
 		<control type="image">
-			<left>-2000</left>
+			<right>-2000</right>
 			<top>-2000</top>
 			<width>6000</width>
 			<height>6000</height>
@@ -910,19 +933,20 @@
 			<visible>$PARAM[darken_bg]</visible>
 		</control>
 		<control type="button">
-			<left>-2000</left>
+			<right>-2000</right>
 			<top>-2000</top>
 			<width>6000</width>
 			<height>6000</height>
 			<texturefocus />
 			<texturenofocus />
 			<onclick>Action(close)</onclick>
+			<align>right</align>
 		</control>
 		<include content="DialogBackground">
-			<param name="width" value="$PARAM[width]" />
-			<param name="height" value="$PARAM[height]" />
-			<param name="header_label" value="$PARAM[header_label]" />
-			<param name="header_id" value="$PARAM[header_id]" />
+			<param name="width" value="$PARAM[width]"></param>
+			<param name="height" value="$PARAM[height]"></param>
+			<param name="header_label" value="$PARAM[header_label]"></param>
+			<param name="header_id" value="$PARAM[header_id]"></param>
 		</include>
 	</include>
 	<include name="DialogBackground">
@@ -930,23 +954,23 @@
 			<width>$PARAM[width]</width>
 			<height>$PARAM[height]</height>
 			<control type="image">
-				<left>0</left>
-				<top>0</top>
 				<right>0</right>
+				<top>0</top>
+				<left>0</left>
 				<height>70</height>
 				<texture colordiffuse="dialog_header_tint">colors/white.png</texture>
 			</control>
 			<control type="image">
-				<left>0</left>
-				<top>70</top>
 				<right>0</right>
+				<top>70</top>
+				<left>0</left>
 				<bottom>0</bottom>
 				<texture colordiffuse="dialog_tint">colors/white.png</texture>
 			</control>
 			<control type="label" id="$PARAM[header_id]">
-				<left>40</left>
+				<right>40</right>
 				<top>0</top>
-				<right>100</right>
+				<left>100</left>
 				<height>70</height>
 				<font>font32_title</font>
 				<label>$PARAM[header_label]</label>
@@ -955,16 +979,17 @@
 			</control>
 			<control type="button" id="22002">
 				<description>button overlay to avoid closing in dialog area</description>
-				<left>0</left>
-				<top>0</top>
 				<right>0</right>
+				<top>0</top>
+				<left>0</left>
 				<bottom>0</bottom>
 				<texturefocus />
 				<texturenofocus />
 				<onclick>noop</onclick>
+				<align>right</align>
 			</control>
 			<control type="radiobutton">
-				<right>10</right>
+				<left>10</left>
 				<top>11</top>
 				<width>48</width>
 				<height>48</height>
@@ -981,7 +1006,7 @@
 				<visible>!Skin.HasSetting(touchmode)</visible>
 			</control>
 			<control type="button">
-				<right>10</right>
+				<left>10</left>
 				<top>11</top>
 				<width>48</width>
 				<height>48</height>
@@ -989,7 +1014,9 @@
 				<texturenofocus>dialogs/close.png</texturenofocus>
 				<onclick>Action(close)</onclick>
 				<visible>Skin.HasSetting(touchmode)</visible>
+				<align>right</align>
 			</control>
+			<right>0</right>
 		</control>
 	</include>
 	<include name="TopBar">
@@ -1000,7 +1027,7 @@
 				<depth>DepthBars</depth>
 				<animation effect="fade" start="0" end="100" time="300" condition="[Window.Previous(fullscreenvideo) | Window.Previous(startup)] + !Window.IsVisible(1109)">WindowOpen</animation>
 				<control type="image">
-					<left>0</left>
+					<right>0</right>
 					<top>0</top>
 					<width>110%</width>
 					<height>130</height>
@@ -1010,16 +1037,18 @@
 				<control type="grouplist">
 					<width>900</width>
 					<include content="TopBarLabels">
-						<param name="breadcrumbs_label" value="$PARAM[breadcrumbs_label]" />
+						<param name="breadcrumbs_label" value="$PARAM[breadcrumbs_label]"></param>
 					</include>
 					<visible>Player.HasMedia</visible>
+					<align>right</align>
 				</control>
 				<control type="grouplist">
 					<width>1800</width>
 					<include content="TopBarLabels">
-						<param name="breadcrumbs_label" value="$PARAM[breadcrumbs_label]" />
+						<param name="breadcrumbs_label" value="$PARAM[breadcrumbs_label]"></param>
 					</include>
 					<visible>!Player.HasMedia</visible>
+					<align>right</align>
 				</control>
 				<control type="button">
 					<top>0</top>
@@ -1030,75 +1059,45 @@
 					<visible>!Window.IsActive(home)</visible>
 					<texturefocus />
 					<texturenofocus />
+					<align>right</align>
+					<right>0</right>
 				</control>
 				<control type="label" id="18900">
 					<top>50</top>
 					<label>$PARAM[sublabel]</label>
-					<left>35</left>
+					<right>35</right>
 					<shadowcolor>text_shadow</shadowcolor>
 					<height>100</height>
 					<width>900</width>
 					<animation effect="fade" start="0" end="100" time="300">WindowOpen</animation>
 					<animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
-					<animation effect="slide" end="70,0" time="200" reversible="true" condition="Control.IsVisible(799)">Conditional</animation>
+					<animation effect="slide" end="-70,0" time="200" reversible="true" condition="Control.IsVisible(799)">Conditional</animation>
 				</control>
 				<control type="grouplist">
 					<top>0</top>
-					<align>right</align>
-					<right>20</right>
+					<align>left</align>
+					<left>20</left>
 					<height>200</height>
 					<orientation>horizontal</orientation>
 					<width>900</width>
 					<itemgap>10</itemgap>
 					<visible>!Window.IsVisible(extendedprogressdialog) + !Window.IsActive(fullscreenvideo)</visible>
 					<animation effect="fade" time="150">VisibleChange</animation>
-					<control type="group">
-						<width>600</width>
-						<visible>!Control.IsVisible(503) + Player.HasMedia + String.IsEmpty(Window(Videos).Property(PlayingBackgroundMedia))</visible>
-						<animation effect="fade" time="200">VisibleChange</animation>
-						<control type="grouplist">
-							<left>-75</left>
-							<orientation>horizontal</orientation>
-							<height>38</height>
-							<top>14</top>
-							<align>right</align>
-							<width>660</width>
-							<itemgap>5</itemgap>
-							<usecontrolcoords>true</usecontrolcoords>
-							<control type="image">
-								<top>4</top>
-								<width>32</width>
-								<height>32</height>
-								<aspectratio>keep</aspectratio>
-								<texture colordiffuse="button_focus">$VAR[NowPlayingIconVar]</texture>
-							</control>
-							<control type="label">
-								<label>$INFO[Player.Title]</label>
-								<font>font27</font>
-								<shadowcolor>text_shadow</shadowcolor>
-								<height>35</height>
-								<width min="1" max="602">auto</width>
-							</control>
-						</control>
-						<control type="label" id="7700">
-							<label>$VAR[NowPlayingSublabelVar]</label>
-							<left>-44</left>
-							<top>44</top>
-							<font>font12</font>
-							<textcolor>grey</textcolor>
-							<shadowcolor>text_shadow</shadowcolor>
-							<height>25</height>
-							<width>630</width>
-							<align>right</align>
-							<scroll>true</scroll>
-						</control>
+					<control type="label">
+						<font>font_clock</font>
+						<shadowcolor>text_shadow</shadowcolor>
+						<height>200</height>
+						<width>auto</width>
+						<animation effect="fade" start="100" end="0" time="300" condition="Window.Next(screencalibration)">WindowClose</animation>
+						<label>$INFO[System.Time]</label>
+						<align>left</align>
 					</control>
 					<control type="group">
 						<visible>Integer.IsGreater(System.ProfileCount,1) + !Player.HasMedia</visible>
 						<control type="image">
 							<visible>Skin.HasSetting(show_profileavatar)</visible>
 							<top>25</top>
-							<left>-70</left>
+							<right>-70</right>
 							<width>50</width>
 							<height>50</height>
 							<animation effect="fade" start="100" end="0" time="300" condition="Window.Next(screencalibration)">WindowClose</animation>
@@ -1108,8 +1107,8 @@
 						<control type="label">
 							<visible>Skin.HasSetting(show_profilename)</visible>
 							<font>font45</font>
-							<align>right</align>
-							<left>-630</left>
+							<align>left</align>
+							<right>-630</right>
 							<shadowcolor>text_shadow</shadowcolor>
 							<aligny>center</aligny>
 							<height>110</height>
@@ -1118,59 +1117,58 @@
 							<label>$INFO[System.ProfileName]</label>
 						</control>
 					</control>
-					<control type="label">
-						<font>font_clock</font>
-						<shadowcolor>text_shadow</shadowcolor>
-						<height>200</height>
-						<width>auto</width>
-						<animation effect="fade" start="100" end="0" time="300" condition="Window.Next(screencalibration)">WindowClose</animation>
-						<label>$INFO[System.Time]</label>
+					<control type="group">
+						<width>600</width>
+						<visible>!Control.IsVisible(503) + Player.HasMedia + String.IsEmpty(Window(Videos).Property(PlayingBackgroundMedia))</visible>
+						<animation effect="fade" time="200">VisibleChange</animation>
+						<control type="grouplist">
+							<right>-75</right>
+							<orientation>horizontal</orientation>
+							<height>38</height>
+							<top>14</top>
+							<align>left</align>
+							<width>660</width>
+							<itemgap>5</itemgap>
+							<usecontrolcoords>true</usecontrolcoords>
+							<control type="label">
+								<label>$INFO[Player.Title]</label>
+								<font>font27</font>
+								<shadowcolor>text_shadow</shadowcolor>
+								<height>35</height>
+								<width min="1" max="602">auto</width>
+								<align>left</align>
+							</control>
+							<control type="image">
+								<top>4</top>
+								<width>32</width>
+								<height>32</height>
+								<aspectratio>keep</aspectratio>
+								<texture colordiffuse="button_focus">$VAR[NowPlayingIconVar]</texture>
+							</control>
+						</control>
+						<control type="label" id="7700">
+							<label>$VAR[NowPlayingSublabelVar]</label>
+							<right>-44</right>
+							<top>44</top>
+							<font>font12</font>
+							<textcolor>grey</textcolor>
+							<shadowcolor>text_shadow</shadowcolor>
+							<height>25</height>
+							<width>630</width>
+							<align>left</align>
+							<scroll>true</scroll>
+						</control>
 					</control>
 				</control>
 				<control type="grouplist">
-					<right>10</right>
+					<left>10</left>
 					<top>70</top>
 					<width>800</width>
 					<height>100</height>
-					<align>right</align>
+					<align>left</align>
 					<itemgap>5</itemgap>
 					<orientation>horizontal</orientation>
 					<usecontrolcoords>true</usecontrolcoords>
-					<control type="label">
-						<height>50</height>
-						<width>auto</width>
-						<aligny>center</aligny>
-						<textoffsetx>-8</textoffsetx>
-						<label>$INFO[System.AlarmPos]</label>
-						<visible>System.HasAlarm(shutdowntimer)</visible>
-					</control>
-					<control type="image">
-						<top>16</top>
-						<width>40</width>
-						<height>22</height>
-						<fadetime>300</fadetime>
-						<aspectratio aligny="center" align="left">keep</aspectratio>
-						<texture>icons/power.png</texture>
-						<visible>System.HasAlarm(shutdowntimer)</visible>
-					</control>
-					<control type="label">
-						<height>50</height>
-						<width>auto</width>
-						<aligny>center</aligny>
-						<label>$INFO[Weather.Data(Current.Temperature)]</label>
-						<visible>Skin.HasSetting(show_weatherinfo) + Weather.IsFetched</visible>
-						<visible>!Window.IsActive(weather) + [!Window.IsActive(home) | !String.IsEqual(Container(9000).ListItem.Property(id),weather)]</visible>
-					</control>
-					<control type="image">
-						<top>1</top>
-						<width>50</width>
-						<height>50</height>
-						<fadetime>300</fadetime>
-						<aspectratio aligny="center" align="left">keep</aspectratio>
-						<texture>$INFO[Weather.Data(Current.FanartCode),weather/small/,.png]</texture>
-						<visible>Skin.HasSetting(show_weatherinfo) + Weather.IsFetched + ![String.IsEqual(Weather.Data(Current.FanartCode),na)]</visible>
-						<visible>!Window.IsActive(weather) + [!Window.IsActive(home) | !String.IsEqual(Container(9000).ListItem.Property(id),weather)]</visible>
-					</control>
 					<control type="image">
 						<top>8</top>
 						<left>-20</left>
@@ -1181,10 +1179,47 @@
 						<texture>dialogs/volume/mute.png</texture>
 						<visible>Player.Muted</visible>
 					</control>
+					<control type="image">
+						<top>1</top>
+						<width>50</width>
+						<height>50</height>
+						<fadetime>300</fadetime>
+						<aspectratio aligny="center" align="right">keep</aspectratio>
+						<texture>$INFO[Weather.Data(Current.FanartCode),weather/small/,.png]</texture>
+						<visible>Skin.HasSetting(show_weatherinfo) + Weather.IsFetched + ![String.IsEqual(Weather.Data(Current.FanartCode),na)]</visible>
+						<visible>!Window.IsActive(weather) + [!Window.IsActive(home) | !String.IsEqual(Container(9000).ListItem.Property(id),weather)]</visible>
+					</control>
+					<control type="label">
+						<height>50</height>
+						<width>auto</width>
+						<aligny>center</aligny>
+						<label>$INFO[Weather.Data(Current.Temperature)]</label>
+						<visible>Skin.HasSetting(show_weatherinfo) + Weather.IsFetched</visible>
+						<visible>!Window.IsActive(weather) + [!Window.IsActive(home) | !String.IsEqual(Container(9000).ListItem.Property(id),weather)]</visible>
+						<align>left</align>
+					</control>
+					<control type="image">
+						<top>16</top>
+						<width>40</width>
+						<height>22</height>
+						<fadetime>300</fadetime>
+						<aspectratio aligny="center" align="right">keep</aspectratio>
+						<texture>icons/power.png</texture>
+						<visible>System.HasAlarm(shutdowntimer)</visible>
+					</control>
+					<control type="label">
+						<height>50</height>
+						<width>auto</width>
+						<aligny>center</aligny>
+						<textoffsetx>-8</textoffsetx>
+						<label>$INFO[System.AlarmPos]</label>
+						<visible>System.HasAlarm(shutdowntimer)</visible>
+						<align>left</align>
+					</control>
 				</control>
 				<control type="label" id="23000">
 					<top>0</top>
-					<left>0</left>
+					<right>0</right>
 					<label>$INFO[ListItem.SortLetter]</label>
 					<font>font_MainMenu</font>
 					<width>100%</width>
@@ -1202,7 +1237,7 @@
 		</definition>
 	</include>
 	<include name="TopBarLabels">
-		<left>35</left>
+		<right>35</right>
 		<description>Left side of top bar</description>
 		<top>-7</top>
 		<height>100</height>
@@ -1211,31 +1246,12 @@
 		<animation effect="fade" start="0" end="100" time="300">WindowOpen</animation>
 		<animation effect="fade" start="100" end="0" time="200">WindowClose</animation>
 		<animation effect="slide" end="0,16" time="200" reversible="true" condition="String.IsEmpty(Control.GetLabel(18900))">Conditional</animation>
-		<animation effect="slide" end="70,0" time="200" reversible="true" condition="Control.IsVisible(799)">Conditional</animation>
+		<animation effect="slide" end="-70,0" time="200" reversible="true" condition="Control.IsVisible(799)">Conditional</animation>
 		<control type="label">
-			<label>$PARAM[breadcrumbs_label]</label>
+			<left>10</left>
+			<label>($LOCALIZE[31052])</label>
 			<include>BreadcrumbsLabel</include>
-		</control>
-		<control type="label">
-			<label>$INFO[Container.ShowTitle, / ]</label>
-			<include>BreadcrumbsLabel</include>
-			<visible>!String.IsEmpty(Container.ShowTitle) + !String.IsEqual(Container.ShowTitle,Container.FolderName)</visible>
-		</control>
-		<control type="label">
-			<label>$INFO[Container.FolderName, / ]</label>
-			<include>BreadcrumbsLabel</include>
-			<visible>![Container.Content() + Window.IsActive(videos)]</visible>
-			<visible>![Window.IsActive(MyPVRChannels.xml) | Window.IsActive(MyPVRTimers.xml) | Window.IsActive(MyPVRRecordings.xml) | Window.IsActive(MyPVRSearch.xml) | Window.IsActive(MyPVRProviders.xml)]</visible>
-		</control>
-		<control type="label">
-			<label>$VAR[BreadcrumbsVideoAssetTypeVar, / ]</label>
-			<include>BreadcrumbsLabel</include>
-			<visible>$EXP[videoasset_true]</visible>
-		</control>
-		<control type="label">
-			<label>$INFO[Container.PluginCategory, / ]</label>
-			<include>BreadcrumbsLabel</include>
-			<visible>!String.isempty(Container.PluginCategory)</visible>
+			<visible>Container.Filtered</visible>
 		</control>
 		<control type="label">
 			<label>$INFO[Control.GetLabel(10),: ]</label>
@@ -1243,10 +1259,29 @@
 			<visible>!String.IsEqual(Control.GetLabel(10),$LOCALIZE[16100]) + Window.IsActive(videos)</visible>
 		</control>
 		<control type="label">
-			<left>10</left>
-			<label>($LOCALIZE[31052])</label>
+			<label>$INFO[Container.PluginCategory,&#x200F; / ]</label>
 			<include>BreadcrumbsLabel</include>
-			<visible>Container.Filtered</visible>
+			<visible>!String.isempty(Container.PluginCategory)</visible>
+		</control>
+		<control type="label">
+			<label>$VAR[BreadcrumbsVideoAssetTypeVar,&#x200F; / ]</label>
+			<include>BreadcrumbsLabel</include>
+			<visible>$EXP[videoasset_true]</visible>
+		</control>
+		<control type="label">
+			<label>$INFO[Container.FolderName,&#x200F; / ]</label>
+			<include>BreadcrumbsLabel</include>
+			<visible>![Container.Content() + Window.IsActive(videos)]</visible>
+			<visible>![Window.IsActive(MyPVRChannels.xml) | Window.IsActive(MyPVRTimers.xml) | Window.IsActive(MyPVRRecordings.xml) | Window.IsActive(MyPVRSearch.xml) | Window.IsActive(MyPVRProviders.xml)]</visible>
+		</control>
+		<control type="label">
+			<label>$INFO[Container.ShowTitle,&#x200F; / ]</label>
+			<include>BreadcrumbsLabel</include>
+			<visible>!String.IsEmpty(Container.ShowTitle) + !String.IsEqual(Container.ShowTitle,Container.FolderName)</visible>
+		</control>
+		<control type="label">
+			<label>$PARAM[breadcrumbs_label]</label>
+			<include>BreadcrumbsLabel</include>
 		</control>
 	</include>
 	<include name="BreadcrumbsLabel">
@@ -1307,9 +1342,9 @@
 						<visible>!Control.IsVisible(502) | $EXP[infodialog_active]</visible>
 					</control>
 					<control type="image">
-						<left>-3</left>
+						<right>-3</right>
 						<top>0</top>
-						<right>1193</right>
+						<left>1193</left>
 						<height>100%</height>
 						<aspectratio aligny="center">scale</aspectratio>
 						<fadetime>400</fadetime>
@@ -1332,7 +1367,7 @@
 				<animation effect="fade" start="0" end="100" time="300" condition="Window.Previous(fullscreenvideo) | Window.Previous(startup) | Window.Previous(visualisation)">WindowOpen</animation>
 				<bottom>0</bottom>
 				<control type="image">
-					<left>0</left>
+					<right>0</right>
 					<bottom>0</bottom>
 					<width>110%</width>
 					<height>115</height>
@@ -1347,19 +1382,20 @@
 					<animation effect="fade" start="100" end="0" time="300">WindowClose</animation>
 					<control type="button">
 						<bottom>20</bottom>
-						<left>12</left>
+						<right>12</right>
 						<width>36</width>
 						<height>36</height>
-						<animation effect="rotate" end="-90" center="auto" time="200" reversible="true" condition="Control.IsVisible(51) | Control.IsVisible(53)">Conditional</animation>
+						<animation effect="rotate" end="90" center="auto" time="200" reversible="true" condition="Control.IsVisible(51) | Control.IsVisible(53)">Conditional</animation>
 						<texturefocus colordiffuse="button_focus">frame/menu-nofo.png</texturefocus>
 						<texturenofocus colordiffuse="FFCCCCCC">frame/menu-nofo.png</texturenofocus>
 						<animation effect="fade" time="200">VisibleChange</animation>
 						<onclick>SetFocus(9000)</onclick>
 						<visible>!Control.IsVisible(6160)</visible>
+						<align>right</align>
 					</control>
 					<control type="button" id="6160">
 						<bottom>20</bottom>
-						<left>12</left>
+						<right>12</right>
 						<width>36</width>
 						<height>36</height>
 						<texturefocus colordiffuse="button_focus">icons/menu.png</texturefocus>
@@ -1367,10 +1403,11 @@
 						<animation effect="fade" time="200">VisibleChange</animation>
 						<onclick>SetFocus(9000)</onclick>
 						<visible>Window.IsActive(MyPVRGuide.xml)</visible>
+						<align>right</align>
 					</control>
 					<control type="button">
 						<bottom>16</bottom>
-						<left>64</left>
+						<right>64</right>
 						<width>300</width>
 						<height>44</height>
 						<shadowcolor>text_shadow</shadowcolor>
@@ -1378,6 +1415,7 @@
 						<onclick>SetFocus(9000)</onclick>
 						<texturefocus />
 						<texturenofocus />
+						<align>right</align>
 					</control>
 				</control>
 				<include>TouchButtons</include>
@@ -1390,53 +1428,54 @@
 			<animation effect="fade" start="100" end="0" time="300">WindowClose</animation>
 			<control type="grouplist">
 				<orientation>horizontal</orientation>
-				<align>right</align>
+				<align>left</align>
 				<bottom>0</bottom>
 				<height>65</height>
 				<itemgap>10</itemgap>
-				<right>24</right>
+				<left>24</left>
 				<width>1200</width>
-				<control type="label">
-					<width>auto</width>
-					<height>48</height>
-					<aligny>center</aligny>
-					<align>right</align>
-					<shadowcolor>text_shadow</shadowcolor>
-					<label>$INFO[Container($PARAM[right_container_id]).CurrentItem,, / ]$INFO[Container($PARAM[right_container_id]).NumItems]</label>
-				</control>
 				<control type="image">
 					<width>54</width>
 					<height>44</height>
 					<aspectratio>keep</aspectratio>
 					<texture colordiffuse="button_focus">frame/item-count.png</texture>
+				</control>
+				<control type="label">
+					<width>auto</width>
+					<height>48</height>
+					<aligny>center</aligny>
+					<align>left</align>
+					<shadowcolor>text_shadow</shadowcolor>
+					<label>$INFO[Container($PARAM[right_container_id]).CurrentItem,, / ]$INFO[Container($PARAM[right_container_id]).NumItems]</label>
 				</control>
 			</control>
 			<control type="grouplist">
 				<orientation>horizontal</orientation>
 				<bottom>0</bottom>
 				<height>65</height>
-				<left>24</left>
+				<right>24</right>
 				<width>1200</width>
 				<itemgap>10</itemgap>
+				<control type="label">
+					<width>auto</width>
+					<height>48</height>
+					<aligny>center</aligny>
+					<align>left</align>
+					<shadowcolor>text_shadow</shadowcolor>
+					<label>$INFO[Container($PARAM[left_container_id]).CurrentItem,, / ]$INFO[Container($PARAM[left_container_id]).NumItems]</label>
+				</control>
 				<control type="image">
 					<width>54</width>
 					<height>44</height>
 					<aspectratio>keep</aspectratio>
 					<texture colordiffuse="button_focus">frame/item-count.png</texture>
 				</control>
-				<control type="label">
-					<width>auto</width>
-					<height>48</height>
-					<aligny>center</aligny>
-					<align>right</align>
-					<shadowcolor>text_shadow</shadowcolor>
-					<label>$INFO[Container($PARAM[left_container_id]).CurrentItem,, / ]$INFO[Container($PARAM[left_container_id]).NumItems]</label>
-				</control>
+				<align>right</align>
 			</control>
 		</control>
 	</include>
 	<include name="FullScreenDimensions">
-		<left>0</left>
+		<right>0</right>
 		<top>0</top>
 		<width>100%</width>
 		<height>100%</height>
@@ -1447,7 +1486,7 @@
 		<definition>
 			<control type="progress">
 				<animation effect="fade" end="0" time="200">WindowClose</animation>
-				<left>0</left>
+				<right>0</right>
 				<width>$PARAM[width]</width>
 				<height>15</height>
 				<info>Player.ProgressCache</info>
@@ -1457,7 +1496,7 @@
 			</control>
 			<control type="progress" id="23">
 				<animation effect="fade" end="0" time="200">WindowClose</animation>
-				<left>0</left>
+				<right>0</right>
 				<width>$PARAM[width]</width>
 				<height>15</height>
 				<info>Player.Progress</info>
@@ -1469,14 +1508,15 @@
 				<onup>$PARAM[onunfocus_id]</onup>
 				<onunfocus condition="Player.Forwarding | Player.Rewinding">PlayerControl(Play)</onunfocus>
 				<ondown>$PARAM[onunfocus_id]</ondown>
-				<onright condition="!Player.Forwarding32x">PlayerControl(Forward)</onright>
-				<onleft condition="!Player.Rewinding32x">PlayerControl(Rewind)</onleft>
+				<onleft condition="!Player.Forwarding32x">PlayerControl(Forward)</onleft>
+				<onright condition="!Player.Rewinding32x">PlayerControl(Rewind)</onright>
 				<visible>Player.SeekEnabled</visible>
 				<onclick condition="Player.Forwarding | Player.Rewinding">PlayerControl(Play)</onclick>
+				<align>right</align>
 			</control>
 			<control type="slider">
 				<top>-5</top>
-				<left>0</left>
+				<right>0</right>
 				<width>$PARAM[width]</width>
 				<height>25</height>
 				<texturesliderbar colordiffuse="00FFFFFF">osd/progress/nub_leftright.png</texturesliderbar>
@@ -1488,7 +1528,7 @@
 			</control>
 			<control type="slider">
 				<top>-5</top>
-				<left>0</left>
+				<right>0</right>
 				<width>$PARAM[width]</width>
 				<height>25</height>
 				<texturesliderbar colordiffuse="00FFFFFF">osd/progress/nub_leftright.png</texturesliderbar>
@@ -1506,15 +1546,14 @@
 		<param name="right"></param>
 		<param name="top">-10%</param>
 		<param name="height">120%</param>
-		<param name="flipx">false</param>
+		<param name="flipx">true</param>
 		<definition>
 			<control type="image">
 				<texture flipx="$PARAM[flipx]" colordiffuse="EDFFFFFF">lists/panel.png</texture>
 				<bordertexture border="21" infill="false">overlays/shadow.png</bordertexture>
 				<bordersize>20</bordersize>
 				<width>$PARAM[width]</width>
-				<left>$PARAM[left]</left>
-				<right>$PARAM[right]</right>
+				<right>$PARAM[left]</right>
 				<top>$PARAM[top]</top>
 				<height>$PARAM[height]</height>
 			</control>
@@ -1528,28 +1567,20 @@
 			<animation effect="fade" start="0" end="100" time="400" condition="Window.Previous(home)">WindowOpen</animation>
 			<animation effect="fade" start="100" end="0" time="300" condition="Window.Next(home)">WindowClose</animation>
 			<itemgap>0</itemgap>
-			<left>-8</left>
+			<right>-8</right>
 			<width>480</width>
 			<height>110</height>
 			<bottom>0</bottom>
 			<onup>noop</onup>
 			<ondown>9000</ondown>
-			<onright>2000</onright>
+			<onleft>2000</onleft>
 			<align>justify</align>
 			<usecontrolcoords>true</usecontrolcoords>
 			<include content="IconButton">
-				<param name="control_id" value="" />
-				<param name="onclick" value="SetFocus(9000)" />
-				<param name="icon" value="icons/settings.png" />
-				<param name="label" value="$LOCALIZE[10004]" />
-				<param name="visible" value="Window.IsMedia" />
-			</include>
-			<include content="IconButton">
-				<param name="control_id" value="" />
-				<param name="onclick" value="ActivateWindow(shutdownmenu)" />
-				<param name="icon" value="icons/power.png" />
-				<param name="label" value="$LOCALIZE[33060]" />
-				<param name="visible" value="!Window.IsMedia" />
+				<param name="control_id" value=""></param>
+				<param name="onclick" value="ActivateWindow(favouritesbrowser)"></param>
+				<param name="icon" value="icons/favourites.png"></param>
+				<param name="label" value="$LOCALIZE[10134]"></param>
 			</include>
 			<control type="group">
 				<width>120</width>
@@ -1561,9 +1592,11 @@
 					<onclick>ActivateWindow(1103)</onclick>
 					<texturefocus colordiffuse="button_focus">buttons/roundbutton-fo.png</texturefocus>
 					<texturenofocus />
+					<align>right</align>
+					<right>0</right>
 				</control>
 				<control type="image">
-					<left>34</left>
+					<right>34</right>
 					<top>34</top>
 					<width>52</width>
 					<height>52</height>
@@ -1571,16 +1604,24 @@
 				</control>
 			</control>
 			<include content="IconButton">
-				<param name="control_id" value="" />
-				<param name="onclick" value="ActivateWindow(favouritesbrowser)" />
-				<param name="icon" value="icons/favourites.png" />
-				<param name="label" value="$LOCALIZE[10134]" />
+				<param name="control_id" value=""></param>
+				<param name="onclick" value="ActivateWindow(shutdownmenu)"></param>
+				<param name="icon" value="icons/power.png"></param>
+				<param name="label" value="$LOCALIZE[33060]"></param>
+				<param name="visible" value="!Window.IsMedia"></param>
+			</include>
+			<include content="IconButton">
+				<param name="control_id" value=""></param>
+				<param name="onclick" value="SetFocus(9000)"></param>
+				<param name="icon" value="icons/settings.png"></param>
+				<param name="label" value="$LOCALIZE[10004]"></param>
+				<param name="visible" value="Window.IsMedia"></param>
 			</include>
 		</control>
 	</include>
 	<include name="TouchBackButton">
 		<control type="radiobutton" id="799">
-			<left>-10</left>
+			<right>-10</right>
 			<top>-10</top>
 			<width>120</width>
 			<height>120</height>
@@ -1594,15 +1635,15 @@
 			<radioposx>30</radioposx>
 			<radiowidth>60</radiowidth>
 			<radioheight>60</radioheight>
-			<textureradioonfocus>icons/back.png</textureradioonfocus>
-			<textureradioonnofocus colordiffuse="grey">icons/back.png</textureradioonnofocus>
-			<textureradioofffocus>icons/back.png</textureradioofffocus>
-			<textureradiooffnofocus colordiffuse="grey">icons/back.png</textureradiooffnofocus>
+			<textureradioonfocus flipx="true">icons/back.png</textureradioonfocus>
+			<textureradioonnofocus colordiffuse="grey" flipx="true">icons/back.png</textureradioonnofocus>
+			<textureradioofffocus flipx="true">icons/back.png</textureradioofffocus>
+			<textureradiooffnofocus colordiffuse="grey" flipx="true">icons/back.png</textureradiooffnofocus>
 		</control>
 	</include>
 	<include name="TouchBackOSDButton">
 		<control type="radiobutton" id="799">
-			<left>-10</left>
+			<right>-10</right>
 			<top>-10</top>
 			<width>120</width>
 			<height>120</height>
@@ -1615,16 +1656,16 @@
 			<radioposx>30</radioposx>
 			<radiowidth>60</radiowidth>
 			<radioheight>60</radioheight>
-			<textureradioonfocus>icons/back.png</textureradioonfocus>
-			<textureradioonnofocus colordiffuse="grey">icons/back.png</textureradioonnofocus>
-			<textureradioofffocus>icons/back.png</textureradioofffocus>
-			<textureradiooffnofocus colordiffuse="grey">icons/back.png</textureradiooffnofocus>
+			<textureradioonfocus flipx="true">icons/back.png</textureradioonfocus>
+			<textureradioonnofocus colordiffuse="grey" flipx="true">icons/back.png</textureradioonnofocus>
+			<textureradioofffocus flipx="true">icons/back.png</textureradioofffocus>
+			<textureradiooffnofocus colordiffuse="grey" flipx="true">icons/back.png</textureradiooffnofocus>
 			<include>Animation_TopSlide</include>
 		</control>
 	</include>
 	<include name="TouchBackSlideshowButton">
 		<control type="radiobutton" id="13">
-			<left>-10</left>
+			<right>-10</right>
 			<top>-10</top>
 			<width>120</width>
 			<height>120</height>
@@ -1636,17 +1677,17 @@
 			<radioposx>30</radioposx>
 			<radiowidth>60</radiowidth>
 			<radioheight>60</radioheight>
-			<textureradioonfocus>icons/back.png</textureradioonfocus>
-			<textureradioonnofocus colordiffuse="grey">icons/back.png</textureradioonnofocus>
-			<textureradioofffocus>icons/back.png</textureradioofffocus>
-			<textureradiooffnofocus colordiffuse="grey">icons/back.png</textureradiooffnofocus>
+			<textureradioonfocus flipx="true">icons/back.png</textureradioonfocus>
+			<textureradioonnofocus colordiffuse="grey" flipx="true">icons/back.png</textureradioonnofocus>
+			<textureradioofffocus flipx="true">icons/back.png</textureradioofffocus>
+			<textureradiooffnofocus colordiffuse="grey" flipx="true">icons/back.png</textureradiooffnofocus>
 			<visible>!Window.IsVisible(PictureInfo)</visible>
 		</control>
 	</include>
 	<include name="SettingsPanel">
 		<itemlayout height="260" width="400">
 			<control type="image">
-				<left>-5</left>
+				<right>-5</right>
 				<width>410</width>
 				<height>270</height>
 				<texture>dialogs/dialog-bg-nobo.png</texture>
@@ -1654,7 +1695,7 @@
 				<bordersize>20</bordersize>
 			</control>
 			<control type="image">
-				<centerleft>50%</centerleft>
+				<centerright>50%</centerright>
 				<top>30</top>
 				<width>240</width>
 				<height>160</height>
@@ -1663,7 +1704,7 @@
 				<aspectratio>scale</aspectratio>
 			</control>
 			<control type="label">
-				<left>25</left>
+				<right>25</right>
 				<top>190</top>
 				<width>350</width>
 				<height>400</height>
@@ -1681,7 +1722,7 @@
 					<effect type="zoom" center="200,140" start="110" end="100" time="250" tween="sine" />
 				</animation>
 				<control type="image">
-					<left>-5</left>
+					<right>-5</right>
 					<width>410</width>
 					<height>270</height>
 					<texture>dialogs/dialog-bg-nobo.png</texture>
@@ -1689,7 +1730,7 @@
 					<bordersize>20</bordersize>
 				</control>
 				<control type="image">
-					<left>-5</left>
+					<right>-5</right>
 					<width>410</width>
 					<height>270</height>
 					<texture colordiffuse="button_focus">colors/grey.png</texture>
@@ -1697,7 +1738,7 @@
 					<include>Animation_FocusTextureFade</include>
 				</control>
 				<control type="image">
-					<centerleft>50%</centerleft>
+					<centerright>50%</centerright>
 					<top>30</top>
 					<width>240</width>
 					<height>160</height>
@@ -1706,7 +1747,7 @@
 					<aspectratio>scale</aspectratio>
 				</control>
 				<control type="label">
-					<left>25</left>
+					<right>25</right>
 					<top>190</top>
 					<width>350</width>
 					<height>400</height>
@@ -1723,7 +1764,7 @@
 		<definition>
 			<itemlayout height="$PARAM[height]" width="$PARAM[width]">
 				<control type="image">
-					<left>12</left>
+					<right>12</right>
 					<top>7</top>
 					<width>110</width>
 					<height>110</height>
@@ -1731,18 +1772,18 @@
 					<aspectratio>keep</aspectratio>
 				</control>
 				<control type="label">
-					<left>135</left>
+					<right>135</right>
 					<top>0</top>
-					<right>20</right>
+					<left>20</left>
 					<height>60</height>
 					<aligny>center</aligny>
 					<textcolor>grey</textcolor>
 					<label>$INFO[ListItem.Label]</label>
 				</control>
 				<control type="label">
-					<left>135</left>
+					<right>135</right>
 					<top>50</top>
-					<right>20</right>
+					<left>20</left>
 					<height>65</height>
 					<font>font10</font>
 					<aligny>center</aligny>
@@ -1752,15 +1793,15 @@
 			</itemlayout>
 			<focusedlayout height="$PARAM[height]" width="$PARAM[width]">
 				<control type="image">
-					<left>0</left>
-					<top>0</top>
 					<right>0</right>
+					<top>0</top>
+					<left>0</left>
 					<bottom>0</bottom>
 					<texture colordiffuse="button_focus">lists/focus.png</texture>
 					<animation effect="fade" start="100" end="50" time="0">UnFocus</animation>
 				</control>
 				<control type="image">
-					<left>12</left>
+					<right>12</right>
 					<top>7</top>
 					<width>110</width>
 					<height>110</height>
@@ -1768,18 +1809,18 @@
 					<aspectratio>keep</aspectratio>
 				</control>
 				<control type="label">
-					<left>135</left>
+					<right>135</right>
 					<top>0</top>
-					<right>20</right>
+					<left>20</left>
 					<height>60</height>
 					<aligny>center</aligny>
 					<scroll>true</scroll>
 					<label>$INFO[ListItem.Label]</label>
 				</control>
 				<control type="label">
-					<left>135</left>
+					<right>135</right>
 					<top>50</top>
-					<right>20</right>
+					<left>20</left>
 					<height>65</height>
 					<font>font10</font>
 					<aligny>center</aligny>
@@ -1787,5 +1828,64 @@
 				</control>
 			</focusedlayout>
 		</definition>
+	</include>
+<include name="UpDownArrows_LTR">
+		<param name="up_posy">134</param>
+		<param name="down_posy">910</param>
+		<param name="posx">936</param>
+		<param name="visible">true</param>
+		<definition>
+			<control type="button" id="$PARAM[container_id]588">
+				<left>$PARAM[posx]</left>
+				<top>$PARAM[down_posy]</top>
+				<width>48</width>
+				<height>24</height>
+				<texturefocus colordiffuse="button_focus">overlays/arrowdown.png</texturefocus>
+				<texturenofocus colordiffuse="button_focus">overlays/arrowdown.png</texturenofocus>
+				<animation effect="zoom" start="100,0" end="100,100" center="auto" time="200" delay="10">VisibleChange</animation>
+				<animation effect="zoom" start="100,0" end="100,100" delay="500" center="auto" time="200">WindowOpen</animation>
+				<animation effect="zoom" start="100,100" end="100,0" center="auto" time="200">WindowClose</animation>
+				<onclick>SetFocus($PARAM[container_id])</onclick>
+				<onclick>PageDown</onclick>
+				<visible>Container($PARAM[container_id]).HasNext + Control.IsVisible($PARAM[container_id])</visible>
+				<visible>$PARAM[visible]</visible>
+			</control>
+			<control type="button" id="$PARAM[container_id]589">
+				<left>$PARAM[posx]</left>
+				<top>$PARAM[up_posy]</top>
+				<width>48</width>
+				<height>24</height>
+				<texturefocus colordiffuse="button_focus" flipy="true">overlays/arrowdown.png</texturefocus>
+				<texturenofocus colordiffuse="button_focus" flipy="true">overlays/arrowdown.png</texturenofocus>
+				<animation effect="zoom" start="100,0" end="100,100" center="auto" time="200" delay="10">VisibleChange</animation>
+				<animation effect="zoom" start="100,0" end="100,100" delay="500" center="auto" time="200">WindowOpen</animation>
+				<animation effect="zoom" start="100,100" end="100,0" center="auto" time="200">WindowClose</animation>
+				<onclick>SetFocus($PARAM[container_id])</onclick>
+				<onclick>PageUp</onclick>
+				<visible>Container($PARAM[container_id]).HasPrevious + Control.IsVisible($PARAM[container_id])</visible>
+				<visible>$PARAM[visible]</visible>
+			</control>
+		</definition>
+	</include>
+<include name="WeatherIconMyWeather_LTR">
+		<control type="group">
+			<width>268</width>
+			<visible>!String.IsEmpty($PARAM[label])</visible>
+			<control type="image">
+				<left>50</left>
+				<width>60</width>
+				<height>60</height>
+				<texture colordiffuse="D0FFFFFF">$PARAM[texture]</texture>
+			</control>
+			<control type="textbox">
+				<top>68</top>
+				<width>160</width>
+				<height>63</height>
+				<font>font27_narrow</font>
+				<align>center</align>
+				<aligny>center</aligny>
+				<label>$INFO[$PARAM[label]]</label>
+			</control>
+		</control>
 	</include>
 </includes>

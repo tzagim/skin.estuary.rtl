@@ -6,7 +6,7 @@
 		<control type="group">
 			<height>400</height>
 			<centertop>50%</centertop>
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<width>915</width>
 			<include content="DialogBackgroundCommons">
 				<param name="width" value="915" />
@@ -15,7 +15,7 @@
 				<param name="header_id" value="1" />
 			</include>
 			<control type="textbox" id="9">
-				<left>30</left>
+				<right>30</right>
 				<top>82</top>
 				<width>855</width>
 				<height>165</height>
@@ -23,7 +23,7 @@
 				<autoscroll time="3000" delay="4000" repeat="5000">true</autoscroll>
 			</control>
 			<control type="progress" id="20">
-				<left>30</left>
+				<right>30</right>
 				<top>262</top>
 				<width>855</width>
 				<height>24</height>
@@ -31,12 +31,12 @@
 			</control>
 			<control type="grouplist" id="9000">
 				<orientation>horizontal</orientation>
-				<left>0</left>
+				<right>0</right>
 				<top>290</top>
 				<width>915</width>
 				<align>center</align>
 				<include content="DefaultDialogButton">
-					<param name="id" value="11" />
+					<param name="id" value="12" />
 					<param name="label" value="" />
 				</include>
 				<include content="DefaultDialogButton">
@@ -44,11 +44,10 @@
 					<param name="label" value="" />
 				</include>
 				<include content="DefaultDialogButton">
-					<param name="id" value="12" />
+					<param name="id" value="11" />
 					<param name="label" value="" />
 				</include>
 			</control>
 		</control>
 	</controls>
 </window>
-

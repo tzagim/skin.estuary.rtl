@@ -4,7 +4,7 @@
 	<controls>
 		<control type="group">
 			<centertop>50%</centertop>
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<width>1760</width>
 			<height>780</height>
 			<include>Animation_DialogPopupVisible</include>
@@ -14,7 +14,7 @@
 				<param name="header_id" value="2" />
 			</include>
 			<control type="image">
-				<left>20</left>
+				<right>20</right>
 				<width>400</width>
 				<height>630</height>
 				<top>100</top>
@@ -23,33 +23,33 @@
 			</control>
 			<control type="label">
 				<description>Path label</description>
-				<left>20</left>
+				<right>20</right>
 				<bottom>10</bottom>
 				<width>1420</width>
 				<height>30</height>
 				<font>font12</font>
-				<align>right</align>
+				<align>left</align>
 				<aligny>bottom</aligny>
 				<textcolor>grey</textcolor>
 				<scroll>true</scroll>
 				<label>$INFO[Container(50).ListItem.DecodedFileNameAndPath]</label>
 			</control>
 			<control type="label">
-				<right>20</right>
+				<left>20</left>
 				<bottom>10</bottom>
 				<width>275</width>
 				<height>30</height>
 				<font>font12</font>
-				<align>right</align>
+				<align>left</align>
 				<aligny>bottom</aligny>
 				<textcolor>grey</textcolor>
 				<label>$VAR[SelectLabel]</label>
 			</control>
 			<control type="group" id="100">
 				<top>80</top>
-				<left>420</left>
+				<right>420</right>
 				<control type="image">
-					<left>0</left>
+					<right>0</right>
 					<top>0</top>
 					<width>1040</width>
 					<height>665</height>
@@ -58,32 +58,32 @@
 				<control type="list" id="50">
 					<description>version list</description>
 					<top>20</top>
-					<left>20</left>
+					<right>20</right>
 					<height>625</height>
 					<onup>50</onup>
 					<ondown>50</ondown>
-					<onleft>9001</onleft>
-					<onright>60</onright>
+					<onright>9001</onright>
+					<onleft>60</onleft>
 					<pagecontrol>60</pagecontrol>
 					<scrolltime>200</scrolltime>
 					<include>MediaInfoListLayout</include>
 				</control>
 				<control type="scrollbar" id="60">
-					<left>1020</left>
+					<right>1020</right>
 					<top>20</top>
 					<width>12</width>
 					<height>625</height>
-					<onleft>50</onleft>
-					<onright>101</onright>
+					<onright>50</onright>
+					<onleft>101</onleft>
 					<orientation>vertical</orientation>
 				</control>
 			</control>
 			<control type="grouplist" id="101">
-				<left>1460</left>
+				<right>1460</right>
 				<top>80</top>
 				<width>300</width>
 				<height>625</height>
-				<onleft condition="Integer.IsGreater(Container(50).NumItems,0)">100</onleft>
+				<onright condition="Integer.IsGreater(Container(50).NumItems,0)">100</onright>
 				<itemgap>dialogbuttons_itemgap</itemgap>
 				<scrolltime tween="quadratic">200</scrolltime>
 				<include content="DefaultDialogButton">
@@ -128,6 +128,7 @@
 					<param name="label" value="$LOCALIZE[40023]" />
 					<param name="visible">Window.IsVisible(managevideoversions)</param>
 				</include>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 		</control>
 	</controls>

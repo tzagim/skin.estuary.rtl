@@ -24,6 +24,7 @@
 			<texturefocus />
 			<texturenofocus />
 			<onclick>Action(close)</onclick>
+			<align>right</align>
 		</control>
 		<control type="group">
 			<animation effect="slide" end="0,175" time="0" condition="Window.IsActive(home)">conditional</animation>
@@ -43,7 +44,7 @@
 				<height max="780">auto</height>
 				<usecontrolcoords>true</usecontrolcoords>
 			</control>
-			<include content="UpDownArrows">
+			<include content="UpDownArrows_LTR">
 				<param name="container_id" value="996" />
 				<param name="posx" value="201" />
 				<param name="up_posy" value="-40" />

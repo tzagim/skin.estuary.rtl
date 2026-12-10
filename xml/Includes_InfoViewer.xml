@@ -2,7 +2,7 @@
 <includes>
 	<include name="InfoViewerLayout">
 		<control type="group">
-			<centerleft>50%</centerleft>
+			<centerright>50%</centerright>
 			<centertop>50%</centertop>
 			<width>1400</width>
 			<height>760</height>
@@ -18,7 +18,7 @@
 			<depth>DepthDialog</depth>
 			<visible>!String.IsEmpty(Window(home).Property(InfoViewer_Visible))</visible>
 			<control type="image">
-				<left>-2000</left>
+				<right>-2000</right>
 				<top>-2000</top>
 				<width>6000</width>
 				<height>6000</height>
@@ -28,35 +28,36 @@
 				<texture colordiffuse="80FFFFFF">colors/black.png</texture>
 			</control>
 			<control type="button">
-				<left>-2000</left>
+				<right>-2000</right>
 				<top>-2000</top>
 				<width>6000</width>
 				<height>6000</height>
 				<texturefocus/>
 				<texturenofocus/>
 				<onclick>ClearProperty(InfoViewer_Visible,home)</onclick>
+				<align>right</align>
 			</control>
 			<control type="group">
 				<width>1400</width>
 				<height>760</height>
 				<control type="image">
-					<left>0</left>
-					<top>0</top>
 					<right>0</right>
+					<top>0</top>
+					<left>0</left>
 					<height>70</height>
 					<texture colordiffuse="dialog_header_tint">colors/white.png</texture>
 				</control>
 				<control type="image">
-					<left>0</left>
-					<top>70</top>
 					<right>0</right>
+					<top>70</top>
+					<left>0</left>
 					<bottom>0</bottom>
 					<texture colordiffuse="dialog_tint">colors/white.png</texture>
 				</control>
 				<control type="label" id="1">
-					<left>40</left>
+					<right>40</right>
 					<top>0</top>
-					<right>100</right>
+					<left>100</left>
 					<height>70</height>
 					<font>font32_title</font>
 					<label>$INFO[Window(home).Property(InfoViewer_Header)]</label>
@@ -65,16 +66,17 @@
 				</control>
 				<control type="button" id="22002">
 					<description>button overlay to avoid closing in dialog area</description>
-					<left>0</left>
-					<top>0</top>
 					<right>0</right>
+					<top>0</top>
+					<left>0</left>
 					<bottom>0</bottom>
 					<texturefocus/>
 					<texturenofocus/>
 					<onclick>noop</onclick>
+					<align>right</align>
 				</control>
 				<control type="radiobutton">
-					<right>10</right>
+					<left>10</left>
 					<top>11</top>
 					<width>48</width>
 					<height>48</height>
@@ -91,7 +93,7 @@
 					<visible>!Skin.HasSetting(touchmode)</visible>
 				</control>
 				<control type="button">
-					<right>10</right>
+					<left>10</left>
 					<top>11</top>
 					<width>48</width>
 					<height>48</height>
@@ -99,16 +101,18 @@
 					<texturenofocus>dialogs/close.png</texturenofocus>
 					<onclick>ClearProperty(InfoViewer_Visible,Home)</onclick>
 					<visible>Skin.HasSetting(touchmode)</visible>
+					<align>right</align>
 				</control>
+				<right>0</right>
 			</control>
 			<control type="grouplist" id="2000">
 				<visible>String.IsEqual(window(home).Property(InfoViewer_Content),MediaDetails)</visible>
-				<left>20</left>
+				<right>20</right>
 				<top>90</top>
 				<width>1368</width>
 				<height>650</height>
-				<onleft>3000</onleft>
 				<onright>3000</onright>
+				<onleft>3000</onleft>
 				<onback>ClearProperty(InfoViewer_Visible,Home)</onback>
 				<onback>5000</onback>
 				<pagecontrol>3000</pagecontrol>
@@ -1406,14 +1410,15 @@
 					<param name="altlabel" value="$LOCALIZE[462] $NUMBER[80]: $INFO[ListItem.Property(SubtitleLanguage.80)]"/>
 					<param name="visible" value="!String.IsEmpty(ListItem.Property(SubtitleLanguage.80))"/>
 				</include>
+				<usecontrolcoords>true</usecontrolcoords>
 			</control>
 			<control type="scrollbar" id="3000">
-				<right>0</right>
+				<left>0</left>
 				<top>90</top>
 				<width>12</width>
 				<height>650</height>
-				<onleft>2000</onleft>
 				<onright>2000</onright>
+				<onleft>2000</onleft>
 				<onback>ClearProperty(InfoViewer_Visible,Home)</onback>
 				<onback>5000</onback>
 				<orientation>vertical</orientation>

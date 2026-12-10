@@ -18,27 +18,27 @@
 		</control>
 		<control type="group" id="9100">
 			<include>OpenClose_Right</include>
-			<left>472</left>
+			<right>472</right>
 			<control type="image">
 				<top>130</top>
-				<right>0</right>
+				<left>0</left>
 				<height>3</height>
 				<texture colordiffuse="button_focus" border="2">dialogs/separator-grey.png</texture>
 			</control>
 			<control type="image">
 				<bottom>134</bottom>
-				<right>0</right>
+				<left>0</left>
 				<height>3</height>
 				<texture colordiffuse="button_focus" border="2">dialogs/separator-grey.png</texture>
 			</control>
 			<control type="panel" id="2">
 				<top>148</top>
-				<left>30</left>
+				<right>30</right>
 				<visible>Container(9000).Hasfocus(2)</visible>
-				<right>0</right>
+				<left>0</left>
 				<bottom>137</bottom>
-				<onleft>9000</onleft>
 				<onright>9000</onright>
+				<onleft>9000</onleft>
 				<onup>2</onup>
 				<ondown>2</ondown>
 				<scrolltime>200</scrolltime>
@@ -155,11 +155,11 @@
 			</control>
 			<control type="grouplist" id="9001">
 				<visible>Container(9000).Hasfocus(1)</visible>
-				<right>0</right>
+				<left>0</left>
 				<height>735</height>
 				<top>163</top>
-				<onleft>9000</onleft>
 				<onright>9000</onright>
+				<onleft>9000</onleft>
 				<onup>9001</onup>
 				<ondown>9001</ondown>
 				<control type="radiobutton" id="4">
@@ -167,10 +167,11 @@
 					<include>DefaultSettingButton</include>
 				</control>
 				<control type="button" id="5">
-					<label>$LOCALIZE[31058]</label>
-					<label2>[B]$INFO[System.ProfileAutoLogin][/B]</label2>
+					<label2>$LOCALIZE[31058]</label2>
+					<label>[B]$INFO[System.ProfileAutoLogin][/B]</label>
 					<include>DefaultSettingButton</include>
 					<enable>!Window.IsVisible(ProfileSettings) + !System.HasLoginScreen</enable>
+					<align>left</align>
 				</control>
 			</control>
 		</control>
@@ -181,19 +182,19 @@
 				<param name="width" value="530" />
 			</include>
 			<control type="list" id="9000">
-				<left>0</left>
+				<right>0</right>
 				<top>130</top>
 				<width>470</width>
 				<height>567</height>
-				<onleft>9100</onleft>
 				<onright>9100</onright>
+				<onleft>9100</onleft>
 				<onup>9000</onup>
 				<ondown>9000</ondown>
 				<scrolltime>300</scrolltime>
 				<itemlayout height="85" width="470">
 					<control type="label">
-						<left>30</left>
 						<right>30</right>
+						<left>30</left>
 						<bottom>0</bottom>
 						<label>$INFO[ListItem.Label]</label>
 						<font>font37</font>
@@ -202,14 +203,14 @@
 				</itemlayout>
 				<focusedlayout height="85" width="470">
 					<control type="image">
-						<right>0</right>
+						<left>0</left>
 						<bottom>0</bottom>
 						<texture colordiffuse="button_focus">lists/focus.png</texture>
 						<animation effect="fade" start="100" end="50" time="40" condition="!Control.HasFocus(9000)">Conditional</animation>
 					</control>
 					<control type="label">
-						<left>30</left>
 						<right>30</right>
+						<left>30</left>
 						<bottom>0</bottom>
 						<label>$INFO[ListItem.Label]</label>
 						<font>font37</font>

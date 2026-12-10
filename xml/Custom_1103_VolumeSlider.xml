@@ -6,21 +6,22 @@
 	<controls>
 		<control type="button">
 			<description>background close area</description>
-			<left>0</left>
+			<right>0</right>
 			<top>0</top>
 			<width>100%</width>
 			<bottom>0</bottom>
 			<texturefocus />
 			<texturenofocus />
 			<onclick>Action(close)</onclick>
+			<align>right</align>
 		</control>
 		<control type="group">
 			<bottom>0</bottom>
 			<height>250</height>
-			<left>30</left>
+			<right>30</right>
 			<width>840</width>
 			<control type="image">
-				<left>-20</left>
+				<right>-20</right>
 				<top>0</top>
 				<width>525</width>
 				<height>152</height>
@@ -29,7 +30,7 @@
 				<bordersize>20</bordersize>
 			</control>
 			<control type="progress">
-				<left>40</left>
+				<right>40</right>
 				<top>20</top>
 				<width>400</width>
 				<height>112</height>
@@ -38,7 +39,7 @@
 				<info>Player.Volume</info>
 			</control>
 			<control type="slider">
-				<left>40</left>
+				<right>40</right>
 				<top>55</top>
 				<width>400</width>
 				<height>40</height>
@@ -49,19 +50,7 @@
 				<action>Volume</action>
 			</control>
 			<control type="button">
-				<left>0</left>
-				<top>65</top>
-				<width>28</width>
-				<height>28</height>
-				<texturefocus flipx="true" colordiffuse="button_focus">overlays/arrowright.png</texturefocus>
-				<texturenofocus flipx="true" colordiffuse="button_focus">overlays/arrowright.png</texturenofocus>
-				<animation effect="zoom" start="0,100" end="100,100" delay="500" center="auto" time="200">WindowOpen</animation>
-				<animation effect="zoom" start="100,100" end="0,100" center="auto" time="200">WindowClose</animation>
-				<hitrect x="-20" y="20" w="60" h="112" />
-				<onclick>Action(VolumeDown)</onclick>
-			</control>
-			<control type="button">
-				<left>455</left>
+				<right>0</right>
 				<top>65</top>
 				<width>28</width>
 				<height>28</height>
@@ -69,8 +58,22 @@
 				<texturenofocus colordiffuse="button_focus">overlays/arrowright.png</texturenofocus>
 				<animation effect="zoom" start="0,100" end="100,100" delay="500" center="auto" time="200">WindowOpen</animation>
 				<animation effect="zoom" start="100,100" end="0,100" center="auto" time="200">WindowClose</animation>
-				<hitrect x="440" y="20" w="60" h="112" />
+				<hitrect x="40r" y="20" w="60" h="112" />
+				<onclick>Action(VolumeDown)</onclick>
+				<align>right</align>
+			</control>
+			<control type="button">
+				<right>455</right>
+				<top>65</top>
+				<width>28</width>
+				<height>28</height>
+				<texturefocus colordiffuse="button_focus" flipx="true">overlays/arrowright.png</texturefocus>
+				<texturenofocus colordiffuse="button_focus" flipx="true">overlays/arrowright.png</texturenofocus>
+				<animation effect="zoom" start="0,100" end="100,100" delay="500" center="auto" time="200">WindowOpen</animation>
+				<animation effect="zoom" start="100,100" end="0,100" center="auto" time="200">WindowClose</animation>
+				<hitrect x="500r" y="20" w="60" h="112" />
 				<onclick>Action(VolumeUp)</onclick>
+				<align>right</align>
 			</control>
 		</control>
 	</controls>
